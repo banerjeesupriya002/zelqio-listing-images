@@ -255,10 +255,9 @@
    "hidden": true
   },
   {
-   "id": "paise-ke-formule-hindi-english-money-desk-mat-80-33-cm",
-   "name": "Paise ke Formule – Hindi-English Money Desk Mat (80×33 cm)",
    "category": "desk-mats",
-   "price": 749,
+   "description": "Learn the basics of personal finance in Hindi, right where you work.",
+   "id": "paise-ke-formule-hindi-english-money-desk-mat-80-33-cm",
    "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/paise-ke-formule-hindi-english-money-desk-mat-80-33-cm/main-white.jpg",
    "images": [
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/paise-ke-formule-hindi-english-money-desk-mat-80-33-cm/lifestyle-desk.jpg",
@@ -269,8 +268,10 @@
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/paise-ke-formule-hindi-english-money-desk-mat-80-33-cm/benefits.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/paise-ke-formule-hindi-english-money-desk-mat-80-33-cm/gift-detail.jpg"
    ],
-   "amazonUrl": "",
-   "description": "Learn the basics of personal finance in Hindi, right where you work.",
+   "mrp": 749,
+   "name": "Paise ke Formule – Hindi-English Money Desk Mat (80×33 cm)",
+   "offerPrice": 637,
+   "price": 749,
    "tags": [
     "desk",
     "desk-mats",
@@ -282,9 +283,8 @@
     "money-basics-in-hindi",
     "paise"
    ],
-   "updated": "2026-11-27",
-   "mrp": 749,
-   "offerPrice": 637
+   "updatedAt": "2026-11-29T07:12:31.366Z",
+   "amazonUrl": ""
   },
   {
    "id": "kolam-festive-dining-set-table-runner-4-placemats",
