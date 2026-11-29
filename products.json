@@ -317,10 +317,9 @@
    "offerPrice": 747
   },
   {
-   "id": "2027-year-planner-desk-mat-with-indian-festival-dates-80-33-cm",
-   "name": "2027 Year-Planner Desk Mat with Indian Festival Dates (80×33 cm)",
    "category": "desk-mats",
-   "price": 749,
+   "description": "Plan the whole of 2027 from your desk.",
+   "id": "2027-year-planner-desk-mat-with-indian-festival-dates-80-33-cm",
    "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/2027-year-planner-desk-mat-with-indian-festival-dates-80-33-cm/main-white.jpg",
    "images": [
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/2027-year-planner-desk-mat-with-indian-festival-dates-80-33-cm/lifestyle-desk.jpg",
@@ -331,8 +330,10 @@
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/2027-year-planner-desk-mat-with-indian-festival-dates-80-33-cm/benefits.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/2027-year-planner-desk-mat-with-indian-festival-dates-80-33-cm/gift.jpg"
    ],
-   "amazonUrl": "",
-   "description": "Plan the whole of 2027 from your desk.",
+   "mrp": 749,
+   "name": "2027 Year-Planner Desk Mat with Indian Festival Dates (80×33 cm)",
+   "offerPrice": 637,
+   "price": 749,
    "tags": [
     "dates",
     "desk",
@@ -343,9 +344,8 @@
     "planner",
     "year"
    ],
-   "updated": "2026-11-27",
-   "mrp": 749,
-   "offerPrice": 637
+   "updatedAt": "2026-11-29T07:12:38.624Z",
+   "amazonUrl": ""
   },
   {
    "id": "times-tables-study-desk-mat-for-kids-80-33-cm",
