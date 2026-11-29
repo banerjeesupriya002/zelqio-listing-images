@@ -1,6 +1,6 @@
 {
  "discountPercent": 15,
- "updated": "2026-11-28",
+ "updated": "2026-11-29",
  "products": [
   {
    "id": "2027-family-budget-savings-planner-a5",
@@ -1014,6 +1014,35 @@
     "zelqio"
    ],
    "updatedAt": "2026-11-28T07:14:33.907Z"
+  },
+  {
+   "category": "apparel",
+   "description": "Mera Bharat - My India.",
+   "id": "zelqio-mera-bharat-republic-day-kids-tee-5-13-yrs",
+   "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-mera-bharat-republic-day-kids-tee-5-13-yrs/main-image-2000-2000-white-no-text.jpg",
+   "images": [
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-mera-bharat-republic-day-kids-tee-5-13-yrs/closeup-print.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-mera-bharat-republic-day-kids-tee-5-13-yrs/whats-on-the-tee.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-mera-bharat-republic-day-kids-tee-5-13-yrs/size-guide.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-mera-bharat-republic-day-kids-tee-5-13-yrs/benefits.jpg"
+   ],
+   "mrp": 709,
+   "name": "ZELQIO “Mera Bharat” Republic Day Kids Tee (5–13 Yrs)",
+   "offerPrice": 603,
+   "price": 709,
+   "tags": [
+    "apparel",
+    "bharat",
+    "day",
+    "kids",
+    "mera",
+    "proud-india-message",
+    "republic",
+    "tee",
+    "yrs",
+    "zelqio"
+   ],
+   "updatedAt": "2026-11-29T07:10:34.684Z"
   }
  ]
 }
