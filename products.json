@@ -1,6 +1,6 @@
 {
  "discountPercent": 15,
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "products": [
   {
    "id": "2027-family-budget-savings-planner-a5",
@@ -1131,6 +1131,29 @@
     "zelqio"
    ],
    "updatedAt": "2026-12-03T03:48:01.082Z"
+  },
+  {
+   "category": "apparel",
+   "description": "Bold Bengali typography “রবিবার মানেই ভাতঘুম” (Sunday means a long post-lunch nap) with a tiny hand-drawn pillow-and-thali doodle, in navy and orange on whit…",
+   "id": "zelqio-bengali-typography-oversized-tee",
+   "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-bengali-typography-oversized-tee/01-main-white.jpg",
+   "images": [
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-bengali-typography-oversized-tee/04-closeup-art.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-bengali-typography-oversized-tee/05-benefits.jpg"
+   ],
+   "mrp": 829,
+   "name": "ZELQIO “রবিবার মানেই ভাতঘুম” Bengali Typography Oversized Tee",
+   "offerPrice": 705,
+   "price": 829,
+   "tags": [
+    "apparel",
+    "bengali",
+    "oversized",
+    "tee",
+    "typography",
+    "zelqio"
+   ],
+   "updatedAt": "2026-12-04T04:03:05.429Z"
   }
  ]
 }
