@@ -1709,6 +1709,28 @@
     "zodiac"
    ],
    "updatedAt": "2026-12-04T07:26:27.987Z"
+  },
+  {
+   "category": "planners",
+   "description": "Moon cover.",
+   "id": "manifest-journal-notebook",
+   "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/manifest-journal-notebook/01-main-white.jpg",
+   "images": [
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/manifest-journal-notebook/04-closeup-art.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/manifest-journal-notebook/05-benefits.jpg"
+   ],
+   "mrp": 579,
+   "name": "Manifest Journal Notebook",
+   "offerPrice": 492,
+   "price": 579,
+   "tags": [
+    "journal",
+    "manifest",
+    "notebook",
+    "original-design-–-moon-cover.",
+    "planners"
+   ],
+   "updatedAt": "2026-12-04T07:26:36.383Z"
   }
  ]
 }
