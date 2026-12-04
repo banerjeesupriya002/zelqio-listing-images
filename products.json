@@ -1993,6 +1993,27 @@
     "wifi"
    ],
    "updatedAt": "2026-12-04T12:26:35.293Z"
+  },
+  {
+   "category": "totes",
+   "description": "Hand-drawn India route map.",
+   "id": "wanderlust-map-tote",
+   "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/wanderlust-map-tote/01-main-white.jpg",
+   "images": [
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/wanderlust-map-tote/04-closeup-art.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/wanderlust-map-tote/05-benefits.jpg"
+   ],
+   "mrp": 689,
+   "name": "Wanderlust Map Tote",
+   "offerPrice": 586,
+   "price": 689,
+   "tags": [
+    "map",
+    "tote",
+    "totes",
+    "wanderlust"
+   ],
+   "updatedAt": "2026-12-04T12:26:24.402Z"
   }
  ]
 }
