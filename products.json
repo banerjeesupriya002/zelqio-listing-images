@@ -1154,6 +1154,28 @@
     "zelqio"
    ],
    "updatedAt": "2026-12-04T04:03:05.429Z"
+  },
+  {
+   "category": "apparel",
+   "description": "Sunrise + dumbbell.",
+   "id": "early-bird-gains-sweatshirt",
+   "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/early-bird-gains-sweatshirt/01-main-white.jpg",
+   "images": [
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/early-bird-gains-sweatshirt/04-closeup-art.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/early-bird-gains-sweatshirt/05-benefits.jpg"
+   ],
+   "mrp": 1089,
+   "name": "Early Bird Gains Sweatshirt",
+   "offerPrice": 926,
+   "price": 1089,
+   "tags": [
+    "apparel",
+    "bird",
+    "early",
+    "gains",
+    "sweatshirt"
+   ],
+   "updatedAt": "2026-12-04T07:16:58.804Z"
   }
  ]
 }
