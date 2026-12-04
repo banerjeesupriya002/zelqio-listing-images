@@ -1366,6 +1366,27 @@
     "tee"
    ],
    "updatedAt": "2026-12-04T07:19:01.006Z"
+  },
+  {
+   "category": "accessories",
+   "description": "Palm trees sunset gradient.",
+   "id": "beach-please-case",
+   "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/beach-please-case/01-main-white.jpg",
+   "images": [
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/beach-please-case/04-closeup-art.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/beach-please-case/05-benefits.jpg"
+   ],
+   "mrp": 699,
+   "name": "Beach Please Case",
+   "offerPrice": 594,
+   "price": 699,
+   "tags": [
+    "accessories",
+    "beach",
+    "case",
+    "please"
+   ],
+   "updatedAt": "2026-12-04T07:18:32.708Z"
   }
  ]
 }
