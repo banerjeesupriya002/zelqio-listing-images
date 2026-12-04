@@ -2455,6 +2455,26 @@
     "madhubani"
    ],
    "updatedAt": "2026-12-04T12:29:22.158Z"
+  },
+  {
+   "category": "accessories",
+   "description": "Laptop sticker set, generic icons.",
+   "id": "dev-stickers",
+   "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/dev-stickers/01-main-white.jpg",
+   "images": [
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/dev-stickers/04-closeup-art.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/dev-stickers/05-benefits.jpg"
+   ],
+   "mrp": 329,
+   "name": "Dev Stickers",
+   "offerPrice": 280,
+   "price": 329,
+   "tags": [
+    "accessories",
+    "dev",
+    "stickers"
+   ],
+   "updatedAt": "2026-12-04T12:30:26.892Z"
   }
  ]
 }
