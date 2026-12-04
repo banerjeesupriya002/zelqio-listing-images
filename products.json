@@ -3,10 +3,9 @@
  "updated": "2026-12-04",
  "products": [
   {
-   "id": "2027-family-budget-savings-planner-a5",
-   "name": "2027 Family Budget & Savings Planner (A5)",
    "category": "planners",
-   "price": 479,
+   "description": "Take charge of your family's money in 2027 with the ZELQIO Family Budget & Savings Planner.",
+   "id": "2027-family-budget-savings-planner-a5",
    "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/2027-family-budget-savings-planner-a5/main-image-2000-2000-white-no-text.jpg",
    "images": [
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/2027-family-budget-savings-planner-a5/open-spread-monthly-budget-tracker.jpg",
@@ -15,8 +14,10 @@
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/2027-family-budget-savings-planner-a5/infographic-3-benefits.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/2027-family-budget-savings-planner-a5/lifestyle-flat-lay-mockup.jpg"
    ],
-   "amazonUrl": "",
-   "description": "Take charge of your family's money in 2027 with the ZELQIO Family Budget & Savings Planner.",
+   "mrp": 479,
+   "name": "2027 Family Budget & Savings Planner (A5)",
+   "offerPrice": 407,
+   "price": 479,
    "tags": [
     "budget",
     "family",
@@ -25,9 +26,8 @@
     "planners",
     "savings"
    ],
-   "updated": "2026-11-27",
-   "mrp": 479,
-   "offerPrice": 407
+   "updatedAt": "2026-12-04T13:13:13.740Z",
+   "amazonUrl": ""
   },
   {
    "id": "kolkata-landmarks-jigsaw-puzzle-120-pcs",
@@ -142,11 +142,10 @@
    "offerPrice": 382
   },
   {
-   "id": "money-formulas-desk-mat-80-33-cm",
-   "name": "Money Formulas Desk Mat (80×33 cm)",
    "category": "desk-mats",
-   "price": 729,
-   "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/money-formulas-desk-mat-80-33-cm/main-white.jpg",
+   "description": "Keep the basics of personal finance in front of you every day.",
+   "id": "money-formulas-desk-mat-80-33-cm",
+   "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/money-formulas-desk-mat-80-33-cm/main-image-2000-2000-white-no-text.jpg",
    "images": [
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/money-formulas-desk-mat-80-33-cm/lifestyle-desk.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/money-formulas-desk-mat-80-33-cm/lifestyle-angle.jpg",
@@ -156,8 +155,10 @@
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/money-formulas-desk-mat-80-33-cm/size-guide.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/money-formulas-desk-mat-80-33-cm/benefits.jpg"
    ],
-   "amazonUrl": "",
-   "description": "Keep the basics of personal finance in front of you every day.",
+   "mrp": 729,
+   "name": "Money Formulas Desk Mat (80×33 cm)",
+   "offerPrice": 620,
+   "price": 729,
    "tags": [
     "desk",
     "desk-mats",
@@ -166,9 +167,8 @@
     "mat",
     "money"
    ],
-   "updated": "2026-11-27",
-   "mrp": 729,
-   "offerPrice": 620
+   "updatedAt": "2026-12-04T13:13:14.260Z",
+   "amazonUrl": ""
   },
   {
    "id": "bengali-bazaar-bag-typography-tote",
@@ -1777,7 +1777,7 @@
     "winter",
     "zelqio"
    ],
-   "updatedAt": "2026-12-04T07:56:14.203Z"
+   "updatedAt": "2026-12-04T07:54:19.653Z"
   },
   {
    "category": "wall-art",
@@ -1801,7 +1801,7 @@
     "wall-art",
     "zelqio"
    ],
-   "updatedAt": "2026-12-04T07:56:15.383Z"
+   "updatedAt": "2026-12-04T07:54:21.011Z"
   },
   {
    "category": "accessories",
@@ -1827,7 +1827,7 @@
     "pastel",
     "zelqio"
    ],
-   "updatedAt": "2026-12-04T07:56:16.887Z"
+   "updatedAt": "2026-12-04T07:54:22.162Z"
   },
   {
    "category": "drinkware",
@@ -1853,7 +1853,7 @@
     "secret",
     "zelqio"
    ],
-   "updatedAt": "2026-12-04T07:56:18.261Z"
+   "updatedAt": "2026-12-04T07:54:23.346Z"
   },
   {
    "category": "accessories",
@@ -1949,7 +1949,7 @@
     "road",
     "trip"
    ],
-   "updatedAt": "2026-12-04T12:26:01.736Z"
+   "updatedAt": "2026-12-04T13:07:32.272Z"
   },
   {
    "category": "accessories",
@@ -2034,7 +2034,7 @@
     "hoodie",
     "vinyl"
    ],
-   "updatedAt": "2026-12-04T12:26:57.230Z"
+   "updatedAt": "2026-12-04T13:07:32.837Z"
   },
   {
    "category": "apparel",
@@ -2055,7 +2055,7 @@
     "check",
     "sound"
    ],
-   "updatedAt": "2026-12-04T12:27:08.091Z"
+   "updatedAt": "2026-12-04T13:07:33.390Z"
   },
   {
    "category": "cushions",
@@ -2118,7 +2118,7 @@
     "clean",
     "girl"
    ],
-   "updatedAt": "2026-12-04T12:27:44.760Z"
+   "updatedAt": "2026-12-04T13:13:21.211Z"
   },
   {
    "category": "apparel",
@@ -2139,7 +2139,7 @@
     "minimal",
     "moon"
    ],
-   "updatedAt": "2026-12-04T12:27:33.888Z"
+   "updatedAt": "2026-12-04T13:07:33.928Z"
   },
   {
    "category": "accessories",
@@ -2475,6 +2475,353 @@
     "stickers"
    ],
    "updatedAt": "2026-12-04T12:30:26.892Z"
+  },
+  {
+   "category": "desk-mats",
+   "description": "Keep the Hindi barakhadi in front of your child every time they sit down to study.",
+   "id": "hindi-barakhadi-matra-study-desk-mat-for-kids-80-33-cm",
+   "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/hindi-barakhadi-matra-study-desk-mat-for-kids-80-33-cm/01-main-white.jpg",
+   "images": [],
+   "mrp": 719,
+   "name": "Hindi Barakhadi & Matra Study Desk Mat for Kids (80×33 cm)",
+   "offerPrice": 611,
+   "price": 719,
+   "tags": [
+    "barakhadi",
+    "desk",
+    "desk-mats",
+    "full-barakhadi-on-one-mat",
+    "hindi",
+    "kids",
+    "mat",
+    "matra",
+    "study"
+   ],
+   "updatedAt": "2026-12-04T13:13:14.719Z"
+  },
+  {
+   "category": "cushions",
+   "description": "Refresh your sofa in one go with the ZELQIO Bandhani Dot Cushion Cover Set of 3.",
+   "id": "zelqio-bandhani-dot-cushion-covers-set-of-3-for-sofa-16-16-in",
+   "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-bandhani-dot-cushion-covers-set-of-3-for-sofa-16-16-in/01-main-white.jpg",
+   "images": [
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-bandhani-dot-cushion-covers-set-of-3-for-sofa-16-16-in/02-lifestyle-sofa.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-bandhani-dot-cushion-covers-set-of-3-for-sofa-16-16-in/03-closeup-pattern.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-bandhani-dot-cushion-covers-set-of-3-for-sofa-16-16-in/04-whats-in-the-set.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-bandhani-dot-cushion-covers-set-of-3-for-sofa-16-16-in/05-size-guide.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-bandhani-dot-cushion-covers-set-of-3-for-sofa-16-16-in/06-benefits.jpg"
+   ],
+   "mrp": 1099,
+   "name": "ZELQIO Bandhani Dot Cushion Covers – Set of 3 for Sofa (16×16 in)",
+   "offerPrice": 934,
+   "price": 1099,
+   "tags": [
+    "bandhani",
+    "covers",
+    "cushion",
+    "cushions",
+    "dot",
+    "set-of-3-for-your-sofa",
+    "sofa",
+    "zelqio"
+   ],
+   "updatedAt": "2026-12-04T13:13:15.232Z"
+  },
+  {
+   "category": "apparel",
+   "description": "If you know, you know.",
+   "id": "zelqio-agli-local-pakad-lenge-mumbai-local-station-typography-oversized-tee",
+   "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-agli-local-pakad-lenge-mumbai-local-station-typography-oversized-tee/01-main-white.jpg",
+   "images": [
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-agli-local-pakad-lenge-mumbai-local-station-typography-oversized-tee/02-black-colourway.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-agli-local-pakad-lenge-mumbai-local-station-typography-oversized-tee/03-closeup-print.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-agli-local-pakad-lenge-mumbai-local-station-typography-oversized-tee/04-size-chart.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-agli-local-pakad-lenge-mumbai-local-station-typography-oversized-tee/05-whats-on-the-tee.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-agli-local-pakad-lenge-mumbai-local-station-typography-oversized-tee/06-benefits.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-agli-local-pakad-lenge-mumbai-local-station-typography-oversized-tee/07-train-lifestyle.jpg"
+   ],
+   "mrp": 999,
+   "name": "ZELQIO “Agli Local Pakad Lenge” Mumbai Local Station Typography Oversized Tee",
+   "offerPrice": 849,
+   "price": 999,
+   "tags": [
+    "agli",
+    "apparel",
+    "lenge",
+    "local",
+    "made-for-mumbai",
+    "mumbai",
+    "oversized",
+    "pakad",
+    "station",
+    "tee"
+   ],
+   "updatedAt": "2026-12-04T13:13:16.395Z"
+  },
+  {
+   "category": "cushions",
+   "description": "Dress your sofa for the season in one go with the ZELQIO Winter Star Cushion Cover Set of 3.",
+   "id": "zelqio-winter-star-cushion-covers-set-of-3-for-sofa-16-16-in",
+   "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-winter-star-cushion-covers-set-of-3-for-sofa-16-16-in/main-image-2000-2000-white-no-text.jpg",
+   "images": [
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-winter-star-cushion-covers-set-of-3-for-sofa-16-16-in/closeup-pattern.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-winter-star-cushion-covers-set-of-3-for-sofa-16-16-in/whats-in-the-set.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-winter-star-cushion-covers-set-of-3-for-sofa-16-16-in/size-guide.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-winter-star-cushion-covers-set-of-3-for-sofa-16-16-in/lifestyle-sofa.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-winter-star-cushion-covers-set-of-3-for-sofa-16-16-in/benefits.jpg"
+   ],
+   "mrp": 1089,
+   "name": "ZELQIO Winter Star Cushion Covers – Set of 3 for Sofa (16×16 in)",
+   "offerPrice": 926,
+   "price": 1089,
+   "tags": [
+    "covers",
+    "cushion",
+    "cushions",
+    "sofa",
+    "star",
+    "winter",
+    "zelqio"
+   ],
+   "updatedAt": "2026-12-04T13:13:16.851Z"
+  },
+  {
+   "category": "apparel",
+   "description": "A relaxed oversized tee with a big back print of the line “SIP KARO, CHILL KARO” in bold Hinglish lettering with a small rising-line doodle and a tiny ZELQIO…",
+   "id": "zelqio-sip-karo-chill-karo-hinglish-finance-oversized-tee",
+   "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-sip-karo-chill-karo-hinglish-finance-oversized-tee/01-main-white.jpg",
+   "images": [
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-sip-karo-chill-karo-hinglish-finance-oversized-tee/04-closeup-art.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-sip-karo-chill-karo-hinglish-finance-oversized-tee/05-benefits.jpg"
+   ],
+   "mrp": 929,
+   "name": "ZELQIO “SIP Karo, Chill Karo” Hinglish Finance Oversized Tee",
+   "offerPrice": 790,
+   "price": 929,
+   "tags": [
+    "apparel",
+    "chill",
+    "finance",
+    "hinglish",
+    "karo",
+    "oversized",
+    "sip",
+    "tee",
+    "zelqio"
+   ],
+   "updatedAt": "2026-12-04T13:13:17.302Z"
+  },
+  {
+   "category": "apparel",
+   "description": "A cosy New Year sweatshirt with the rhyme “नया साल, वही हाल – Naya Saal, Wahi Haal” and a small doodle checklist of resolutions marked “pending”.",
+   "id": "zelqio-new-year-hinglish-sweatshirt",
+   "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-new-year-hinglish-sweatshirt/01-main-white.jpg",
+   "images": [
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-new-year-hinglish-sweatshirt/04-closeup-art.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-new-year-hinglish-sweatshirt/05-benefits.jpg"
+   ],
+   "mrp": 1169,
+   "name": "ZELQIO “नया साल, वही हाल” New Year Hinglish Sweatshirt",
+   "offerPrice": 994,
+   "price": 1169,
+   "tags": [
+    "apparel",
+    "hinglish",
+    "new",
+    "sweatshirt",
+    "year",
+    "zelqio"
+   ],
+   "updatedAt": "2026-12-04T13:13:17.749Z"
+  },
+  {
+   "category": "accessories",
+   "description": "A clear hard case with the calm line “सब ठीक हो जाएगा” in clean Devanagari calligraphy and a small rising-sun line mark in navy and orange, camera area kept…",
+   "id": "zelqio-minimal-hindi-iphone-17-pro-max-clear-case",
+   "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-minimal-hindi-iphone-17-pro-max-clear-case/01-main-white.jpg",
+   "images": [
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-minimal-hindi-iphone-17-pro-max-clear-case/04-closeup-art.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-minimal-hindi-iphone-17-pro-max-clear-case/05-benefits.jpg"
+   ],
+   "mrp": 769,
+   "name": "ZELQIO “सब ठीक हो जाएगा” Minimal Hindi iPhone 17 Pro Max Clear Case",
+   "offerPrice": 654,
+   "price": 769,
+   "tags": [
+    "accessories",
+    "case",
+    "clear",
+    "hindi",
+    "iphone",
+    "max",
+    "minimal",
+    "pro",
+    "zelqio"
+   ],
+   "updatedAt": "2026-12-04T13:13:18.337Z"
+  },
+  {
+   "category": "planners",
+   "description": "Three A5 wiro-bound notebooks (150 plain pages) with original folk-style covers: a Warli village in terracotta, a kantha-stitch pattern in navy and a marigol…",
+   "id": "zelqio-indian-folk-pattern-a5-notebook-set-of-3",
+   "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-indian-folk-pattern-a5-notebook-set-of-3/01-main-white.jpg",
+   "images": [
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-indian-folk-pattern-a5-notebook-set-of-3/04-closeup-art.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-indian-folk-pattern-a5-notebook-set-of-3/05-benefits.jpg"
+   ],
+   "mrp": 649,
+   "name": "ZELQIO Indian Folk-Pattern A5 Notebook Set of 3",
+   "offerPrice": 552,
+   "price": 649,
+   "tags": [
+    "folk",
+    "indian",
+    "notebook",
+    "pattern",
+    "planners",
+    "zelqio"
+   ],
+   "updatedAt": "2026-12-04T13:13:18.814Z"
+  },
+  {
+   "category": "drinkware",
+   "description": "Two matching white enamel steel mugs, 11 oz, one saying “तू मेरी चाय” and the other “मैं तेरा बिस्कुट”, with a small cup-and-biscuit drawing on each.",
+   "id": "zelqio-couple-enamel-mug-set-of-2",
+   "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-couple-enamel-mug-set-of-2/01-main-white.jpg",
+   "images": [
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-couple-enamel-mug-set-of-2/04-closeup-art.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-couple-enamel-mug-set-of-2/05-benefits.jpg"
+   ],
+   "mrp": 789,
+   "name": "ZELQIO “तू मेरी चाय, मैं तेरा बिस्कुट” Couple Enamel Mug Set of 2",
+   "offerPrice": 671,
+   "price": 789,
+   "tags": [
+    "couple",
+    "drinkware",
+    "enamel",
+    "mug",
+    "zelqio"
+   ],
+   "updatedAt": "2026-12-04T13:13:19.278Z"
+  },
+  {
+   "category": "accessories",
+   "description": "An original Warli-style dance circle in white line art on a warm terracotta gradient, with small trees and huts at the edges and the camera cut-out kept clear.",
+   "id": "zelqio-warli-dance-circle-iphone-16-pro-max-clear-case",
+   "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-warli-dance-circle-iphone-16-pro-max-clear-case/01-main-white.jpg",
+   "images": [
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-warli-dance-circle-iphone-16-pro-max-clear-case/04-closeup-art.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-warli-dance-circle-iphone-16-pro-max-clear-case/05-benefits.jpg"
+   ],
+   "mrp": 769,
+   "name": "ZELQIO Warli Dance Circle iPhone 16 Pro Max Clear Case",
+   "offerPrice": 654,
+   "price": 769,
+   "tags": [
+    "accessories",
+    "case",
+    "circle",
+    "clear",
+    "dance",
+    "iphone",
+    "max",
+    "pro",
+    "warli",
+    "zelqio"
+   ],
+   "updatedAt": "2026-12-04T13:13:19.729Z"
+  },
+  {
+   "category": "apparel",
+   "description": "A relatable Hinglish slogan hoodie (“Alarm bajne do, hum nahi uth rahe”) with a small sleeping-sun icon, printed on Qikink TriLayer Comfort Hoodie UH24 (fron…",
+   "id": "zelqio-alarm-bajne-do-hinglish-winter-hoodie",
+   "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-alarm-bajne-do-hinglish-winter-hoodie/01-main-white.jpg",
+   "images": [
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-alarm-bajne-do-hinglish-winter-hoodie/04-closeup-art.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-alarm-bajne-do-hinglish-winter-hoodie/05-benefits.jpg"
+   ],
+   "mrp": 1289,
+   "name": "ZELQIO “Alarm Bajne Do” Hinglish Winter Hoodie",
+   "offerPrice": 1096,
+   "price": 1289,
+   "tags": [
+    "alarm",
+    "apparel",
+    "bajne",
+    "hinglish",
+    "hoodie",
+    "winter",
+    "zelqio"
+   ],
+   "updatedAt": "2026-12-04T13:13:20.184Z"
+  },
+  {
+   "category": "accessories",
+   "description": "A fine gold-and-white constellation line-art design (12 zodiac signs sold as 12 variants of one listing) on a clear case, kept clear of the camera cut-out.",
+   "id": "zelqio-zodiac-constellation-line-art-iphone-16-clear-case",
+   "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-zodiac-constellation-line-art-iphone-16-clear-case/01-main-white.jpg",
+   "images": [
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-zodiac-constellation-line-art-iphone-16-clear-case/04-closeup-art.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-zodiac-constellation-line-art-iphone-16-clear-case/05-benefits.jpg"
+   ],
+   "mrp": 769,
+   "name": "ZELQIO Zodiac Constellation Line-Art iPhone 16 Clear Case",
+   "offerPrice": 654,
+   "price": 769,
+   "tags": [
+    "accessories",
+    "art",
+    "case",
+    "clear",
+    "constellation",
+    "iphone",
+    "line",
+    "zelqio",
+    "zodiac"
+   ],
+   "updatedAt": "2026-12-04T13:13:20.768Z"
+  },
+  {
+   "category": "accessories",
+   "description": "Stars, cherries, flames, butterflies.",
+   "id": "y2k-icons-stickers",
+   "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/y2k-icons-stickers/01-main-white.jpg",
+   "images": [
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/y2k-icons-stickers/04-closeup-art.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/y2k-icons-stickers/05-benefits.jpg"
+   ],
+   "mrp": 369,
+   "name": "Y2K Icons Stickers",
+   "offerPrice": 314,
+   "price": 369,
+   "tags": [
+    "accessories",
+    "icons",
+    "stickers"
+   ],
+   "updatedAt": "2026-12-04T13:13:21.742Z"
+  },
+  {
+   "category": "apparel",
+   "description": "Embroidery-style paw.",
+   "id": "rescue-mom-cap",
+   "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/rescue-mom-cap/01-main-white.jpg",
+   "images": [
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/rescue-mom-cap/04-closeup-art.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/rescue-mom-cap/05-benefits.jpg"
+   ],
+   "mrp": 829,
+   "name": "Rescue Mom Cap",
+   "offerPrice": 705,
+   "price": 829,
+   "tags": [
+    "apparel",
+    "cap",
+    "mom",
+    "rescue"
+   ],
+   "updatedAt": "2026-12-04T13:13:22.374Z"
   }
  ]
 }
