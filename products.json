@@ -1971,6 +1971,28 @@
     "travel"
    ],
    "updatedAt": "2026-12-04T12:26:29.809Z"
+  },
+  {
+   "category": "cushions",
+   "description": "Humour travel.",
+   "id": "home-is-where-the-wifi-is-cushion",
+   "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/home-is-where-the-wifi-is-cushion/01-main-white.jpg",
+   "images": [
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/home-is-where-the-wifi-is-cushion/04-closeup-art.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/home-is-where-the-wifi-is-cushion/05-benefits.jpg"
+   ],
+   "mrp": 499,
+   "name": "Home Is Where The Wifi Is Cushion",
+   "offerPrice": 424,
+   "price": 499,
+   "tags": [
+    "cushion",
+    "cushions",
+    "home",
+    "where",
+    "wifi"
+   ],
+   "updatedAt": "2026-12-04T12:26:35.293Z"
   }
  ]
 }
