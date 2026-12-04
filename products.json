@@ -1576,6 +1576,27 @@
     "stickers"
    ],
    "updatedAt": "2026-12-04T07:26:00.819Z"
+  },
+  {
+   "category": "apparel",
+   "description": "Evil-eye nazar motif (generic).",
+   "id": "lucky-charm-sweatshirt",
+   "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/lucky-charm-sweatshirt/01-main-white.jpg",
+   "images": [
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/lucky-charm-sweatshirt/04-closeup-art.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/lucky-charm-sweatshirt/05-benefits.jpg"
+   ],
+   "mrp": 1089,
+   "name": "Lucky Charm Sweatshirt",
+   "offerPrice": 926,
+   "price": 1089,
+   "tags": [
+    "apparel",
+    "charm",
+    "lucky",
+    "sweatshirt"
+   ],
+   "updatedAt": "2026-12-04T07:26:51.492Z"
   }
  ]
 }
