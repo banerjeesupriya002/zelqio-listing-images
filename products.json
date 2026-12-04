@@ -2056,6 +2056,27 @@
     "sound"
    ],
    "updatedAt": "2026-12-04T12:27:08.091Z"
+  },
+  {
+   "category": "cushions",
+   "description": "Sound-wave gradient.",
+   "id": "mellow-mood-cushion",
+   "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/mellow-mood-cushion/01-main-white.jpg",
+   "images": [
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/mellow-mood-cushion/04-closeup-art.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/mellow-mood-cushion/05-benefits.jpg"
+   ],
+   "mrp": 499,
+   "name": "Mellow Mood Cushion",
+   "offerPrice": 424,
+   "price": 499,
+   "tags": [
+    "cushion",
+    "cushions",
+    "mellow",
+    "mood"
+   ],
+   "updatedAt": "2026-12-04T12:27:28.477Z"
   }
  ]
 }
