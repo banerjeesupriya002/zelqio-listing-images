@@ -3,7 +3,7 @@
 <head><link rel="icon" href="logo-192.png"><link rel="apple-touch-icon" href="logo-192.png">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>ZELQIO</title>
+<title>ZELQIO | Aesthetic Desk Mats, Cushion Covers, Tees, Mugs &amp; Gifts | Made in India</title>
 <meta name="description" content="ZELQIO - bold, made-to-order designs for your desk, sofa, table and everyday carry. Made in India.">
 <meta name="theme-color" content="#07070d">
 <meta name="google-site-verification" content="wAQmkw_H8Qahlo2KKQvqNffEq78Vc8kTlN1Wgv8RLH4">
@@ -250,12 +250,54 @@ nav .lk .bagb{margin:0;padding:6px 14px}
 .bgrm{background:#4a1428;border-radius:16px;opacity:0;transition:opacity .15s}
 .bgi.sw .bgrm{opacity:1}
 @media(max-width:640px){nav .lk a{padding:6px 6px;white-space:nowrap;font-size:.8rem}nav .lk .bagb{padding:6px 8px;margin:0;display:flex;align-items:center}.bdg{right:-2px}}
+
+/* nav v2: search, sign in, bag */
+nav .lk{display:flex;align-items:center}
+nav .lk .nv{display:inline-flex;align-items:center;gap:7px}
+nav .lk .nv svg{width:18px;height:18px;flex:none}
+nav .lk .nh svg,nav .lk a[href="#picker"] svg{display:none}
+nav .lk .nsr{display:none}
+nav .lk .nac{color:var(--fg);border:1px solid var(--bd);border-radius:99px;padding:7px 14px}
+nav .lk .nac:hover{border-color:var(--b)}
+.bagb{color:#fff!important;background:linear-gradient(90deg,var(--a),var(--c));border-radius:99px;padding:8px 16px!important;gap:7px;font:inherit;font-size:.9rem;font-weight:700}
+.bagb .bdg{position:static;transform:none;background:#fff;color:#111;min-width:20px;height:20px;line-height:20px;border-radius:10px;display:inline-block}
+.bagb .bdg:not(.on){display:none}
+.sbx{flex:1;max-width:420px;margin:0 28px;display:flex;align-items:center;gap:10px;padding:9px 16px;border-radius:99px;border:1px solid var(--bd);background:rgba(255,255,255,.06);color:var(--mut);font:inherit;font-size:.9rem;cursor:text;text-align:left}
+.sbx:hover{border-color:var(--b);color:var(--fg)}
+.sbx svg,.msb svg{width:18px;height:18px;flex:none}
+#mtop{display:none}
+#srch{position:fixed;inset:0;z-index:80;display:none;background:rgba(3,3,8,.86);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+#srch.on{display:block}
+#srch .sp{max-width:1100px;margin:0 auto;height:100%;display:flex;flex-direction:column;padding:18px 5vw 0}
+#srch .sh{display:flex;align-items:center;gap:10px;padding:6px 6px 6px 16px;border-radius:99px;border:1px solid var(--b);background:#101019;box-shadow:0 10px 40px rgba(0,229,255,.15)}
+#srch .sh svg{width:20px;height:20px;color:var(--mut);flex:none}
+#sq{flex:1;min-width:0;background:none;border:0;outline:0;color:var(--fg);font:inherit;font-size:1.05rem;padding:10px 0}
+#sq::-webkit-search-cancel-button{display:none}
+.scl{width:40px;height:40px;border-radius:50%;border:1px solid var(--bd);background:rgba(255,255,255,.05);color:var(--fg);cursor:pointer;flex:none}
+#srch .sbody{flex:1;overflow-y:auto;-webkit-overflow-scrolling:touch;overscroll-behavior:contain;padding:18px 0 40px}
+#srch .sm{color:var(--mut);font-size:.9rem;margin:4px 4px 14px}
+#srch .sgg{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
+#srch .grid{grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:16px}
+@media(max-width:640px){
+#mtop{display:flex;position:fixed;top:0;left:0;right:0;z-index:30;align-items:center;gap:12px;padding:calc(10px + env(safe-area-inset-top)) 4vw 10px;background:rgba(7,7,13,.9);border-bottom:1px solid var(--bd)}
+#mtop .logo{font-size:1rem;flex:none}
+.msb{flex:1;display:flex;align-items:center;gap:8px;padding:9px 14px;border-radius:99px;border:1px solid var(--bd);background:rgba(255,255,255,.06);color:var(--mut);font:inherit;font-size:.88rem;text-align:left;cursor:text}
+.sbx,nav .lk .nab{display:none}
+nav .lk{justify-content:space-around}
+nav .lk .nv,nav .lk .nsr{display:flex;flex-direction:column;align-items:center;gap:3px;padding:4px 6px!important;margin:0!important;font-size:.68rem!important;color:var(--mut);background:none;border:0;border-radius:0;font-weight:500;min-width:52px;position:relative}
+nav .lk .nv svg,nav .lk .nh svg,nav .lk a[href="#picker"] svg{display:block;width:22px;height:22px}
+nav .lk .nac{color:var(--mut)}
+nav .lk .bagb{color:var(--fg)!important;background:none!important}
+nav .lk .bagb .bdg{position:absolute;top:-2px;right:6px;background:linear-gradient(90deg,var(--a),var(--c));color:#fff;min-width:18px;height:18px;line-height:18px;font-size:.65rem}
+#srch .sp{padding:calc(12px + env(safe-area-inset-top)) 4vw 0}
+#srch .grid{grid-template-columns:1fr 1fr;gap:12px}
+}
 </style>
 </head>
 <body>
 <div id="intro"><div class="stg"><div class="ib"><div class="bx"></div><div class="ld"></div></div><div class="ch" style="--x:-125;--y:-60;--d:.05s">Desk Mats</div><div class="ch" style="--x:-70;--y:-140;--d:.15s">Cushions</div><div class="ch" style="--x:0;--y:-185;--d:.25s">Puzzles</div><div class="ch" style="--x:70;--y:-140;--d:.35s">Planners</div><div class="ch" style="--x:125;--y:-60;--d:.45s">Totes</div><div class="lg"><img src="logo-400.webp" alt="ZELQIO" width="400" height="400"></div></div><div class="tp">TAP TO OPEN</div><div class="it">Made for your everyday</div><div class="sk">SKIP</div></div>
 <div class="orb o1"></div><div class="orb o2"></div><div class="orb o3"></div>
-<nav><a class="logo" href="#top">ZELQIO</a><div class="lk"><a href="#top">Home</a><a href="#picker">Categories</a><a href="#about">About</a><a href="orders.html">My orders</a><button class="bagb" id="bagb" aria-label="Open bag"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8h12l-1 12H7L6 8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg><i class="bdg"></i></button></div></nav>
+<nav><a class="logo" href="#top">ZELQIO</a><button class="sbx" id="sbx" type="button" aria-label="Search products"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><span>Search tees, mugs, cushions…</span></button><div class="lk"><a href="#top" class="nv nh"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/></svg><span>Home</span></a><a href="#picker" class="nv"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg><span>Shop</span></a><a href="#about" class="nab">About</a><button class="nv nsr" id="nsr" type="button" aria-label="Search products"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><span>Search</span></button><a href="orders.html" class="nv nac" id="nac"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg><span id="nacl">Sign in</span></a><button class="bagb nv" id="bagb" type="button" aria-label="Open bag"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8h12l-1 12H7L6 8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg><span>Bag</span><i class="bdg"></i></button></div></nav><div id="mtop"><a class="logo" href="#top">ZELQIO</a><button class="msb" id="msb" type="button" aria-label="Search products"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><span>Search products</span></button></div><div id="srch" role="dialog" aria-modal="true" aria-label="Search products"><div class="sp"><div class="sh"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><input id="sq" type="search" placeholder="Search tees, mugs, cushions, desk mats…" autocomplete="off" enterkeyhint="search" aria-label="Search products"><button class="scl" id="scl" type="button" aria-label="Close search">✕</button></div><div class="sbody" id="sres"></div></div></div>
 <header class="hero" id="top">
 <div class="tag">Made to order &middot; Designed in India</div>
 <h1>ZELQIO</h1>
@@ -345,18 +387,19 @@ var onscr=true;try{new IntersectionObserver(function(es){onscr=es.some(function(
 setInterval(function(){if(auto&&onscr&&!document.hidden&&!reduce&&keys.length){pos+=1;layout();upd()}},3800);
 function fromHash(){var k=ZC.strict(decodeURIComponent(location.hash.slice(1)));if(!k)return;if(by[k]){pos=keys.indexOf(k);auto=false;layout();upd();pick(k)}else{$("picker").scrollIntoView({behavior:"smooth"})}}
 addEventListener("hashchange",fromHash);
-function pick(k){
-cat=k;if(location.hash.slice(1)!==k)try{history.replaceState(null,"","#"+k)}catch(e){}var f=info(k);var list=by[k]||[];
-$("stitle").textContent=f[0];$("ssub").textContent=list.length+(list.length===1?" design":" designs")+" · "+f[3];
-var ch=$("chips");ch.textContent="";keys.forEach(function(x){var b=document.createElement("button");b.className="chip"+(x===k?" on":"");b.textContent=info(x)[1]+" "+info(x)[0];b.onclick=function(){pick(x)};ch.appendChild(b)});
-var g=$("grid");g.textContent="";
-list.forEach(function(p,i){var b=document.createElement("button");b.className="pc";b.style.animationDelay=(Math.min(i,5)*50)+"ms";
+function card(p,i){var b=document.createElement("button");b.className="pc";b.style.animationDelay=(Math.min(i,5)*50)+"ms";
 var o=offer(p),m=mrp(p),off=Math.round((1-o/m)*100);
 b.innerHTML='<div class="im"><img loading="lazy" decoding="async" width="600" height="600" alt=""></div><div class="in"><div class="nm">'+esc(p.name)+'</div><div class="pr"><span class="of">'+RS+fmt(o)+'</span>'+(off>0?'<s>'+RS+fmt(m)+'</s><em>'+off+'% off</em>':'')+'</div></div>';
 var ci=b.querySelector("img"),imd=ci.parentNode;ci.alt=p.name||"ZELQIO product";photo(ci,imgs(p),p.name,"",function(){imd.classList.add("ok")},600);
 var qa=document.createElement("span");qa.className="qa";qa.setAttribute("role","button");qa.setAttribute("data-id",p.id);qa.setAttribute("aria-label","Add "+(p.name||"product")+" to bag");qa.textContent="+";imd.appendChild(qa);
 qa.onclick=function(e){e.stopPropagation();bagAdd(p,1);fly(ci,$("bagb"));if(!reduce)bump($("bagbar"))};
-b.onclick=function(){openP(p)};g.appendChild(b)});bagUpd();
+b.onclick=function(){openP(p)};return b}
+function pick(k){
+cat=k;if(location.hash.slice(1)!==k)try{history.replaceState(null,"","#"+k)}catch(e){}var f=info(k);var list=by[k]||[];
+$("stitle").textContent=f[0];$("ssub").textContent=list.length+(list.length===1?" design":" designs")+" · "+f[3];
+var ch=$("chips");ch.textContent="";keys.forEach(function(x){var b=document.createElement("button");b.className="chip"+(x===k?" on":"");b.textContent=info(x)[1]+" "+info(x)[0];b.onclick=function(){pick(x)};ch.appendChild(b)});
+var g=$("grid");g.textContent="";
+list.forEach(function(p,i){g.appendChild(card(p,i))});bagUpd();
 $("shop").classList.add("on");setTimeout(function(){$("shop").scrollIntoView({behavior:"smooth"})},60)}
 var cp=null,qty=1,idt=null,gu=null,view="p",gi=0;
 var shy=0,hist=false;
@@ -463,7 +506,7 @@ h+='</select><label class="ck"><input type="checkbox" id="fk"><span>I agree to t
 return h}
 function loadJs(src){return new Promise(function(res,rej){var s=document.createElement("script");s.src=src;s.async=true;s.onload=res;s.onerror=rej;document.head.appendChild(s)})}
 function jwt(t){try{var b=t.split(".")[1].replace(/-/g,"+").replace(/_/g,"/");return JSON.parse(decodeURIComponent(escape(atob(b))))}catch(e){return null}}
-function showForm(){var f=$("fm");if(!f)return;f.style.display="grid";$("gs").style.display="none";$("who").textContent="Signed in as "+(gu.email||"");if(gu.name&&!$("fn").value)$("fn").value=gu.name}
+function showForm(){try{if(gu&&(gu.given_name||gu.name))localStorage.setItem("zq_user",gu.given_name||gu.name)}catch(e){}accUpd();var f=$("fm");if(!f)return;f.style.display="grid";$("gs").style.display="none";$("who").textContent="Signed in as "+(gu.email||"");if(gu.name&&!$("fn").value)$("fn").value=gu.name}
 function wireCheckout(onBack){
 $("bk").onclick=onBack;
 if(!ready())return;
@@ -612,6 +655,30 @@ bg.addEventListener("pointermove",function(e){if(sy!=null)py=e.clientY-sy},true)
 function up(){if(sy!=null&&py>80)closeBag();sy=null;py=0}
 bg.addEventListener("pointerup",up,true);bg.addEventListener("pointercancel",up,true)})();
 addEventListener("storage",function(e){if(e.key===BK){bagLoad();bagUpd();if($("bag").classList.contains("on")&&bstep==="b")renderBag()}});
+
+/* ---- Search ---- */
+function norm(t){return String(t||"").toLowerCase().replace(/t[\s-]?shirts?/g,"tee").replace(/[^a-z0-9ऀ-෿ ]+/g," ")}
+var SYN={tshirt:"tee",tees:"tee",shirt:"tee",mugs:"mug",cushions:"cushion",pillow:"cushion",covers:"cover",bags:"tote",bag:"tote",bottles:"bottle",cases:"case",cover:"case",phone:"case",iphone:"case",hoodies:"hoodie",sweatshirts:"sweatshirt",caps:"cap",hat:"cap",stickers:"sticker",posters:"poster",puzzles:"puzzle",notebooks:"notebook",diary:"notebook",mats:"mat",gifts:"gift"};
+function hay(p){if(!p._h)p._h=" "+norm([p.name,String(p.category).replace(/-/g," "),(p.tags||[]).join(" "),p.description].join(" ")).replace(/\s+/g," ")+" ";return p._h}
+function find(q){var w=norm(q).split(/\s+/).filter(Boolean);if(!w.length)return[];
+var r=[];products.forEach(function(p){var h=hay(p),nm=" "+norm(p.name)+" ",sc=0,ok=w.every(function(t){var a=SYN[t];function has(x,y){if(!y)return false;if(y.length>3)return x.indexOf(" "+y)>=0;return x.indexOf(" "+y+" ")>=0||x.indexOf(" "+y+"s ")>=0}var hit=has(h,t)||has(h,a)||(t.length>3&&t.slice(-1)==="s"&&has(h,t.slice(0,-1)));if(hit&&(has(nm,t)||has(nm,a)))sc+=2;return hit});if(ok)r.push([sc,p])});
+r.sort(function(a,b){return b[0]-a[0]});return r.map(function(x){return x[1]})}
+var sT=0,sOpen=false;
+function sRender(){var q=$("sq").value.trim(),box=$("sres");box.textContent="";
+if(!q){var m=document.createElement("div");m.className="sm";m.textContent=products.length?"Browse a category or type what you're looking for":"Loading products…";box.appendChild(m);
+var gg=document.createElement("div");gg.className="sgg";keys.forEach(function(k){var b=document.createElement("button");b.className="chip";b.textContent=info(k)[1]+" "+info(k)[0];b.onclick=function(){closeSearch();pos=keys.indexOf(k);auto=false;layout();upd();pick(k)};gg.appendChild(b)});box.appendChild(gg);return}
+var res=find(q),m2=document.createElement("div");m2.className="sm";m2.textContent=res.length?res.length+(res.length===1?" result":" results")+" for “"+q+"”":"No products found for “"+q+"”. Try another word, like tee, mug or cushion.";box.appendChild(m2);
+var g=document.createElement("div");g.className="grid";res.slice(0,60).forEach(function(p,i){var b=card(p,i);b.onclick=function(){closeSearch();openP(p)};g.appendChild(b)});box.appendChild(g)}
+function openSearch(){if(sOpen)return;sOpen=true;$("srch").classList.add("on");document.body.style.overflow="hidden";sRender();setTimeout(function(){$("sq").focus()},30)}
+function closeSearch(){if(!sOpen)return;sOpen=false;$("srch").classList.remove("on");document.body.style.overflow=""}
+$("sbx").onclick=openSearch;$("nsr").onclick=openSearch;$("msb").onclick=openSearch;$("scl").onclick=closeSearch;
+$("sq").addEventListener("input",function(){clearTimeout(sT);sT=setTimeout(sRender,120)});
+$("sq").addEventListener("keydown",function(e){if(e.key==="Enter"){e.preventDefault();this.blur()}});
+$("srch").addEventListener("click",function(e){if(e.target===$("srch"))closeSearch()});
+document.addEventListener("keydown",function(e){if(sOpen&&e.key==="Escape"){e.stopImmediatePropagation();closeSearch();return}
+if(!sOpen&&e.key==="/"&&!/input|textarea|select/i.test((document.activeElement||{}).tagName||"")&&!$("ov").classList.contains("on")&&!$("bag").classList.contains("on")){e.preventDefault();openSearch()}},true);
+function accUpd(){var n="";try{n=localStorage.getItem("zq_user")||""}catch(e){}var el=$("nacl");if(el)el.textContent=n?"Hi, "+n.split(" ")[0].slice(0,12):"Sign in"}
+accUpd();addEventListener("storage",function(e){if(e.key==="zq_user")accUpd()});
 fetch("products.json?v="+Date.now()).then(function(r){return r.json()}).then(function(j){
 products=(j.products||[]).filter(function(p){return p&&p.id&&p.price&&!p.hidden});
 if(typeof j.discountPercent==="number")disc=j.discountPercent;
