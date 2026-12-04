@@ -2222,6 +2222,27 @@
     "mug"
    ],
    "updatedAt": "2026-12-04T12:28:05.369Z"
+  },
+  {
+   "category": "planners",
+   "description": "Cream cover with serif title.",
+   "id": "aesthetic-planner-notebook",
+   "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/aesthetic-planner-notebook/01-main-white.jpg",
+   "images": [
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/aesthetic-planner-notebook/04-closeup-art.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/aesthetic-planner-notebook/05-benefits.jpg"
+   ],
+   "mrp": 579,
+   "name": "Aesthetic Planner Notebook",
+   "offerPrice": 492,
+   "price": 579,
+   "tags": [
+    "aesthetic",
+    "notebook",
+    "planner",
+    "planners"
+   ],
+   "updatedAt": "2026-12-04T12:28:10.745Z"
   }
  ]
 }
