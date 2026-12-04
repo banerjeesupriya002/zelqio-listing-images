@@ -2243,6 +2243,28 @@
     "planners"
    ],
    "updatedAt": "2026-12-04T12:28:10.745Z"
+  },
+  {
+   "category": "totes",
+   "description": "Paw trail.",
+   "id": "paw-print-tote",
+   "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/paw-print-tote/01-main-white.jpg",
+   "images": [
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/paw-print-tote/04-closeup-art.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/paw-print-tote/05-benefits.jpg"
+   ],
+   "mrp": 689,
+   "name": "Paw Print Tote",
+   "offerPrice": 586,
+   "price": 689,
+   "tags": [
+    "original-design-–-paw-trail.",
+    "paw",
+    "print",
+    "tote",
+    "totes"
+   ],
+   "updatedAt": "2026-12-04T12:28:27.185Z"
   }
  ]
 }
