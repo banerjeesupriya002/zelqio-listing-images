@@ -528,11 +528,12 @@ function loadJs(src){return new Promise(function(res,rej){var s=document.createE
 function jwt(t){try{var b=t.split(".")[1].replace(/-/g,"+").replace(/_/g,"/");return JSON.parse(decodeURIComponent(escape(atob(b))))}catch(e){return null}}
 function showForm(){try{if(gu&&(gu.given_name||gu.name))localStorage.setItem("zq_user",gu.given_name||gu.name)}catch(e){}accUpd();var f=$("fm");if(!f)return;f.style.display="grid";$("gs").style.display="none";$("who").textContent="Signed in as "+(gu.email||"");if(gu.name&&!$("fn").value)$("fn").value=gu.name}
 function wireCheckout(onBack){
+if(!idt){try{var st=localStorage.getItem("zct");var sp=st&&jwt(st);if(sp&&sp.exp*1000>Date.now()+120000){idt=st;gu=sp}}catch(e){}}
 $("bk").onclick=onBack;
 if(!ready())return;
 if(idt&&gu){showForm()}else{
 loadJs("https://accounts.google.com/gsi/client").then(function(){
-google.accounts.id.initialize({client_id:C.googleClientId,callback:function(r){idt=r.credential;gu=jwt(idt);if(gu)showForm()}});
+google.accounts.id.initialize({client_id:C.googleClientId,callback:function(r){idt=r.credential;gu=jwt(idt);try{localStorage.setItem("zct",idt);sessionStorage.setItem("zct",idt)}catch(e){}if(gu)showForm()}});
 google.accounts.id.renderButton($("gs"),{theme:"filled_black",size:"large",shape:"pill",text:"continue_with"})
 }).catch(function(){$("gs").textContent="Could not load Google sign-in. Please check your connection."})}
 var pay=$("pay");if(pay)pay.onclick=doPay}
