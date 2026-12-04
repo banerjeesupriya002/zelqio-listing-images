@@ -2098,6 +2098,27 @@
     "star"
    ],
    "updatedAt": "2026-12-04T12:27:39.318Z"
+  },
+  {
+   "category": "apparel",
+   "description": "Small embroidery-style heart.",
+   "id": "clean-girl-cap",
+   "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/clean-girl-cap/01-main-white.jpg",
+   "images": [
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/clean-girl-cap/04-closeup-art.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/clean-girl-cap/05-benefits.jpg"
+   ],
+   "mrp": 789,
+   "name": "Clean Girl Cap",
+   "offerPrice": 671,
+   "price": 789,
+   "tags": [
+    "apparel",
+    "cap",
+    "clean",
+    "girl"
+   ],
+   "updatedAt": "2026-12-04T12:27:44.760Z"
   }
  ]
 }
