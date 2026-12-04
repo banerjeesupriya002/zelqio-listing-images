@@ -1260,6 +1260,27 @@
     "under"
    ],
    "updatedAt": "2026-12-04T07:18:36.735Z"
+  },
+  {
+   "category": "accessories",
+   "description": "Guitar, mic, vinyl, amp.",
+   "id": "music-notes-stickers",
+   "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/music-notes-stickers/01-main-white.jpg",
+   "images": [
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/music-notes-stickers/04-closeup-art.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/music-notes-stickers/05-benefits.jpg"
+   ],
+   "mrp": 329,
+   "name": "Music Notes Stickers",
+   "offerPrice": 280,
+   "price": 329,
+   "tags": [
+    "accessories",
+    "music",
+    "notes",
+    "stickers"
+   ],
+   "updatedAt": "2026-12-04T07:18:55.345Z"
   }
  ]
 }
