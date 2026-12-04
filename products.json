@@ -2160,6 +2160,26 @@
     "cassette"
    ],
    "updatedAt": "2026-12-04T12:27:02.632Z"
+  },
+  {
+   "category": "drinkware",
+   "description": "Hand-drawn daisies.",
+   "id": "daisy-bottle",
+   "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/daisy-bottle/01-main-white.jpg",
+   "images": [
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/daisy-bottle/04-closeup-art.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/daisy-bottle/05-benefits.jpg"
+   ],
+   "mrp": 729,
+   "name": "Daisy Bottle",
+   "offerPrice": 620,
+   "price": 729,
+   "tags": [
+    "bottle",
+    "daisy",
+    "drinkware"
+   ],
+   "updatedAt": "2026-12-04T12:28:21.573Z"
   }
  ]
 }
