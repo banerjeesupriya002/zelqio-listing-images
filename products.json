@@ -1514,6 +1514,26 @@
     "zodiac"
    ],
    "updatedAt": "2026-12-04T07:26:17.990Z"
+  },
+  {
+   "category": "accessories",
+   "description": "12 signs set.",
+   "id": "zodiac-stickers",
+   "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zodiac-stickers/01-main-white.jpg",
+   "images": [
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zodiac-stickers/04-closeup-art.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zodiac-stickers/05-benefits.jpg"
+   ],
+   "mrp": 329,
+   "name": "Zodiac Stickers",
+   "offerPrice": 280,
+   "price": 329,
+   "tags": [
+    "accessories",
+    "stickers",
+    "zodiac"
+   ],
+   "updatedAt": "2026-12-04T07:26:31.317Z"
   }
  ]
 }
