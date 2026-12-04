@@ -1217,6 +1217,27 @@
     "explorer"
    ],
    "updatedAt": "2026-12-04T07:17:57.142Z"
+  },
+  {
+   "category": "wall-art",
+   "description": "Vintage-style winding road poster (generic, no logos).",
+   "id": "ladakh-roads-poster",
+   "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/ladakh-roads-poster/01-main-white.jpg",
+   "images": [
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/ladakh-roads-poster/04-closeup-art.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/ladakh-roads-poster/05-benefits.jpg"
+   ],
+   "mrp": 389,
+   "name": "Ladakh Roads Poster",
+   "offerPrice": 331,
+   "price": 389,
+   "tags": [
+    "ladakh",
+    "poster",
+    "roads",
+    "wall-art"
+   ],
+   "updatedAt": "2026-12-04T07:18:27.062Z"
   }
  ]
 }
