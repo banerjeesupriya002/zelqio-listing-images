@@ -1,0 +1,20 @@
+name: Rebuild SEO pages
+on:
+  push:
+    branches: [main]
+    paths: ["products.json", "build-seo.py"]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 build-seo.py
+      - run: |
+          git config user.name "ZELQIO studio"
+          git config user.email "studio@zelqio.in"
+          git add -A p c sitemap.xml products.xml index.html
+          git diff --cached --quiet || git commit -m "Rebuild SEO pages, sitemap and product feed"
+          git push
