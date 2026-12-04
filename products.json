@@ -2822,6 +2822,200 @@
     "rescue"
    ],
    "updatedAt": "2026-12-04T13:13:22.374Z"
+  },
+  {
+   "category": "apparel",
+   "description": "Playful.",
+   "id": "woof-wednesday-sweatshirt",
+   "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/woof-wednesday-sweatshirt/01-main-white.jpg",
+   "images": [
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/woof-wednesday-sweatshirt/04-closeup-art.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/woof-wednesday-sweatshirt/05-benefits.jpg"
+   ],
+   "mrp": 1129,
+   "name": "Woof Wednesday Sweatshirt",
+   "offerPrice": 960,
+   "price": 1129,
+   "tags": [
+    "apparel",
+    "original-design-–-playful.",
+    "sweatshirt",
+    "wednesday",
+    "woof"
+   ],
+   "updatedAt": "2026-12-04T13:13:22.817Z"
+  },
+  {
+   "category": "cushions",
+   "description": "Code snippet pillow, generic.",
+   "id": "stack-overflow-of-dreams-cushion",
+   "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/stack-overflow-of-dreams-cushion/01-main-white.jpg",
+   "images": [
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/stack-overflow-of-dreams-cushion/04-closeup-art.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/stack-overflow-of-dreams-cushion/05-benefits.jpg"
+   ],
+   "mrp": 519,
+   "name": "Stack Overflow Of Dreams Cushion",
+   "offerPrice": 441,
+   "price": 519,
+   "tags": [
+    "cushion",
+    "cushions",
+    "dreams",
+    "overflow",
+    "stack"
+   ],
+   "updatedAt": "2026-12-04T13:13:23.430Z"
+  },
+  {
+   "category": "apparel",
+   "description": "Humour.",
+   "id": "cloud-is-just-someone-s-computer-tee",
+   "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/cloud-is-just-someone-s-computer-tee/01-main-white.jpg",
+   "images": [
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/cloud-is-just-someone-s-computer-tee/04-closeup-art.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/cloud-is-just-someone-s-computer-tee/05-benefits.jpg"
+   ],
+   "mrp": 869,
+   "name": "Cloud Is Just Someone's Computer Tee",
+   "offerPrice": 739,
+   "price": 869,
+   "tags": [
+    "apparel",
+    "cloud",
+    "computer",
+    "just",
+    "original-design-–-humour.",
+    "someone",
+    "tee"
+   ],
+   "updatedAt": "2026-12-04T13:13:23.877Z"
+  },
+  {
+   "category": "drinkware",
+   "description": "Three-sign graphic.",
+   "id": "sun-moon-rising-mug",
+   "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/sun-moon-rising-mug/01-main-white.jpg",
+   "images": [
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/sun-moon-rising-mug/04-closeup-art.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/sun-moon-rising-mug/05-benefits.jpg"
+   ],
+   "mrp": 789,
+   "name": "Sun Moon Rising Mug",
+   "offerPrice": 671,
+   "price": 789,
+   "tags": [
+    "drinkware",
+    "moon",
+    "mug",
+    "rising",
+    "sun"
+   ],
+   "updatedAt": "2026-12-04T13:13:24.391Z"
+  },
+  {
+   "category": "accessories",
+   "description": "Birth-chart wheel.",
+   "id": "astro-chart-case",
+   "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/astro-chart-case/01-main-white.jpg",
+   "images": [
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/astro-chart-case/04-closeup-art.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/astro-chart-case/05-benefits.jpg"
+   ],
+   "mrp": 799,
+   "name": "Astro Chart Case",
+   "offerPrice": 679,
+   "price": 799,
+   "tags": [
+    "accessories",
+    "astro",
+    "case",
+    "chart"
+   ],
+   "updatedAt": "2026-12-04T13:13:25.266Z"
+  },
+  {
+   "category": "apparel",
+   "description": "Embroidery-style star.",
+   "id": "celestial-cap",
+   "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/celestial-cap/01-main-white.jpg",
+   "images": [
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/celestial-cap/04-closeup-art.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/celestial-cap/05-benefits.jpg"
+   ],
+   "mrp": 889,
+   "name": "Celestial Cap",
+   "offerPrice": 756,
+   "price": 889,
+   "tags": [
+    "apparel",
+    "cap",
+    "celestial"
+   ],
+   "updatedAt": "2026-12-04T13:13:25.730Z"
+  },
+  {
+   "category": "desk-mats",
+   "description": "Moon calendar.",
+   "id": "lunar-calendar-desk-mat",
+   "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/lunar-calendar-desk-mat/01-main-white.jpg",
+   "images": [
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/lunar-calendar-desk-mat/04-closeup-art.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/lunar-calendar-desk-mat/05-benefits.jpg"
+   ],
+   "mrp": 929,
+   "name": "Lunar Calendar Desk Mat",
+   "offerPrice": 790,
+   "price": 929,
+   "tags": [
+    "calendar",
+    "desk",
+    "desk-mats",
+    "lunar",
+    "mat"
+   ],
+   "updatedAt": "2026-12-04T13:13:26.282Z"
+  },
+  {
+   "category": "accessories",
+   "description": "Colour splash.",
+   "id": "holi-splash-case",
+   "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/holi-splash-case/01-main-white.jpg",
+   "images": [
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/holi-splash-case/04-closeup-art.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/holi-splash-case/05-benefits.jpg"
+   ],
+   "mrp": 839,
+   "name": "Holi Splash Case",
+   "offerPrice": 713,
+   "price": 839,
+   "tags": [
+    "accessories",
+    "case",
+    "holi",
+    "splash"
+   ],
+   "updatedAt": "2026-12-04T13:13:26.808Z"
+  },
+  {
+   "category": "accessories",
+   "description": "Diya, rangoli, lantern.",
+   "id": "festival-stickers",
+   "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/festival-stickers/01-main-white.jpg",
+   "images": [
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/festival-stickers/04-closeup-art.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/festival-stickers/05-benefits.jpg"
+   ],
+   "mrp": 389,
+   "name": "Festival Stickers",
+   "offerPrice": 331,
+   "price": 389,
+   "tags": [
+    "accessories",
+    "festival",
+    "stickers"
+   ],
+   "updatedAt": "2026-12-04T13:13:27.343Z"
   }
  ]
 }
