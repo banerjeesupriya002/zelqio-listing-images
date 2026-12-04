@@ -361,8 +361,8 @@ nav .lk .nv,nav .lk .nsr{min-width:46px}
 <div id="bag" role="dialog" aria-modal="true" aria-label="Shopping bag"><div class="bp" id="bp"></div></div>
 <button id="bagbar" type="button" aria-label="Open bag"><span class="bbl"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8h12l-1 12H7L6 8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg><b id="bbn">0 items</b></span><span class="bbt" id="bbt"></span><span class="go">View bag</span></button>
 <div id="tst" role="status" aria-live="polite"></div>
-<script src="config.js"></script>
-<script src="categories.js"></script>
+<script src="config.js?v=b5ff19e5"></script>
+<script src="categories.js?v=bc6bb165"></script>
 <script>
 (function(){
 var C=window.ZCFG||{};
@@ -727,6 +727,6 @@ var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isInter
 })();
 (function(){var o=document.getElementById("intro");if(!o)return;var s=0;try{s=sessionStorage.getItem("zi")||localStorage.getItem("zls")}catch(e){}if(s||(window.ZCAT&&ZCAT.strict(decodeURIComponent(location.hash.slice(1))))||(window.matchMedia&&matchMedia("(prefers-reduced-motion:reduce)").matches)){o.remove();return}try{sessionStorage.setItem("zi","1");localStorage.setItem("zls","1")}catch(e){}o.style.setProperty("--k",Math.min(1,innerWidth/480));var op=0,dn=0;function done(){if(dn)return;dn=1;o.classList.add("out");setTimeout(function(){o.remove();var p=document.getElementById("picker");if(p&&!location.hash)p.scrollIntoView({behavior:"smooth"})},750)}function open(){if(op)return;op=1;o.classList.add("open");setTimeout(function(){o.classList.add("fin")},1500);setTimeout(done,3600)}o.onclick=function(e){if(e.target.className==="sk"){done();return}if(!op)open();else done()};setTimeout(function(){if(!op)open()},6000)})();
 </script>
-<script src="acct.js" defer></script>
+<script src="acct.js?v=6916917a" defer></script>
 </body>
 </html>

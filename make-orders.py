@@ -1,7 +1,10 @@
 """Builds orders.html from index.html so the My orders page always has the
 exact same header, styles and footer as the shop.  Run after changing the
 header in index.html:  python3 make-orders.py"""
-import re
+import re, hashlib
+
+def ver(f):
+    return hashlib.md5(open(f, 'rb').read()).hexdigest()[:8]
 
 s = open('index.html', encoding='utf-8').read()
 
@@ -67,8 +70,12 @@ html = ('<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">'
         '<style>' + css + page_css + '</style></head><body>\n'
         '<div class="orb o1"></div><div class="orb o2"></div><div class="orb o3"></div>\n'
         + nav + mtop + '\n' + body + '\n' + foot + '\n'
-        '<script src="config.js"></script><script src="orders.js"></script><script src="acct.js"></script>'
+        '<script src="config.js?v=' + ver('config.js') + '"></script><script src="orders.js?v=' + ver('orders.js') + '"></script><script src="acct.js?v=' + ver('acct.js') + '"></script>'
         '<script src="https://accounts.google.com/gsi/client" async defer onload="init()"></script>'
         '</body></html>\n')
 open('orders.html', 'w', encoding='utf-8').write(html)
+idx = re.sub(r'<script src="acct\.js(\?v=[0-9a-f]+)?" defer>', '<script src="acct.js?v=' + ver('acct.js') + '" defer>', s)
+idx = re.sub(r'<script src="config\.js(\?v=[0-9a-f]+)?">', '<script src="config.js?v=' + ver('config.js') + '">', idx)
+idx = re.sub(r'<script src="categories\.js(\?v=[0-9a-f]+)?">', '<script src="categories.js?v=' + ver('categories.js') + '">', idx)
+open('index.html', 'w', encoding='utf-8').write(idx)
 print('orders.html built', len(html))
