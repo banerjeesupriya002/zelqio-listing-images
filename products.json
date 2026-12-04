@@ -1928,6 +1928,28 @@
     "tee"
    ],
    "updatedAt": "2026-12-04T12:25:56.307Z"
+  },
+  {
+   "category": "apparel",
+   "description": "Car on winding road at sunset.",
+   "id": "road-trip-playlist-hoodie",
+   "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/road-trip-playlist-hoodie/01-main-white.jpg",
+   "images": [
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/road-trip-playlist-hoodie/04-closeup-art.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/road-trip-playlist-hoodie/05-benefits.jpg"
+   ],
+   "mrp": 1169,
+   "name": "Road Trip Playlist Hoodie",
+   "offerPrice": 994,
+   "price": 1169,
+   "tags": [
+    "apparel",
+    "hoodie",
+    "playlist",
+    "road",
+    "trip"
+   ],
+   "updatedAt": "2026-12-04T12:26:01.736Z"
   }
  ]
 }
