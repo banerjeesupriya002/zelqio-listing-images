@@ -1176,6 +1176,27 @@
     "sweatshirt"
    ],
    "updatedAt": "2026-12-04T07:16:58.804Z"
+  },
+  {
+   "category": "drinkware",
+   "description": "Chai in front of mountain view.",
+   "id": "chai-with-a-view-mug",
+   "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/chai-with-a-view-mug/01-main-white.jpg",
+   "images": [
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/chai-with-a-view-mug/04-closeup-art.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/chai-with-a-view-mug/05-benefits.jpg"
+   ],
+   "mrp": 699,
+   "name": "Chai With A View Mug",
+   "offerPrice": 594,
+   "price": 699,
+   "tags": [
+    "chai",
+    "drinkware",
+    "mug",
+    "view"
+   ],
+   "updatedAt": "2026-12-04T07:17:30.070Z"
   }
  ]
 }
