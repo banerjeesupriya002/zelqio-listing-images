@@ -255,7 +255,7 @@ nav .lk .bagb{margin:0;padding:6px 14px}
 nav .lk{display:flex;align-items:center}
 nav .lk .nv{display:inline-flex;align-items:center;gap:7px}
 nav .lk .nv svg{width:18px;height:18px;flex:none}
-nav .lk .nh svg,nav .lk a[href="#picker"] svg{display:none}
+nav .lk .nh svg,nav .lk a[href$="#picker"] svg{display:none}
 nav .lk .nsr{display:none}
 nav .lk .nac{color:var(--fg);border:1px solid var(--bd);border-radius:99px;padding:7px 14px}
 nav .lk .nac:hover{border-color:var(--b)}
@@ -285,7 +285,7 @@ nav .lk .nac:hover{border-color:var(--b)}
 .sbx,nav .lk .nab{display:none}
 nav .lk{justify-content:space-around}
 nav .lk .nv,nav .lk .nsr{display:flex;flex-direction:column;align-items:center;gap:3px;padding:4px 6px!important;margin:0!important;font-size:.68rem!important;color:var(--mut);background:none;border:0;border-radius:0;font-weight:500;min-width:52px;position:relative}
-nav .lk .nv svg,nav .lk .nh svg,nav .lk a[href="#picker"] svg{display:block;width:22px;height:22px}
+nav .lk .nv svg,nav .lk .nh svg,nav .lk a[href$="#picker"] svg{display:block;width:22px;height:22px}
 nav .lk .nac{color:var(--mut)}
 nav .lk .bagb{color:var(--fg)!important;background:none!important}
 nav .lk .bagb .bdg{position:absolute;top:-2px;right:6px;background:linear-gradient(90deg,var(--a),var(--c));color:#fff;min-width:18px;height:18px;line-height:18px;font-size:.65rem}
@@ -306,6 +306,13 @@ nav .lk{justify-self:end}
 @media(min-width:641px) and (max-width:1100px){
 nav .lk .nab{display:none}
 nav .lk a{margin-left:16px}
+}
+@media(min-width:641px){.sbx{overflow:hidden}.sbx span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-width:0}}
+@media(min-width:641px) and (max-width:1000px){
+nav{grid-template-columns:auto minmax(110px,1fr) auto;column-gap:16px;padding-left:3vw;padding-right:3vw}
+nav .lk .nh{display:none}
+nav .lk a{margin-left:14px}
+nav .lk .bagb{margin-left:14px}
 }
 @media(max-width:640px){
 nav .lk .ord-l{display:none}
@@ -703,6 +710,7 @@ function accUpd(){var n="";try{n=localStorage.getItem("zq_user")||""}catch(e){}v
 (function(){try{var t=localStorage.getItem("zct"),p=t&&jwt(t);if(!p||!p.email||p.exp*1000<Date.now()+60000||!C.backendUrl)return;(window.requestIdleCallback||setTimeout)(function(){fetch(C.backendUrl,{method:"POST",body:JSON.stringify({action:"myOrders",idToken:t})}).then(function(r){return r.json()}).then(function(j){if(j&&j.ok)try{localStorage.setItem("zq_orders",JSON.stringify({e:p.email,o:j.orders||[]}))}catch(e){}}).catch(function(){})},{timeout:4000})}catch(e){}})();
 accUpd();addEventListener("storage",function(e){if(e.key==="zq_user")accUpd()});
 (window.ZPJ||fetch("products.json?v="+Date.now()).then(function(r){return r.json()})).then(function(j){
+if(location.hash==="#search"){try{history.replaceState(null,"",location.pathname)}catch(e){}setTimeout(function(){openSearch()},300)}
 if(location.hash==="#bag"){try{history.replaceState(null,"",location.pathname)}catch(e){}setTimeout(function(){openBag("b")},400)}
 products=(j.products||[]).filter(function(p){return p&&p.id&&p.price&&!p.hidden});
 if(typeof j.discountPercent==="number")disc=j.discountPercent;
