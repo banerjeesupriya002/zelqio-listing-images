@@ -1667,6 +1667,27 @@
     "zelqio"
    ],
    "updatedAt": "2026-12-04T07:26:56.940Z"
+  },
+  {
+   "category": "cushions",
+   "description": "Stars pattern.",
+   "id": "starry-night-cushion",
+   "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/starry-night-cushion/01-main-white.jpg",
+   "images": [
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/starry-night-cushion/04-closeup-art.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/starry-night-cushion/05-benefits.jpg"
+   ],
+   "mrp": 499,
+   "name": "Starry Night Cushion",
+   "offerPrice": 424,
+   "price": 499,
+   "tags": [
+    "cushion",
+    "cushions",
+    "night",
+    "starry"
+   ],
+   "updatedAt": "2026-12-04T07:26:46.851Z"
   }
  ]
 }
