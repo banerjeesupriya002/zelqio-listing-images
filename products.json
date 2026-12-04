@@ -1688,6 +1688,27 @@
     "starry"
    ],
    "updatedAt": "2026-12-04T07:26:46.851Z"
+  },
+  {
+   "category": "wall-art",
+   "description": "Celestial wheel poster.",
+   "id": "zodiac-wheel-poster",
+   "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zodiac-wheel-poster/01-main-white.jpg",
+   "images": [
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zodiac-wheel-poster/04-closeup-art.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zodiac-wheel-poster/05-benefits.jpg"
+   ],
+   "mrp": 389,
+   "name": "Zodiac Wheel Poster",
+   "offerPrice": 331,
+   "price": 389,
+   "tags": [
+    "poster",
+    "wall-art",
+    "wheel",
+    "zodiac"
+   ],
+   "updatedAt": "2026-12-04T07:26:27.987Z"
   }
  ]
 }
