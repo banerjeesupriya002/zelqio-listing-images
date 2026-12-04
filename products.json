@@ -2369,6 +2369,29 @@
     "planners"
    ],
    "updatedAt": "2026-12-04T12:30:15.783Z"
+  },
+  {
+   "category": "desk-mats",
+   "description": "Map with language names.",
+   "id": "india-map-languages-desk-mat",
+   "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/india-map-languages-desk-mat/01-main-white.jpg",
+   "images": [
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/india-map-languages-desk-mat/04-closeup-art.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/india-map-languages-desk-mat/05-benefits.jpg"
+   ],
+   "mrp": 819,
+   "name": "India Map Languages Desk Mat",
+   "offerPrice": 696,
+   "price": 819,
+   "tags": [
+    "desk",
+    "desk-mats",
+    "india",
+    "languages",
+    "map",
+    "mat"
+   ],
+   "updatedAt": "2026-12-04T12:30:10.242Z"
   }
  ]
 }
