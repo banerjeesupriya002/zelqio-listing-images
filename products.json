@@ -1238,6 +1238,28 @@
     "wall-art"
    ],
    "updatedAt": "2026-12-04T07:18:27.062Z"
+  },
+  {
+   "category": "apparel",
+   "description": "Tent and milky way.",
+   "id": "camping-under-stars-sweatshirt",
+   "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/camping-under-stars-sweatshirt/01-main-white.jpg",
+   "images": [
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/camping-under-stars-sweatshirt/04-closeup-art.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/camping-under-stars-sweatshirt/05-benefits.jpg"
+   ],
+   "mrp": 1089,
+   "name": "Camping Under Stars Sweatshirt",
+   "offerPrice": 926,
+   "price": 1089,
+   "tags": [
+    "apparel",
+    "camping",
+    "stars",
+    "sweatshirt",
+    "under"
+   ],
+   "updatedAt": "2026-12-04T07:18:36.735Z"
   }
  ]
 }
