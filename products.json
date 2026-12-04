@@ -2265,6 +2265,27 @@
     "totes"
    ],
    "updatedAt": "2026-12-04T12:28:27.185Z"
+  },
+  {
+   "category": "drinkware",
+   "description": "Leash and sun.",
+   "id": "walk-time-bottle",
+   "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/walk-time-bottle/01-main-white.jpg",
+   "images": [
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/walk-time-bottle/04-closeup-art.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/walk-time-bottle/05-benefits.jpg"
+   ],
+   "mrp": 729,
+   "name": "Walk Time Bottle",
+   "offerPrice": 620,
+   "price": 729,
+   "tags": [
+    "bottle",
+    "drinkware",
+    "time",
+    "walk"
+   ],
+   "updatedAt": "2026-12-04T12:29:16.753Z"
   }
  ]
 }
