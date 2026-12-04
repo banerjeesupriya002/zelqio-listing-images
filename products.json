@@ -1534,6 +1534,27 @@
     "zodiac"
    ],
    "updatedAt": "2026-12-04T07:26:31.317Z"
+  },
+  {
+   "category": "apparel",
+   "description": "Stylised wings back print.",
+   "id": "angel-wings-tee",
+   "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/angel-wings-tee/01-main-white.jpg",
+   "images": [
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/angel-wings-tee/04-closeup-art.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/angel-wings-tee/05-benefits.jpg"
+   ],
+   "mrp": 829,
+   "name": "Angel Wings Tee",
+   "offerPrice": 705,
+   "price": 829,
+   "tags": [
+    "angel",
+    "apparel",
+    "tee",
+    "wings"
+   ],
+   "updatedAt": "2026-12-04T07:25:55.943Z"
   }
  ]
 }
