@@ -1493,6 +1493,27 @@
     "wall-art"
    ],
    "updatedAt": "2026-12-04T07:26:09.764Z"
+  },
+  {
+   "category": "apparel",
+   "description": "12-sign constellation back print.",
+   "id": "zodiac-constellation-tee",
+   "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zodiac-constellation-tee/01-main-white.jpg",
+   "images": [
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zodiac-constellation-tee/04-closeup-art.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zodiac-constellation-tee/05-benefits.jpg"
+   ],
+   "mrp": 829,
+   "name": "Zodiac Constellation Tee",
+   "offerPrice": 705,
+   "price": 829,
+   "tags": [
+    "apparel",
+    "constellation",
+    "tee",
+    "zodiac"
+   ],
+   "updatedAt": "2026-12-04T07:26:17.990Z"
   }
  ]
 }
