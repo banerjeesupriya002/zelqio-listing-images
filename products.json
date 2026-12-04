@@ -2392,6 +2392,28 @@
     "mat"
    ],
    "updatedAt": "2026-12-04T12:30:10.242Z"
+  },
+  {
+   "category": "desk-mats",
+   "description": "Shortcut cheat sheet XL mat.",
+   "id": "keyboard-shortcuts-desk-mat",
+   "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/keyboard-shortcuts-desk-mat/01-main-white.jpg",
+   "images": [
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/keyboard-shortcuts-desk-mat/04-closeup-art.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/keyboard-shortcuts-desk-mat/05-benefits.jpg"
+   ],
+   "mrp": 819,
+   "name": "Keyboard Shortcuts Desk Mat",
+   "offerPrice": 696,
+   "price": 819,
+   "tags": [
+    "desk",
+    "desk-mats",
+    "keyboard",
+    "mat",
+    "shortcuts"
+   ],
+   "updatedAt": "2026-12-04T12:30:21.214Z"
   }
  ]
 }
