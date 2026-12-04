@@ -54,7 +54,7 @@ nav .lk .nor.cur{color:var(--fg)}
 '''
 
 body = r'''<main class="qw">
-<div class="qgate" id="gate" style="display:none"><h1>My orders</h1><p>Sign in with the Google account you used at checkout to see your orders and delivery updates.</p><div id="gs" style="display:flex;justify-content:center;margin-top:18px"></div><div class="qerr" id="err"></div></div>
+<div class="qgate" id="gate" style="display:none"><h1>My orders</h1><p>Sign in with the Google account you used at checkout to see your orders and delivery updates.</p><div id="gs" style="display:flex;justify-content:center;margin-top:18px"></div><div class="qerr" id="err"></div><button class="qgb" id="gso" type="button" style="display:none;margin-top:14px">Not you? Sign out</button></div>
 <div id="list" style="display:none"><h1 id="hi">My orders</h1><p class="qsub">Track your ZELQIO orders here. We also email you at every step.</p>
 <div class="qtools" id="tools"><span class="qwho" id="who"></span><button class="qgb" id="ref" type="button">Refresh</button><button class="qgb p" id="out" type="button">Sign out</button></div>
 <div class="qnote" id="stale" style="display:none"></div><div id="os"></div></div>
@@ -67,7 +67,7 @@ html = ('<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">'
         '<style>' + css + page_css + '</style></head><body>\n'
         '<div class="orb o1"></div><div class="orb o2"></div><div class="orb o3"></div>\n'
         + nav + mtop + '\n' + body + '\n' + foot + '\n'
-        '<script src="config.js"></script><script src="orders.js"></script>'
+        '<script src="config.js"></script><script src="orders.js"></script><script src="acct.js"></script>'
         '<script src="https://accounts.google.com/gsi/client" async defer onload="init()"></script>'
         '</body></html>\n')
 open('orders.html', 'w', encoding='utf-8').write(html)

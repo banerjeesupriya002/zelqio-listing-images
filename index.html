@@ -726,5 +726,6 @@ var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isInter
 })();
 (function(){var o=document.getElementById("intro");if(!o)return;var s=0;try{s=sessionStorage.getItem("zi")||localStorage.getItem("zls")}catch(e){}if(s||(window.ZCAT&&ZCAT.strict(decodeURIComponent(location.hash.slice(1))))||(window.matchMedia&&matchMedia("(prefers-reduced-motion:reduce)").matches)){o.remove();return}try{sessionStorage.setItem("zi","1");localStorage.setItem("zls","1")}catch(e){}o.style.setProperty("--k",Math.min(1,innerWidth/480));var op=0,dn=0;function done(){if(dn)return;dn=1;o.classList.add("out");setTimeout(function(){o.remove();var p=document.getElementById("picker");if(p&&!location.hash)p.scrollIntoView({behavior:"smooth"})},750)}function open(){if(op)return;op=1;o.classList.add("open");setTimeout(function(){o.classList.add("fin")},1500);setTimeout(done,3600)}o.onclick=function(e){if(e.target.className==="sk"){done();return}if(!op)open();else done()};setTimeout(function(){if(!op)open()},6000)})();
 </script>
+<script src="acct.js" defer></script>
 </body>
 </html>

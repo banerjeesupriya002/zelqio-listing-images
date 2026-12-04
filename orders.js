@@ -13,7 +13,7 @@ var q=0;try{(JSON.parse(ls("zq_bag_v1")||"[]")||[]).forEach(function(x){q+=(x&&x
 $("bagb").onclick=function(){location.href="index.html#bag"};
 head();
 /* page */
-function gate(m){$("list").style.display="none";$("gate").style.display="block";$("err").textContent=m||""}
+function gate(m){$("list").style.display="none";$("gate").style.display="block";$("err").textContent=m||"";var so=$("gso");if(so)so.style.display=ls("zq_user")?"inline-block":"none"}
 function skel(){$("os").innerHTML='<div class="qo qsk"></div><div class="qo qsk"></div>'}
 function showList(p){$("gate").style.display="none";$("list").style.display="block";$("tools").style.display=p?"flex":"none";$("who").textContent=p&&p.email||"";var n=(p&&(p.given_name||p.name))||ls("zq_user");$("hi").textContent=n?"Hi "+n.split(" ")[0]:"My orders"}
 function stale(on){var s=$("stale");if(!on){s.style.display="none";return}s.style.display="block";s.innerHTML='Showing your saved orders. <a href="#" id="rs" style="color:var(--b)">Sign in to refresh</a>';$("rs").onclick=function(e){e.preventDefault();gate()}}
@@ -33,6 +33,7 @@ var tr=s<0?'<div class="qbox" style="color:#ff6b8a">This order was cancelled.</d
 var info=(o.tracking||o.note)?'<div class="qbox">'+(o.tracking?'<b>Tracking:</b> '+esc(o.tracking):'')+(o.note?'<br>'+esc(o.note):'')+'</div>':'';
 return '<div class="qo"><div class="qoh"><div><h3>'+esc(o.product)+' &times; '+esc(o.qty)+'</h3><div class="qm">Order '+esc(o.order)+' &middot; '+ds+' &middot; &#8377;'+esc(o.amount)+'</div></div><span class="qbd">'+esc(o.status==="New"?"Confirmed":o.status)+'</span></div>'+tr+info+'<div class="qad">Ship to: '+esc(o.address)+'</div><div class="qad">Questions about this order? <a href="contact.html">Contact us</a></div></div>'}).join("")}
 $("ref").onclick=function(){load()};
+$("gso").onclick=function(){$("out").onclick()};
 $("out").onclick=function(){clr();ls("zq_user",null);ls(OK,null);try{google.accounts.id.disableAutoSelect()}catch(e){}location.reload()};
 var yr=$("yr");if(yr)yr.textContent=new Date().getFullYear();
 (function(){if(!C.googleClientId||!C.backendUrl){gate("Accounts open soon.");return}
