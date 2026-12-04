@@ -1950,6 +1950,27 @@
     "trip"
    ],
    "updatedAt": "2026-12-04T12:26:01.736Z"
+  },
+  {
+   "category": "accessories",
+   "description": "Passport-stamp style set.",
+   "id": "travel-stamps-stickers",
+   "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/travel-stamps-stickers/01-main-white.jpg",
+   "images": [
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/travel-stamps-stickers/04-closeup-art.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/travel-stamps-stickers/05-benefits.jpg"
+   ],
+   "mrp": 329,
+   "name": "Travel Stamps Stickers",
+   "offerPrice": 280,
+   "price": 329,
+   "tags": [
+    "accessories",
+    "stamps",
+    "stickers",
+    "travel"
+   ],
+   "updatedAt": "2026-12-04T12:26:29.809Z"
   }
  ]
 }
