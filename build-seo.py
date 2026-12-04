@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """ZELQIO SEO builder. Reads products.json and writes crawlable pages, sitemap and the Google Merchant feed.
 Run: python3 build-seo.py   (safe to run any time; only writes generated files)"""
-import json, os, re, html, datetime, shutil
+import json, os, re, html, datetime, shutil, hashlib
 U = "https://zelqio.in/"
 R = os.path.dirname(os.path.abspath(__file__))
 d = json.load(open(os.path.join(R, "products.json"), encoding="utf-8"))
@@ -100,11 +100,17 @@ sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps
 for u, lm, im in urls:
     sm += f"<url><loc>{E(u)}</loc><lastmod>{lm}</lastmod>" + (f"<image:image><image:loc>{E(im)}</image:loc></image:image>" if im else "") + "</url>\n"
 open(os.path.join(R, "sitemap.xml"), "w", encoding="utf-8").write(sm + "</urlset>\n")
+def fid(i):
+    if len(i) <= 50: return i
+    return i[:41].rstrip('-') + '-' + hashlib.md5(i.encode()).hexdigest()[:8]
+def ftitle(n):
+    n = re.sub(r'^(ZELQIO\s+)+', '', n.strip(), flags=re.I)
+    return short('ZELQIO ' + n, 150)
 # Google Merchant feed (RSS 2.0)
 fd = '<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0" xmlns:g="http://base.google.com/ns/1.0"><channel><title>ZELQIO</title><link>https://zelqio.in/</link><description>ZELQIO products</description>\n'
 for p in P:
     m, o = prices(p)
-    fd += (f'<item><g:id>{E(p["id"])}</g:id><title>{E(short("ZELQIO " + p["name"], 150))}</title><description>{E(short(p.get("description") or p["name"], 4900))}</description>'
+    fd += (f'<item><g:id>{E(fid(p["id"]))}</g:id><title>{E(ftitle(p["name"]))}</title><description>{E(short(p.get("description") or p["name"], 4900))}</description>'
            f'<link>{U}p/{E(p["id"])}.html</link><g:image_link>{E(p["_imgs"][0])}</g:image_link>' + "".join(f"<g:additional_image_link>{E(x)}</g:additional_image_link>" for x in p["_imgs"][1:6]) +
            f'<g:availability>in_stock</g:availability><g:price>{m}.00 INR</g:price>' + (f"<g:sale_price>{o}.00 INR</g:sale_price>" if o < m else "") +
            f'<g:brand>ZELQIO</g:brand><g:condition>new</g:condition><g:identifier_exists>no</g:identifier_exists><g:product_type>{E(LABEL.get(p["category"], p["category"]))}</g:product_type></item>\n')
