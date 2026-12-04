@@ -2348,6 +2348,27 @@
     "warli"
    ],
    "updatedAt": "2026-12-04T12:30:04.807Z"
+  },
+  {
+   "category": "planners",
+   "description": "Gond folk art cover.",
+   "id": "gond-art-notebook",
+   "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/gond-art-notebook/01-main-white.jpg",
+   "images": [
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/gond-art-notebook/04-closeup-art.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/gond-art-notebook/05-benefits.jpg"
+   ],
+   "mrp": 579,
+   "name": "Gond Art Notebook",
+   "offerPrice": 492,
+   "price": 579,
+   "tags": [
+    "art",
+    "gond",
+    "notebook",
+    "planners"
+   ],
+   "updatedAt": "2026-12-04T12:30:15.783Z"
   }
  ]
 }
