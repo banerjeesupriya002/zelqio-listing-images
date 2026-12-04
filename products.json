@@ -1281,6 +1281,28 @@
     "stickers"
    ],
    "updatedAt": "2026-12-04T07:18:55.345Z"
+  },
+  {
+   "category": "drinkware",
+   "description": "Headphones graphic.",
+   "id": "headphones-on-world-off-mug",
+   "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/headphones-on-world-off-mug/01-main-white.jpg",
+   "images": [
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/headphones-on-world-off-mug/04-closeup-art.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/headphones-on-world-off-mug/05-benefits.jpg"
+   ],
+   "mrp": 699,
+   "name": "Headphones On World Off Mug",
+   "offerPrice": 594,
+   "price": 699,
+   "tags": [
+    "drinkware",
+    "headphones",
+    "mug",
+    "off",
+    "world"
+   ],
+   "updatedAt": "2026-12-04T07:18:40.387Z"
   }
  ]
 }
