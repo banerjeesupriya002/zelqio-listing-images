@@ -2434,6 +2434,27 @@
     "sprint"
    ],
    "updatedAt": "2026-12-04T12:30:48.490Z"
+  },
+  {
+   "category": "accessories",
+   "description": "Folk fish motif.",
+   "id": "madhubani-fish-case",
+   "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/madhubani-fish-case/01-main-white.jpg",
+   "images": [
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/madhubani-fish-case/04-closeup-art.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/madhubani-fish-case/05-benefits.jpg"
+   ],
+   "mrp": 699,
+   "name": "Madhubani Fish Case",
+   "offerPrice": 594,
+   "price": 699,
+   "tags": [
+    "accessories",
+    "case",
+    "fish",
+    "madhubani"
+   ],
+   "updatedAt": "2026-12-04T12:29:22.158Z"
   }
  ]
 }
