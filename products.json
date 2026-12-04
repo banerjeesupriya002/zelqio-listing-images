@@ -1906,6 +1906,28 @@
     "zelqio"
    ],
    "updatedAt": "2026-12-04T12:25:42.567Z"
+  },
+  {
+   "category": "apparel",
+   "description": "Lone neon samurai under a giant moon, back print, small chest kanji-style mark.",
+   "id": "neon-ronin-samurai-tee",
+   "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/neon-ronin-samurai-tee/01-main-white.jpg",
+   "images": [
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/neon-ronin-samurai-tee/04-closeup-art.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/neon-ronin-samurai-tee/05-benefits.jpg"
+   ],
+   "mrp": 829,
+   "name": "Neon Ronin Samurai Tee",
+   "offerPrice": 705,
+   "price": 829,
+   "tags": [
+    "apparel",
+    "neon",
+    "ronin",
+    "samurai",
+    "tee"
+   ],
+   "updatedAt": "2026-12-04T12:25:56.307Z"
   }
  ]
 }
