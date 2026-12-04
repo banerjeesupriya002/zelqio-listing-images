@@ -1555,6 +1555,27 @@
     "wings"
    ],
    "updatedAt": "2026-12-04T07:25:55.943Z"
+  },
+  {
+   "category": "accessories",
+   "description": "12 pet reactions.",
+   "id": "pet-emotions-stickers",
+   "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/pet-emotions-stickers/01-main-white.jpg",
+   "images": [
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/pet-emotions-stickers/04-closeup-art.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/pet-emotions-stickers/05-benefits.jpg"
+   ],
+   "mrp": 329,
+   "name": "Pet Emotions Stickers",
+   "offerPrice": 280,
+   "price": 329,
+   "tags": [
+    "accessories",
+    "emotions",
+    "pet",
+    "stickers"
+   ],
+   "updatedAt": "2026-12-04T07:26:00.819Z"
   }
  ]
 }
