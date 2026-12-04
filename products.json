@@ -2180,6 +2180,27 @@
     "drinkware"
    ],
    "updatedAt": "2026-12-04T12:28:21.573Z"
+  },
+  {
+   "category": "cushions",
+   "description": "Puffy clouds pastel.",
+   "id": "cloud-print-cushion",
+   "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/cloud-print-cushion/01-main-white.jpg",
+   "images": [
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/cloud-print-cushion/04-closeup-art.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/cloud-print-cushion/05-benefits.jpg"
+   ],
+   "mrp": 499,
+   "name": "Cloud Print Cushion",
+   "offerPrice": 424,
+   "price": 499,
+   "tags": [
+    "cloud",
+    "cushion",
+    "cushions",
+    "print"
+   ],
+   "updatedAt": "2026-12-04T12:28:16.150Z"
   }
  ]
 }
