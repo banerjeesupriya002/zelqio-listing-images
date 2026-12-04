@@ -2286,6 +2286,26 @@
     "walk"
    ],
    "updatedAt": "2026-12-04T12:29:16.753Z"
+  },
+  {
+   "category": "accessories",
+   "description": "Fluffy cat peeking.",
+   "id": "floof-case",
+   "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/floof-case/01-main-white.jpg",
+   "images": [
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/floof-case/04-closeup-art.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/floof-case/05-benefits.jpg"
+   ],
+   "mrp": 699,
+   "name": "Floof Case",
+   "offerPrice": 594,
+   "price": 699,
+   "tags": [
+    "accessories",
+    "case",
+    "floof"
+   ],
+   "updatedAt": "2026-12-04T12:29:05.831Z"
   }
  ]
 }
