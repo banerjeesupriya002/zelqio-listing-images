@@ -1408,6 +1408,27 @@
     "tee"
    ],
    "updatedAt": "2026-12-04T07:25:05.063Z"
+  },
+  {
+   "category": "apparel",
+   "description": "Metallic butterfly, back print.",
+   "id": "chrome-butterfly-tee",
+   "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/chrome-butterfly-tee/01-main-white.jpg",
+   "images": [
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/chrome-butterfly-tee/04-closeup-art.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/chrome-butterfly-tee/05-benefits.jpg"
+   ],
+   "mrp": 829,
+   "name": "Chrome Butterfly Tee",
+   "offerPrice": 705,
+   "price": 829,
+   "tags": [
+    "apparel",
+    "butterfly",
+    "chrome",
+    "tee"
+   ],
+   "updatedAt": "2026-12-04T07:25:22.972Z"
   }
  ]
 }
