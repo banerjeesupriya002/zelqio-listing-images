@@ -2014,6 +2014,27 @@
     "wanderlust"
    ],
    "updatedAt": "2026-12-04T12:26:24.402Z"
+  },
+  {
+   "category": "apparel",
+   "description": "Vinyl disc sunrise.",
+   "id": "vinyl-collector-hoodie",
+   "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/vinyl-collector-hoodie/01-main-white.jpg",
+   "images": [
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/vinyl-collector-hoodie/04-closeup-art.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/vinyl-collector-hoodie/05-benefits.jpg"
+   ],
+   "mrp": 1169,
+   "name": "Vinyl Collector Hoodie",
+   "offerPrice": 994,
+   "price": 1169,
+   "tags": [
+    "apparel",
+    "collector",
+    "hoodie",
+    "vinyl"
+   ],
+   "updatedAt": "2026-12-04T12:26:57.230Z"
   }
  ]
 }
