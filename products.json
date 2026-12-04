@@ -1731,6 +1731,30 @@
     "planners"
    ],
    "updatedAt": "2026-12-04T07:26:36.383Z"
+  },
+  {
+   "category": "apparel",
+   "description": "A minimal Hinglish hoodie print reading “Social Battery: 2%” with “Aaj nahi yaar.” underneath and a small drained-battery icon, in white on black and off-whi…",
+   "id": "zelqio-social-battery-2-hinglish-typography-hoodie",
+   "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-social-battery-2-hinglish-typography-hoodie/01-main-white.jpg",
+   "images": [
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-social-battery-2-hinglish-typography-hoodie/04-closeup-art.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-social-battery-2-hinglish-typography-hoodie/05-benefits.jpg"
+   ],
+   "mrp": 1169,
+   "name": "ZELQIO “Social Battery 2%” Hinglish Typography Hoodie",
+   "offerPrice": 994,
+   "price": 1169,
+   "tags": [
+    "apparel",
+    "battery",
+    "hinglish",
+    "hoodie",
+    "social",
+    "typography",
+    "zelqio"
+   ],
+   "updatedAt": "2026-12-04T07:27:08.148Z"
   }
  ]
 }
