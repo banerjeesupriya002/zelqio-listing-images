@@ -1387,6 +1387,27 @@
     "please"
    ],
    "updatedAt": "2026-12-04T07:18:32.708Z"
+  },
+  {
+   "category": "apparel",
+   "description": "Modern sitar line art, Indian classical meets street.",
+   "id": "raag-reimagined-tee",
+   "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/raag-reimagined-tee/01-main-white.jpg",
+   "images": [
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/raag-reimagined-tee/04-closeup-art.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/raag-reimagined-tee/05-benefits.jpg"
+   ],
+   "mrp": 829,
+   "name": "Raag Reimagined Tee",
+   "offerPrice": 705,
+   "price": 829,
+   "tags": [
+    "apparel",
+    "raag",
+    "reimagined",
+    "tee"
+   ],
+   "updatedAt": "2026-12-04T07:25:05.063Z"
   }
  ]
 }
