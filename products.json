@@ -1450,6 +1450,28 @@
     "wall-art"
    ],
    "updatedAt": "2026-12-04T07:25:35.729Z"
+  },
+  {
+   "category": "desk-mats",
+   "description": "Aurora gradient.",
+   "id": "pastel-gradient-desk-mat",
+   "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/pastel-gradient-desk-mat/01-main-white.jpg",
+   "images": [
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/pastel-gradient-desk-mat/04-closeup-art.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/pastel-gradient-desk-mat/05-benefits.jpg"
+   ],
+   "mrp": 819,
+   "name": "Pastel Gradient Desk Mat",
+   "offerPrice": 696,
+   "price": 819,
+   "tags": [
+    "desk",
+    "desk-mats",
+    "gradient",
+    "mat",
+    "pastel"
+   ],
+   "updatedAt": "2026-12-04T07:25:53.064Z"
   }
  ]
 }
