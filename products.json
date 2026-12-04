@@ -1345,6 +1345,27 @@
     "sweatshirt"
    ],
    "updatedAt": "2026-12-04T07:19:04.891Z"
+  },
+  {
+   "category": "apparel",
+   "description": "Shuffle icon.",
+   "id": "playlist-is-my-personality-tee",
+   "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/playlist-is-my-personality-tee/01-main-white.jpg",
+   "images": [
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/playlist-is-my-personality-tee/04-closeup-art.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/playlist-is-my-personality-tee/05-benefits.jpg"
+   ],
+   "mrp": 829,
+   "name": "Playlist Is My Personality Tee",
+   "offerPrice": 705,
+   "price": 829,
+   "tags": [
+    "apparel",
+    "personality",
+    "playlist",
+    "tee"
+   ],
+   "updatedAt": "2026-12-04T07:19:01.006Z"
   }
  ]
 }
