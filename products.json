@@ -2140,6 +2140,26 @@
     "moon"
    ],
    "updatedAt": "2026-12-04T12:27:33.888Z"
+  },
+  {
+   "category": "accessories",
+   "description": "Retro cassette graphic.",
+   "id": "cassette-case",
+   "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/cassette-case/01-main-white.jpg",
+   "images": [
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/cassette-case/04-closeup-art.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/cassette-case/05-benefits.jpg"
+   ],
+   "mrp": 699,
+   "name": "Cassette Case",
+   "offerPrice": 594,
+   "price": 699,
+   "tags": [
+    "accessories",
+    "case",
+    "cassette"
+   ],
+   "updatedAt": "2026-12-04T12:27:02.632Z"
   }
  ]
 }
