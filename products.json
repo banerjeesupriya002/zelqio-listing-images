@@ -2327,6 +2327,27 @@
     "stickers"
    ],
    "updatedAt": "2026-12-04T12:29:27.580Z"
+  },
+  {
+   "category": "cushions",
+   "description": "Warli village motif.",
+   "id": "warli-art-cushion",
+   "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/warli-art-cushion/01-main-white.jpg",
+   "images": [
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/warli-art-cushion/04-closeup-art.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/warli-art-cushion/05-benefits.jpg"
+   ],
+   "mrp": 499,
+   "name": "Warli Art Cushion",
+   "offerPrice": 424,
+   "price": 499,
+   "tags": [
+    "art",
+    "cushion",
+    "cushions",
+    "warli"
+   ],
+   "updatedAt": "2026-12-04T12:30:04.807Z"
   }
  ]
 }
