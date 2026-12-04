@@ -2414,6 +2414,26 @@
     "shortcuts"
    ],
    "updatedAt": "2026-12-04T12:30:21.214Z"
+  },
+  {
+   "category": "planners",
+   "description": "Kanban cover.",
+   "id": "sprint-notebook",
+   "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/sprint-notebook/01-main-white.jpg",
+   "images": [
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/sprint-notebook/04-closeup-art.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/sprint-notebook/05-benefits.jpg"
+   ],
+   "mrp": 579,
+   "name": "Sprint Notebook",
+   "offerPrice": 492,
+   "price": 579,
+   "tags": [
+    "notebook",
+    "planners",
+    "sprint"
+   ],
+   "updatedAt": "2026-12-04T12:30:48.490Z"
   }
  ]
 }
