@@ -1303,6 +1303,27 @@
     "world"
    ],
    "updatedAt": "2026-12-04T07:18:40.387Z"
+  },
+  {
+   "category": "wall-art",
+   "description": "Minimal stage lights poster.",
+   "id": "live-music-poster",
+   "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/live-music-poster/01-main-white.jpg",
+   "images": [
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/live-music-poster/04-closeup-art.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/live-music-poster/05-benefits.jpg"
+   ],
+   "mrp": 389,
+   "name": "Live Music Poster",
+   "offerPrice": 331,
+   "price": 389,
+   "tags": [
+    "live",
+    "music",
+    "poster",
+    "wall-art"
+   ],
+   "updatedAt": "2026-12-04T07:18:44.128Z"
   }
  ]
 }
