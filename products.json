@@ -2119,6 +2119,27 @@
     "girl"
    ],
    "updatedAt": "2026-12-04T12:27:44.760Z"
+  },
+  {
+   "category": "apparel",
+   "description": "Tiny moon phases line, off-white.",
+   "id": "minimal-moon-hoodie",
+   "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/minimal-moon-hoodie/01-main-white.jpg",
+   "images": [
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/minimal-moon-hoodie/04-closeup-art.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/minimal-moon-hoodie/05-benefits.jpg"
+   ],
+   "mrp": 1169,
+   "name": "Minimal Moon Hoodie",
+   "offerPrice": 994,
+   "price": 1169,
+   "tags": [
+    "apparel",
+    "hoodie",
+    "minimal",
+    "moon"
+   ],
+   "updatedAt": "2026-12-04T12:27:33.888Z"
   }
  ]
 }
