@@ -1,6 +1,6 @@
 {
  "discountPercent": 15,
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "products": [
   {
    "category": "planners",
@@ -3016,6 +3016,33 @@
     "stickers"
    ],
    "updatedAt": "2026-12-04T13:13:27.343Z"
+  },
+  {
+   "category": "apparel",
+   "description": "Some days just call for निवांत – calm, unhurried, nothing to rush.",
+   "id": "zelqio-marathi-typography-oversized-tee",
+   "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-marathi-typography-oversized-tee/01-main-white-colourway.jpg",
+   "images": [
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-marathi-typography-oversized-tee/02-black-colourway.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-marathi-typography-oversized-tee/03-closeup-print.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-marathi-typography-oversized-tee/04-size-chart.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-marathi-typography-oversized-tee/05-whats-on-tee.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-marathi-typography-oversized-tee/06-benefits.jpg"
+   ],
+   "mrp": 909,
+   "name": "ZELQIO “निवांत” Marathi Typography Oversized Tee",
+   "offerPrice": 773,
+   "price": 909,
+   "tags": [
+    "apparel",
+    "calm-sunrise-badge",
+    "marathi",
+    "oversized",
+    "tee",
+    "typography",
+    "zelqio"
+   ],
+   "updatedAt": "2026-12-05T11:06:14.359Z"
   }
  ]
 }
