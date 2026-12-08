@@ -1,6 +1,6 @@
 {
  "discountPercent": 15,
- "updated": "2026-12-05",
+ "updated": "2026-12-08",
  "products": [
   {
    "category": "planners",
@@ -3043,6 +3043,36 @@
     "zelqio"
    ],
    "updatedAt": "2026-12-05T11:06:14.359Z"
+  },
+  {
+   "category": "accessories",
+   "description": "Carry a piece of Bengal's kantha embroidery tradition on your phone.",
+   "id": "zelqio-kantha-stitch-pattern-iphone-17-pro-clear-case",
+   "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-kantha-stitch-pattern-iphone-17-pro-clear-case/01-main-white.jpg",
+   "images": [
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-kantha-stitch-pattern-iphone-17-pro-clear-case/02-lifestyle-desk.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-kantha-stitch-pattern-iphone-17-pro-clear-case/03-closeup-pattern.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-kantha-stitch-pattern-iphone-17-pro-clear-case/04-whats-on-the-case.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-kantha-stitch-pattern-iphone-17-pro-clear-case/05-size-guide.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-kantha-stitch-pattern-iphone-17-pro-clear-case/06-benefits.jpg"
+   ],
+   "mrp": 769,
+   "name": "ZELQIO Kantha Stitch Pattern iPhone 17 Pro Clear Case",
+   "offerPrice": 654,
+   "price": 769,
+   "tags": [
+    "accessories",
+    "case",
+    "clear",
+    "iphone",
+    "kantha",
+    "original-kantha-stitch-art",
+    "pattern",
+    "pro",
+    "stitch",
+    "zelqio"
+   ],
+   "updatedAt": "2026-12-08T15:27:41.811Z"
   }
  ]
 }
