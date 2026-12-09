@@ -93,7 +93,7 @@ for k, lst in cats.items():
       f'<div class="w"><h1>{E(cl)}</h1><p>{E(desc)}</p>{TRUST}<div class="g">{"".join(card(q) for q in lst)}</div></div>' + FOOT + '</body></html>')
     open(os.path.join(R, "c", k + ".html"), "w", encoding="utf-8").write(body)
 # sitemap
-urls = [(U, today, None)] + [(U + f, "2026-11-17", None) for f in ("contact.html", "terms.html", "privacy.html", "refund.html", "shipping.html")]
+urls = [(U, today, None), (U + "trending.html", today, None)] + [(U + f, "2026-11-17", None) for f in ("contact.html", "terms.html", "privacy.html", "refund.html", "shipping.html")]
 urls += [(f"{U}c/{k}.html", today, None) for k in cats]
 urls += [(f'{U}p/{p["id"]}.html', (p.get("updatedAt") or today)[:10], p["_imgs"][0]) for p in P]
 sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n'
