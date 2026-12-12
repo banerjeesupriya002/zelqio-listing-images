@@ -291,8 +291,9 @@
    "name": "Kolam Festive Dining Set – Table Runner + 4 Placemats",
    "category": "dining",
    "price": 879,
-   "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/kolam-festive-dining-set-table-runner-4-placemats/main-white.jpg",
+   "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/kolam-festive-dining-set-table-runner-4-placemats/00-in-use.jpg",
    "images": [
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/kolam-festive-dining-set-table-runner-4-placemats/main-white.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/kolam-festive-dining-set-table-runner-4-placemats/lifestyle-table.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/kolam-festive-dining-set-table-runner-4-placemats/lifestyle-angle.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/kolam-festive-dining-set-table-runner-4-placemats/closeup-kolam.jpg",
@@ -312,9 +313,9 @@
     "runner",
     "table"
    ],
-   "updated": "2026-11-27",
    "mrp": 879,
-   "offerPrice": 747
+   "offerPrice": 747,
+   "updatedAt": "2026-12-12T13:29:19.000Z"
   },
   {
    "category": "desk-mats",
@@ -3203,6 +3204,337 @@
     "cushions"
    ],
    "updatedAt": "2026-12-12T13:04:40.541Z"
+  },
+  {
+   "id": "alpana-family-festive-dining-set-table-runner-4-placemats-navy",
+   "name": "Alpana-family Festive Dining Set – Table Runner + 4 Placemats (Navy)",
+   "category": "dining",
+   "price": 879,
+   "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/alpana-family-festive-dining-set-table-runner-4-placemats-navy/main-white.jpg",
+   "images": [
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/alpana-family-festive-dining-set-table-runner-4-placemats-navy/lifestyle-table.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/alpana-family-festive-dining-set-table-runner-4-placemats-navy/lifestyle-angle.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/alpana-family-festive-dining-set-table-runner-4-placemats-navy/closeup-print.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/alpana-family-festive-dining-set-table-runner-4-placemats-navy/whats-in-the-set.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/alpana-family-festive-dining-set-table-runner-4-placemats-navy/size-guide.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/alpana-family-festive-dining-set-table-runner-4-placemats-navy/benefits.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/alpana-family-festive-dining-set-table-runner-4-placemats-navy/festive.jpg"
+   ],
+   "amazonUrl": "",
+   "description": "Set a table that feels like a celebration.",
+   "tags": [
+    "alpana",
+    "dining",
+    "family",
+    "festive",
+    "navy",
+    "placemats",
+    "runner",
+    "table"
+   ],
+   "mrp": 879,
+   "offerPrice": 747,
+   "updatedAt": "2026-12-12T13:29:19.000Z"
+  },
+  {
+   "id": "zelqio-modern-jaali-cushion-covers-set-of-3-for-sofa-16-16-in",
+   "name": "ZELQIO Modern Jaali Cushion Covers – Set of 3 for Sofa (16×16 in)",
+   "category": "cushions",
+   "price": 1089,
+   "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-modern-jaali-cushion-covers-set-of-3-for-sofa-16-16-in/01-main-set-of-3.jpg",
+   "images": [
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-modern-jaali-cushion-covers-set-of-3-for-sofa-16-16-in/02-lifestyle-set.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-modern-jaali-cushion-covers-set-of-3-for-sofa-16-16-in/03-pattern-closeup.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-modern-jaali-cushion-covers-set-of-3-for-sofa-16-16-in/04-whats-in-the-set.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-modern-jaali-cushion-covers-set-of-3-for-sofa-16-16-in/05-size-guide.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-modern-jaali-cushion-covers-set-of-3-for-sofa-16-16-in/06-why-you-will-love-it.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-modern-jaali-cushion-covers-set-of-3-for-sofa-16-16-in/07-on-wooden-bench.jpg"
+   ],
+   "amazonUrl": "",
+   "description": "Three coordinated 16 x 16 in cushion covers that bring a modern take on the traditional Indian jaali (carved lattice) pattern to your sofa.",
+   "tags": [
+    "covers",
+    "cushion",
+    "cushions",
+    "jaali",
+    "modern",
+    "set-of-3-coordinated-designs",
+    "sofa",
+    "zelqio"
+   ],
+   "mrp": 1089,
+   "offerPrice": 926,
+   "updatedAt": "2026-12-12T13:29:19.000Z"
+  },
+  {
+   "id": "world-map-desk-mat",
+   "name": "World Map Desk Mat",
+   "category": "desk-mats",
+   "price": 929,
+   "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/world-map-desk-mat/01-main-desk-mat.jpg",
+   "images": [
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/world-map-desk-mat/02-on-desk.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/world-map-desk-mat/03-country-names-closeup.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/world-map-desk-mat/04-size.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/world-map-desk-mat/05-why-you-will-love-it.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/world-map-desk-mat/06-on-walnut-desk.jpg"
+   ],
+   "amazonUrl": "",
+   "description": "Bring the whole world to your desk.",
+   "tags": [
+    "desk",
+    "desk-mats",
+    "every-country-named",
+    "map",
+    "mat",
+    "world"
+   ],
+   "mrp": 929,
+   "offerPrice": 790,
+   "updatedAt": "2026-12-12T13:29:19.000Z"
+  },
+  {
+   "id": "states-capitals-languages-of-india-study-desk-mat-80-33-cm",
+   "name": "States, Capitals & Languages of India Study Desk Mat (80×33 cm)",
+   "category": "desk-mats",
+   "price": 889,
+   "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/states-capitals-languages-of-india-study-desk-mat-80-33-cm/2026-11-12-4_01_main.jpg",
+   "images": [
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/states-capitals-languages-of-india-study-desk-mat-80-33-cm/2026-11-12-4_02_lifestyle.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/states-capitals-languages-of-india-study-desk-mat-80-33-cm/2026-11-12-4_03_closeup.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/states-capitals-languages-of-india-study-desk-mat-80-33-cm/2026-11-12-4_04_artwork.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/states-capitals-languages-of-india-study-desk-mat-80-33-cm/2026-11-12-4_05_details.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/states-capitals-languages-of-india-study-desk-mat-80-33-cm/2026-11-12-4_06_size.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/states-capitals-languages-of-india-study-desk-mat-80-33-cm/2026-11-12-4_07_benefits.jpg"
+   ],
+   "amazonUrl": "",
+   "description": "All 28 states and 8 union territories with their capitals and main languages, in colour-coded cards.",
+   "tags": [
+    "capitals",
+    "desk",
+    "desk-mats",
+    "india",
+    "languages",
+    "mat",
+    "states",
+    "study"
+   ],
+   "mrp": 889,
+   "offerPrice": 756,
+   "updatedAt": "2026-12-12T13:29:19.000Z"
+  },
+  {
+   "id": "zelqio-class-9-10-maths-formulas-study-desk-mat-for-board-exams-80-33-cm",
+   "name": "ZELQIO Class 9–10 Maths Formulas Study Desk Mat for Board Exams (80×33 cm)",
+   "category": "desk-mats",
+   "price": 909,
+   "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-class-9-10-maths-formulas-study-desk-mat-for-board-exams-80-33-cm/2026-12-08-1_01_main.jpg",
+   "images": [
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-class-9-10-maths-formulas-study-desk-mat-for-board-exams-80-33-cm/2026-12-08-1_02_lifestyle.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-class-9-10-maths-formulas-study-desk-mat-for-board-exams-80-33-cm/2026-12-08-1_03_closeup.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-class-9-10-maths-formulas-study-desk-mat-for-board-exams-80-33-cm/2026-12-08-1_04_artwork.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-class-9-10-maths-formulas-study-desk-mat-for-board-exams-80-33-cm/2026-12-08-1_05_details.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-class-9-10-maths-formulas-study-desk-mat-for-board-exams-80-33-cm/2026-12-08-1_06_size.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-class-9-10-maths-formulas-study-desk-mat-for-board-exams-80-33-cm/2026-12-08-1_07_benefits.jpg"
+   ],
+   "amazonUrl": "",
+   "description": "Key Class 9-10 maths formulas grouped by topic: algebra, polynomials, trigonometry, surface areas and volumes, coordinate geometry, statistics and more.",
+   "tags": [
+    "board",
+    "class",
+    "desk",
+    "desk-mats",
+    "exams",
+    "formulas",
+    "mat",
+    "maths",
+    "study",
+    "zelqio"
+   ],
+   "mrp": 909,
+   "offerPrice": 773,
+   "updatedAt": "2026-12-12T13:29:19.000Z"
+  },
+  {
+   "id": "zelqio-gym-bag-andar-sirf-iraade-hain-hinglish-drawstring-bag",
+   "name": "ZELQIO “Gym Bag: Andar Sirf Iraade Hain” Hinglish Drawstring Bag",
+   "category": "totes",
+   "price": 769,
+   "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-gym-bag-andar-sirf-iraade-hain-hinglish-drawstring-bag/2026-12-08-4_01_main.jpg",
+   "images": [
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-gym-bag-andar-sirf-iraade-hain-hinglish-drawstring-bag/2026-12-08-4_02_colour2.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-gym-bag-andar-sirf-iraade-hain-hinglish-drawstring-bag/2026-12-08-4_03_lifestyle.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-gym-bag-andar-sirf-iraade-hain-hinglish-drawstring-bag/2026-12-08-4_04_closeup.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-gym-bag-andar-sirf-iraade-hain-hinglish-drawstring-bag/2026-12-08-4_05_artwork.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-gym-bag-andar-sirf-iraade-hain-hinglish-drawstring-bag/2026-12-08-4_06_details.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-gym-bag-andar-sirf-iraade-hain-hinglish-drawstring-bag/2026-12-08-4_07_benefits.jpg"
+   ],
+   "amazonUrl": "",
+   "description": "\"GYM BAG\" with \"Andar Sirf Iraade Hain\", a dumbbell and \"Contents: Intentions Only\" – an original ZELQIO design for gym-goers and gym-planners.",
+   "tags": [
+    "andar",
+    "bag",
+    "drawstring",
+    "gym",
+    "hain",
+    "hinglish",
+    "iraade",
+    "sirf",
+    "totes",
+    "zelqio"
+   ],
+   "mrp": 769,
+   "offerPrice": 654,
+   "updatedAt": "2026-12-12T13:29:19.000Z"
+  },
+  {
+   "id": "zelqio-class-11-12-accountancy-formulas-ratios-study-desk-mat-80-33-cm",
+   "name": "ZELQIO Class 11–12 Accountancy Formulas & Ratios Study Desk Mat (80×33 cm)",
+   "category": "desk-mats",
+   "price": 889,
+   "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-class-11-12-accountancy-formulas-ratios-study-desk-mat-80-33-cm/2026-12-10-1_01_main.jpg",
+   "images": [
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-class-11-12-accountancy-formulas-ratios-study-desk-mat-80-33-cm/2026-12-10-1_02_lifestyle.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-class-11-12-accountancy-formulas-ratios-study-desk-mat-80-33-cm/2026-12-10-1_03_closeup.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-class-11-12-accountancy-formulas-ratios-study-desk-mat-80-33-cm/2026-12-10-1_04_artwork.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-class-11-12-accountancy-formulas-ratios-study-desk-mat-80-33-cm/2026-12-10-1_05_details.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-class-11-12-accountancy-formulas-ratios-study-desk-mat-80-33-cm/2026-12-10-1_06_size.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-class-11-12-accountancy-formulas-ratios-study-desk-mat-80-33-cm/2026-12-10-1_07_benefits.jpg"
+   ],
+   "amazonUrl": "",
+   "description": "Class 11-12 accountancy rules and ratios at a glance: golden rules, accounting equation, partnership, liquidity and solvency, profitability and more.",
+   "tags": [
+    "accountancy",
+    "class",
+    "desk",
+    "desk-mats",
+    "formulas",
+    "mat",
+    "ratios",
+    "study",
+    "zelqio"
+   ],
+   "mrp": 889,
+   "offerPrice": 756,
+   "updatedAt": "2026-12-12T13:29:19.000Z"
+  },
+  {
+   "id": "404-case",
+   "name": "404 Case",
+   "category": "accessories",
+   "price": 779,
+   "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/404-case/2026-11-27-gz13-06_01_main.jpg",
+   "images": [
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/404-case/2026-11-27-gz13-06_02_lifestyle.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/404-case/2026-11-27-gz13-06_03_closeup.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/404-case/2026-11-27-gz13-06_04_artwork.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/404-case/2026-11-27-gz13-06_05_details.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/404-case/2026-11-27-gz13-06_06_size.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/404-case/2026-11-27-gz13-06_07_benefits.jpg"
+   ],
+   "amazonUrl": "",
+   "description": "A \"404 Sleep Not Found\" error-screen joke for night owls and coders – an original ZELQIO design for coders, students and night owls.",
+   "tags": [
+    "accessories",
+    "case"
+   ],
+   "mrp": 779,
+   "offerPrice": 662,
+   "updatedAt": "2026-12-12T13:29:19.000Z"
+  },
+  {
+   "id": "zelqio-pastel-aura-gradient-iphone-17-pro-clear-case",
+   "name": "ZELQIO Pastel Aura Gradient iPhone 17 Pro Clear Case",
+   "category": "accessories",
+   "price": 809,
+   "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-pastel-aura-gradient-iphone-17-pro-clear-case/2026-11-28-5_01_main.jpg",
+   "images": [
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-pastel-aura-gradient-iphone-17-pro-clear-case/2026-11-28-5_02_lifestyle.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-pastel-aura-gradient-iphone-17-pro-clear-case/2026-11-28-5_03_closeup.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-pastel-aura-gradient-iphone-17-pro-clear-case/2026-11-28-5_04_artwork.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-pastel-aura-gradient-iphone-17-pro-clear-case/2026-11-28-5_05_details.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-pastel-aura-gradient-iphone-17-pro-clear-case/2026-11-28-5_06_size.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-pastel-aura-gradient-iphone-17-pro-clear-case/2026-11-28-5_07_benefits.jpg"
+   ],
+   "amazonUrl": "",
+   "description": "Soft pastel aura gradient blobs, with no text, kept clear of the camera area – an original ZELQIO design for anyone who likes a soft, minimal look.",
+   "tags": [
+    "accessories",
+    "aura",
+    "case",
+    "clear",
+    "gradient",
+    "iphone",
+    "pastel",
+    "pro",
+    "zelqio"
+   ],
+   "mrp": 809,
+   "offerPrice": 688,
+   "updatedAt": "2026-12-12T13:29:19.000Z"
+  },
+  {
+   "id": "zelqio-ajrakh-block-print-iphone-17-pro-max-clear-case",
+   "name": "ZELQIO Ajrakh Block-Print iPhone 17 Pro Max Clear Case",
+   "category": "accessories",
+   "price": 839,
+   "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-ajrakh-block-print-iphone-17-pro-max-clear-case/2026-12-04-3_01_main.jpg",
+   "images": [
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-ajrakh-block-print-iphone-17-pro-max-clear-case/2026-12-04-3_02_lifestyle.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-ajrakh-block-print-iphone-17-pro-max-clear-case/2026-12-04-3_03_closeup.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-ajrakh-block-print-iphone-17-pro-max-clear-case/2026-12-04-3_04_artwork.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-ajrakh-block-print-iphone-17-pro-max-clear-case/2026-12-04-3_05_details.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-ajrakh-block-print-iphone-17-pro-max-clear-case/2026-12-04-3_06_size.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-ajrakh-block-print-iphone-17-pro-max-clear-case/2026-12-04-3_07_benefits.jpg"
+   ],
+   "amazonUrl": "",
+   "description": "An original Ajrakh-style star pattern in indigo, red and cream, inspired by Kutch block prints – an original ZELQIO design for lovers of Indian textile prints.",
+   "tags": [
+    "accessories",
+    "ajrakh",
+    "block",
+    "case",
+    "clear",
+    "iphone",
+    "max",
+    "print",
+    "pro",
+    "zelqio"
+   ],
+   "mrp": 839,
+   "offerPrice": 713,
+   "updatedAt": "2026-12-12T13:29:19.000Z"
+  },
+  {
+   "id": "zelqio-pichwai-lotus-line-art-iphone-17-clear-case",
+   "name": "ZELQIO Pichwai Lotus Line-Art iPhone 17 Clear Case",
+   "category": "accessories",
+   "price": 839,
+   "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-pichwai-lotus-line-art-iphone-17-clear-case/2026-12-05-5_01_main.jpg",
+   "images": [
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-pichwai-lotus-line-art-iphone-17-clear-case/2026-12-05-5_02_lifestyle.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-pichwai-lotus-line-art-iphone-17-clear-case/2026-12-05-5_03_closeup.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-pichwai-lotus-line-art-iphone-17-clear-case/2026-12-05-5_04_artwork.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-pichwai-lotus-line-art-iphone-17-clear-case/2026-12-05-5_05_details.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-pichwai-lotus-line-art-iphone-17-clear-case/2026-12-05-5_06_size.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-pichwai-lotus-line-art-iphone-17-clear-case/2026-12-05-5_07_benefits.jpg"
+   ],
+   "amazonUrl": "",
+   "description": "Hand-drawn Pichwai-style lotus stems in teal and gold on a clear back – an original ZELQIO design for lovers of Indian art.",
+   "tags": [
+    "accessories",
+    "art",
+    "case",
+    "clear",
+    "iphone",
+    "line",
+    "lotus",
+    "pichwai",
+    "zelqio"
+   ],
+   "mrp": 839,
+   "offerPrice": 713,
+   "updatedAt": "2026-12-12T13:29:19.000Z"
   }
  ]
 }
