@@ -1,6 +1,6 @@
 {
  "discountPercent": 15,
- "updated": "2026-12-10",
+ "updated": "2026-12-12",
  "products": [
   {
    "category": "planners",
@@ -3177,6 +3177,32 @@
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/kitsune-cap/whats-on-it.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/kitsune-cap/benefits.jpg"
    ]
+  },
+  {
+   "category": "cushions",
+   "description": "Bring the warmth of a Bengali courtyard into your living room.",
+   "id": "alpana-cushion-covers-set-of-3-16-16-in",
+   "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/alpana-cushion-covers-set-of-3-16-16-in/main-white.jpg",
+   "images": [
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/alpana-cushion-covers-set-of-3-16-16-in/lifestyle-sofa.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/alpana-cushion-covers-set-of-3-16-16-in/lifestyle-sage-sofa.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/alpana-cushion-covers-set-of-3-16-16-in/closeup-print.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/alpana-cushion-covers-set-of-3-16-16-in/whats-in-the-set.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/alpana-cushion-covers-set-of-3-16-16-in/size-guide.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/alpana-cushion-covers-set-of-3-16-16-in/benefits.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/alpana-cushion-covers-set-of-3-16-16-in/gift.jpg"
+   ],
+   "mrp": 1089,
+   "name": "Alpana Cushion Covers – Set of 3 (16×16 in)",
+   "offerPrice": 926,
+   "price": 1089,
+   "tags": [
+    "alpana",
+    "covers",
+    "cushion",
+    "cushions"
+   ],
+   "updatedAt": "2026-12-12T13:04:40.541Z"
   }
  ]
 }
