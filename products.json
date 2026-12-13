@@ -1,6 +1,6 @@
 {
  "discountPercent": 15,
- "updated": "2026-12-12",
+ "updated": "2026-12-13",
  "products": [
   {
    "category": "planners",
@@ -3759,6 +3759,236 @@
    "mrp": 889,
    "offerPrice": 756,
    "updatedAt": "2026-12-12T13:43:45.000Z"
+  },
+  {
+   "id": "loot-drop-tote",
+   "name": "Loot Drop Tote",
+   "category": "totes",
+   "price": 689,
+   "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/loot-drop-tote/gz02-10-1-main.jpg",
+   "images": [
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/loot-drop-tote/gz02-10-2-lifestyle.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/loot-drop-tote/gz02-10-3-closeup.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/loot-drop-tote/gz02-10-4-explainer.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/loot-drop-tote/gz02-10-5-sizeguide.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/loot-drop-tote/gz02-10-6-benefits.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/loot-drop-tote/gz02-10-7-artwork.jpg"
+   ],
+   "amazonUrl": "",
+   "description": "A gamer tote with a teal star and \"Loot drop incoming\", for carrying the day's haul. Standard tote: 14.5 × 13.5 in with a 2.5 in gusset and 11.5 in handles.",
+   "tags": [
+    "bag",
+    "drop",
+    "gaming",
+    "loot",
+    "tote",
+    "totes"
+   ],
+   "mrp": 689,
+   "offerPrice": 586,
+   "updatedAt": "2026-12-13T02:47:54.000Z"
+  },
+  {
+   "id": "match-day-kit-tote",
+   "name": "Match Day Kit Tote",
+   "category": "totes",
+   "price": 689,
+   "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/match-day-kit-tote/gz03-08-1-main.jpg",
+   "images": [
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/match-day-kit-tote/gz03-08-2-lifestyle.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/match-day-kit-tote/gz03-08-3-closeup.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/match-day-kit-tote/gz03-08-4-explainer.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/match-day-kit-tote/gz03-08-5-sizeguide.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/match-day-kit-tote/gz03-08-6-benefits.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/match-day-kit-tote/gz03-08-7-artwork.jpg"
+   ],
+   "amazonUrl": "",
+   "description": "A cricket tote with a red ball and \"Match day kit: bat, ball, snacks, hope\" for every fan heading to the game. Standard tote: 14.5 × 13.5 in with a 2.5 in gusset and 11.5 in handles.",
+   "tags": [
+    "bag",
+    "cricket",
+    "day",
+    "kit",
+    "match",
+    "tote",
+    "totes"
+   ],
+   "mrp": 689,
+   "offerPrice": 586,
+   "updatedAt": "2026-12-13T02:47:54.000Z"
+  },
+  {
+   "id": "sabzi-mandi-tote",
+   "name": "Sabzi Mandi Tote",
+   "category": "totes",
+   "price": 689,
+   "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/sabzi-mandi-tote/gz04-07-1-main.jpg",
+   "images": [
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/sabzi-mandi-tote/gz04-07-2-lifestyle.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/sabzi-mandi-tote/gz04-07-3-closeup.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/sabzi-mandi-tote/gz04-07-4-explainer.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/sabzi-mandi-tote/gz04-07-5-sizeguide.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/sabzi-mandi-tote/gz04-07-6-benefits.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/sabzi-mandi-tote/gz04-07-7-artwork.jpg"
+   ],
+   "amazonUrl": "",
+   "description": "The \"Sabzi mandi official bag\", a desi everyday tote for vegetable runs and market mornings. Standard tote: 14.5 × 13.5 in with a 2.5 in gusset and 11.5 in handles.",
+   "tags": [
+    "bag",
+    "desi",
+    "mandi",
+    "market",
+    "sabzi",
+    "tote",
+    "totes"
+   ],
+   "mrp": 689,
+   "offerPrice": 586,
+   "updatedAt": "2026-12-13T02:47:54.000Z"
+  },
+  {
+   "id": "soft-hours-tote",
+   "name": "Soft Hours Tote",
+   "category": "totes",
+   "price": 689,
+   "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/soft-hours-tote/gz05-05-1-main.jpg",
+   "images": [
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/soft-hours-tote/gz05-05-2-lifestyle.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/soft-hours-tote/gz05-05-3-closeup.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/soft-hours-tote/gz05-05-4-explainer.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/soft-hours-tote/gz05-05-5-sizeguide.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/soft-hours-tote/gz05-05-6-benefits.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/soft-hours-tote/gz05-05-7-artwork.jpg"
+   ],
+   "amazonUrl": "",
+   "description": "A calm tote with a soft blue sun and \"Soft hours\", for slow days and gentle errands. Standard tote: 14.5 × 13.5 in with a 2.5 in gusset and 11.5 in handles.",
+   "tags": [
+    "bag",
+    "calm",
+    "hours",
+    "soft",
+    "tote",
+    "totes",
+    "wellness"
+   ],
+   "mrp": 689,
+   "offerPrice": 586,
+   "updatedAt": "2026-12-13T02:47:54.000Z"
+  },
+  {
+   "id": "campus-survival-tote",
+   "name": "Campus Survival Tote",
+   "category": "totes",
+   "price": 689,
+   "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/campus-survival-tote/gz06-05-1-main.jpg",
+   "images": [
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/campus-survival-tote/gz06-05-2-lifestyle.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/campus-survival-tote/gz06-05-3-closeup.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/campus-survival-tote/gz06-05-4-explainer.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/campus-survival-tote/gz06-05-5-sizeguide.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/campus-survival-tote/gz06-05-6-benefits.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/campus-survival-tote/gz06-05-7-artwork.jpg"
+   ],
+   "amazonUrl": "",
+   "description": "A student tote with a warning sign and \"Campus survival kit\", big enough for books, laptop and snacks. Standard tote: 14.5 × 13.5 in with a 2.5 in gusset and 11.5 in handles.",
+   "tags": [
+    "bag",
+    "campus",
+    "college",
+    "student",
+    "survival",
+    "tote",
+    "totes"
+   ],
+   "mrp": 689,
+   "offerPrice": 586,
+   "updatedAt": "2026-12-13T02:47:54.000Z"
+  },
+  {
+   "id": "gym-bag-tote",
+   "name": "Gym Bag Tote",
+   "category": "totes",
+   "price": 689,
+   "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/gym-bag-tote/gz07-05-1-main.jpg",
+   "images": [
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/gym-bag-tote/gz07-05-2-lifestyle.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/gym-bag-tote/gz07-05-3-closeup.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/gym-bag-tote/gz07-05-4-explainer.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/gym-bag-tote/gz07-05-5-sizeguide.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/gym-bag-tote/gz07-05-6-benefits.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/gym-bag-tote/gz07-05-7-artwork.jpg"
+   ],
+   "amazonUrl": "",
+   "description": "A gym tote with a dumbbell and \"Gym bag (mostly snacks)\", for gym-goers who are honest about what is inside. Standard tote: 14.5 × 13.5 in with a 2.5 in gusset and 11.5 in handles.",
+   "tags": [
+    "bag",
+    "fitness",
+    "gym",
+    "snacks",
+    "tote",
+    "totes"
+   ],
+   "mrp": 689,
+   "offerPrice": 586,
+   "updatedAt": "2026-12-13T02:47:54.000Z"
+  },
+  {
+   "id": "record-store-tote",
+   "name": "Record Store Tote",
+   "category": "totes",
+   "price": 689,
+   "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/record-store-tote/gz09-06-1-main.jpg",
+   "images": [
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/record-store-tote/gz09-06-2-lifestyle.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/record-store-tote/gz09-06-3-closeup.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/record-store-tote/gz09-06-4-explainer.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/record-store-tote/gz09-06-5-sizeguide.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/record-store-tote/gz09-06-6-benefits.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/record-store-tote/gz09-06-7-artwork.jpg"
+   ],
+   "amazonUrl": "",
+   "description": "A music tote with sound waves and \"Dig the crates: vinyl, tapes, good taste\" for record store runs. Standard tote: 14.5 × 13.5 in with a 2.5 in gusset and 11.5 in handles.",
+   "tags": [
+    "bag",
+    "music",
+    "record",
+    "store",
+    "tote",
+    "totes",
+    "vinyl"
+   ],
+   "mrp": 689,
+   "offerPrice": 586,
+   "updatedAt": "2026-12-13T02:47:54.000Z"
+  },
+  {
+   "id": "serif-statement-tote",
+   "name": "Serif Statement Tote",
+   "category": "totes",
+   "price": 689,
+   "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/serif-statement-tote/gz10-04-1-main.jpg",
+   "images": [
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/serif-statement-tote/gz10-04-2-lifestyle.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/serif-statement-tote/gz10-04-3-closeup.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/serif-statement-tote/gz10-04-4-explainer.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/serif-statement-tote/gz10-04-5-sizeguide.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/serif-statement-tote/gz10-04-6-benefits.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/serif-statement-tote/gz10-04-7-artwork.jpg"
+   ],
+   "amazonUrl": "",
+   "description": "A statement tote with pink sparkles and \"Main Character\" set in elegant serif type. Standard tote: 14.5 × 13.5 in with a 2.5 in gusset and 11.5 in handles.",
+   "tags": [
+    "bag",
+    "character",
+    "main",
+    "serif",
+    "statement",
+    "tote",
+    "totes"
+   ],
+   "mrp": 689,
+   "offerPrice": 586,
+   "updatedAt": "2026-12-13T02:47:54.000Z"
   }
  ]
 }
