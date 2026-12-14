@@ -39,7 +39,7 @@ CSS = ('body{margin:0;background:#07070d;color:#f4f4fb;font-family:system-ui,-ap
  '.ft{border-top:1px solid rgba(255,255,255,.12);padding:26px 22px 50px;text-align:center;color:#9a9ab5;font-size:.88rem}.ft a{color:#9a9ab5;margin:0 9px}'
  '#wa{position:fixed;right:16px;bottom:16px;z-index:9;background:#25d366;color:#07120b;font-weight:800;border-radius:999px;padding:12px 18px;text-decoration:none;display:none}')
 TRUST = '<div class="ts"><span>Made to order in India</span><span>Ships across India in about 5-8 days</span><span>Free replacement if damaged or wrong item</span><span>Secure payment: UPI, cards, netbanking</span></div>'
-FOOT = ('<div class="ft"><a href="/terms.html">Terms</a><a href="/privacy.html">Privacy</a><a href="/refund.html">Refund &amp; Cancellation</a><a href="/shipping.html">Shipping</a><a href="/orders.html">My orders</a><a href="/contact.html">Contact</a><a href="/shop.html">Shop all</a><a href="https://www.facebook.com/zelqio" rel="noopener">Facebook</a>'
+FOOT = ('<div class="ft"><a href="/terms.html">Terms</a><a href="/privacy.html">Privacy</a><a href="/refund.html">Refund &amp; Cancellation</a><a href="/shipping.html">Shipping</a><a href="/orders.html">My orders</a><a href="/contact.html">Contact</a><a href="/shop.html">Shop all</a><a href="https://www.facebook.com/zelqio" rel="noopener">Facebook</a><a href="https://www.instagram.com/zelqio.in/" rel="noopener">Instagram</a>'
  '<div style="margin-top:10px">&copy; ZELQIO. A brand operated by Monamaa Ventures LLP, Kolkata, West Bengal, India.</div></div>'
  '<a id="wa" href="#" rel="noopener" target="_blank">Chat on WhatsApp</a><script src="/config.js"></script><script>var C=window.ZCFG||{},n=String(C.supportPhone||"").replace(/\\D/g,"");if(n){var a=document.getElementById("wa");a.href="https://wa.me/"+(n.length==10?"91"+n:n)+"?text="+encodeURIComponent("Hi ZELQIO, I have a question"+(document.title?" about: "+document.title.split("|")[0].trim():""));a.style.display="block"}</script>')
 def head(title, desc, canon, img, extra=""):
@@ -124,7 +124,7 @@ def thumb(u):
         if os.path.exists(os.path.join(R, t)): return "/" + t
     return u
 FB = "https://www.facebook.com/zelqio"
-IG = "https://www.instagram.com/zelqio/"
+IG = "https://www.instagram.com/zelqio.in/"
 items = []
 for p in P:
     m, o = prices(p)
