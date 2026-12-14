@@ -39,7 +39,7 @@ CSS = ('body{margin:0;background:#07070d;color:#f4f4fb;font-family:system-ui,-ap
  '.ft{border-top:1px solid rgba(255,255,255,.12);padding:26px 22px 50px;text-align:center;color:#9a9ab5;font-size:.88rem}.ft a{color:#9a9ab5;margin:0 9px}'
  '#wa{position:fixed;right:16px;bottom:16px;z-index:9;background:#25d366;color:#07120b;font-weight:800;border-radius:999px;padding:12px 18px;text-decoration:none;display:none}')
 TRUST = '<div class="ts"><span>Made to order in India</span><span>Ships across India in about 5-8 days</span><span>Free replacement if damaged or wrong item</span><span>Secure payment: UPI, cards, netbanking</span></div>'
-FOOT = ('<div class="ft"><a href="/terms.html">Terms</a><a href="/privacy.html">Privacy</a><a href="/refund.html">Refund &amp; Cancellation</a><a href="/shipping.html">Shipping</a><a href="/orders.html">My orders</a><a href="/contact.html">Contact</a>'
+FOOT = ('<div class="ft"><a href="/terms.html">Terms</a><a href="/privacy.html">Privacy</a><a href="/refund.html">Refund &amp; Cancellation</a><a href="/shipping.html">Shipping</a><a href="/orders.html">My orders</a><a href="/contact.html">Contact</a><a href="/shop.html">Shop all</a><a href="https://www.facebook.com/zelqio" rel="noopener">Facebook</a>'
  '<div style="margin-top:10px">&copy; ZELQIO. A brand operated by Monamaa Ventures LLP, Kolkata, West Bengal, India.</div></div>'
  '<a id="wa" href="#" rel="noopener" target="_blank">Chat on WhatsApp</a><script src="/config.js"></script><script>var C=window.ZCFG||{},n=String(C.supportPhone||"").replace(/\\D/g,"");if(n){var a=document.getElementById("wa");a.href="https://wa.me/"+(n.length==10?"91"+n:n)+"?text="+encodeURIComponent("Hi ZELQIO, I have a question"+(document.title?" about: "+document.title.split("|")[0].trim():""));a.style.display="block"}</script>')
 def head(title, desc, canon, img, extra=""):
@@ -80,7 +80,7 @@ for p in P:
     body = (head(f'{p["name"]} | ZELQIO', desc, canon, p["_imgs"][0], f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>') +
       f'<div class="w"><div class="pd"><div><img class="m" src="{E(p["_imgs"][0])}" alt="{E(p["name"])}"><div class="th">{th}</div></div><div>'
       f'<a href="/c/{E(p["category"])}.html">{E(cl)}</a><h1>{E(p["name"])}</h1><div class="pr">Rs {o}{mrp}{off}</div><p>Inclusive of taxes. Made to order.</p>'
-      f'<a class="btn" href="/#{E(p["id"])}">Buy now</a>{TRUST}<p>{E(short(p.get("description") or p["name"], 1200))}</p></div></div>'
+      f'<a class="btn" href="/#buy-{E(p["id"])}">Buy now</a>{TRUST}<p>{E(short(p.get("description") or p["name"], 1200))}</p></div></div>'
       f'<h2>More {E(cl)}</h2><div class="g">{"".join(card(q) for q in rel)}</div></div>' + FOOT + '</body></html>')
     open(os.path.join(R, "p", p["id"] + ".html"), "w", encoding="utf-8").write(body)
 # category pages
@@ -93,7 +93,7 @@ for k, lst in cats.items():
       f'<div class="w"><h1>{E(cl)}</h1><p>{E(desc)}</p>{TRUST}<div class="g">{"".join(card(q) for q in lst)}</div></div>' + FOOT + '</body></html>')
     open(os.path.join(R, "c", k + ".html"), "w", encoding="utf-8").write(body)
 # sitemap
-urls = [(U, today, None), (U + "trending.html", today, None)] + [(U + f, "2026-11-17", None) for f in ("contact.html", "terms.html", "privacy.html", "refund.html", "shipping.html")]
+urls = [(U, today, None), (U + "trending.html", today, None), (U + "shop.html", today, None)] + [(U + f, "2026-11-17", None) for f in ("contact.html", "terms.html", "privacy.html", "refund.html", "shipping.html")]
 urls += [(f"{U}c/{k}.html", today, None) for k in cats]
 urls += [(f'{U}p/{p["id"]}.html', (p.get("updatedAt") or today)[:10], p["_imgs"][0]) for p in P]
 sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n'
@@ -115,6 +115,56 @@ for p in P:
            f'<g:availability>in_stock</g:availability><g:price>{m}.00 INR</g:price>' + (f"<g:sale_price>{o}.00 INR</g:sale_price>" if o < m else "") +
            f'<g:brand>ZELQIO</g:brand><g:condition>new</g:condition><g:identifier_exists>no</g:identifier_exists><g:product_type>{E(LABEL.get(p["category"], p["category"]))}</g:product_type></item>\n')
 open(os.path.join(R, "products.xml"), "w", encoding="utf-8").write(fd + "</channel></rss>\n")
+# link-in-bio shop page for Instagram / Facebook visitors (zelqio.in/shop.html)
+from urllib.parse import unquote as _uq
+def thumb(u):
+    m = re.match(r"^https://raw\.githubusercontent\.com/[^/]+/[^/]+/main/(.+)$", u or "")
+    if m:
+        t = "t/600/" + os.path.splitext(_uq(m.group(1)))[0].replace("/", "__") + ".webp"
+        if os.path.exists(os.path.join(R, t)): return "/" + t
+    return u
+FB = "https://www.facebook.com/zelqio"
+IG = "https://www.instagram.com/zelqio/"
+items = []
+for p in P:
+    m, o = prices(p)
+    items.append({"i": p["id"], "n": p["name"], "c": p["category"], "o": o, "m": m, "t": thumb(p["_imgs"][0]), "f": p["_imgs"][0]})
+chips = '<button class="ch on" data-c="">All</button>' + "".join(f'<button class="ch" data-c="{E(k)}">{E(LABEL.get(k, k))}</button>' for k, v in sorted(cats.items(), key=lambda kv: -len(kv[1])))
+SCSS = ('*{box-sizing:border-box}body{margin:0;background:#07070d;color:#f4f4fb;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}'
+ '.hd{text-align:center;padding:26px 16px 8px;background:radial-gradient(circle at 15% 0,#3b1f7a 0,transparent 45%),radial-gradient(circle at 90% 10%,#6b1550 0,transparent 40%)}'
+ '.lg{font-weight:900;letter-spacing:.22em;font-size:2.1rem;background:linear-gradient(90deg,#8b5cf6,#38bdf8,#22d3ee);-webkit-background-clip:text;background-clip:text;color:transparent;text-decoration:none}'
+ '.tl{color:#c9c9de;margin:6px 0 12px;font-size:.95rem}.tr{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;font-size:.75rem;color:#c9c9de}.tr span{border:1px solid rgba(255,255,255,.16);border-radius:99px;padding:5px 10px}'
+ '.ql{display:grid;grid-template-columns:1fr 1fr;gap:8px;max-width:560px;margin:14px auto 0}.ql a{display:block;text-align:center;padding:12px;border-radius:14px;font-weight:700;text-decoration:none;color:#fff;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14)}.ql a.hi{background:linear-gradient(90deg,#a855f7,#ec4899);border:0}'
+ '.bar{position:sticky;top:0;z-index:5;background:rgba(7,7,13,.94);backdrop-filter:blur(10px);padding:10px 12px;border-bottom:1px solid rgba(255,255,255,.1)}'
+ '.bar input{width:100%;padding:12px 14px;border-radius:12px;border:1px solid rgba(255,255,255,.18);background:rgba(255,255,255,.07);color:#fff;font-size:1rem}'
+ '.chs{display:flex;gap:8px;overflow-x:auto;margin-top:8px;scrollbar-width:none}.ch{flex:none;border:1px solid rgba(255,255,255,.18);background:transparent;color:#f4f4fb;border-radius:99px;padding:7px 13px;font-size:.85rem;cursor:pointer}.ch.on{background:#f4f4fb;color:#07070d}'
+ '.g{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:10px;padding:12px;max-width:1100px;margin:0 auto}'
+ '.c{border:1px solid rgba(255,255,255,.12);border-radius:16px;overflow:hidden;background:rgba(255,255,255,.05);display:flex;flex-direction:column}'
+ '.c a.im{display:block;aspect-ratio:1;background:#17172a}.c img{width:100%;height:100%;object-fit:cover;display:block}'
+ '.c .b{padding:8px 10px 10px;display:flex;flex-direction:column;gap:6px;flex:1}.c .n{font-size:.85rem;line-height:1.3;color:#f4f4fb;text-decoration:none;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}'
+ '.c .p{font-weight:800}.c .p s{color:#9a9ab5;font-weight:400;font-size:.8rem;margin-left:4px}.c .p em{font-style:normal;color:#3ee08f;font-size:.75rem;margin-left:4px}'
+ '.c .by{margin-top:auto;display:block;text-align:center;padding:10px;border-radius:12px;background:linear-gradient(90deg,#00e5ff,#7c5cff,#ff3ec9);color:#07070d;font-weight:800;text-decoration:none}'
+ '.no{text-align:center;color:#9a9ab5;padding:30px;display:none}.ft{text-align:center;color:#9a9ab5;font-size:.85rem;padding:26px 16px 60px;border-top:1px solid rgba(255,255,255,.1)}.ft a{color:#c9c9de;margin:0 8px}')
+SJS = ('var D=JSON.parse(document.getElementById("pd").textContent),g=document.getElementById("g"),q=document.getElementById("q"),cur="",no=document.getElementById("no");'
+ 'var Q=location.search?location.search:"?utm_source=social&utm_medium=bio";'
+ 'function e(s){return String(s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",\'"\':"&quot;"}[c]})}'
+ 'function r(){var t=q.value.trim().toLowerCase(),h="",n=0;D.forEach(function(p){if(cur&&p.c!==cur)return;if(t&&p.n.toLowerCase().indexOf(t)<0)return;n++;'
+ 'var off=p.m>p.o?"<s>Rs "+p.m+"</s><em>"+Math.round((p.m-p.o)*100/p.m)+"% off</em>":"";'
+ 'h+=\'<div class="c"><a class="im" href="/p/\'+e(p.i)+\'.html"><img loading="lazy" src="\'+e(p.t)+\'" data-f="\'+e(p.f)+\'" alt="\'+e(p.n)+\'" onerror="if(this.dataset.f&&this.src!==this.dataset.f)this.src=this.dataset.f"></a><div class="b"><a class="n" href="/p/\'+e(p.i)+\'.html">\'+e(p.n)+\'</a><div class="p">Rs \'+p.o+off+\'</div><a class="by" href="/\'+Q+\'#buy-\'+e(p.i)+\'">Buy now</a></div></div>\'});'
+ 'g.innerHTML=h;no.style.display=n?"none":"block"}'
+ 'q.addEventListener("input",r);[].forEach.call(document.querySelectorAll(".ch"),function(b){b.onclick=function(){cur=cur===b.dataset.c?"":b.dataset.c;[].forEach.call(document.querySelectorAll(".ch"),function(x){x.classList.toggle("on",x.dataset.c===cur)});r()}});r();')
+sp = ('<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'
+ '<title>Shop ZELQIO | Tap, pay with UPI, done</title><meta name="description" content="Shop every ZELQIO design in one place: tees, hoodies, mugs, desk mats, cushions, totes and gifts. One-tap Buy now with UPI, cards or netbanking. Made to order in India.">'
+ f'<link rel="canonical" href="{U}shop.html"><meta property="og:title" content="Shop ZELQIO"><meta property="og:image" content="{U}Gemini_Generated_Image_5d1f65d1f65d1f65.png"><meta property="og:url" content="{U}shop.html">'
+ f'<link rel="icon" href="/logo-192.png"><style>{SCSS}</style></head><body>'
+ '<div class="hd"><a class="lg" href="/">ZELQIO</a><div class="tl">Desi designs for your everyday. Tap <b>Buy now</b>, pay with UPI, done.</div>'
+ '<div class="tr"><span>UPI · Cards · Netbanking</span><span>Sign in with Google</span><span>Ships pan-India</span><span>Free replacement if damaged</span></div>'
+ '<div class="ql"><a class="hi" href="/trending.html">🔥 Trending now</a><a href="/">🛍️ Full store</a><a href="/orders.html">📦 Track my order</a><a href="mailto:hello@zelqio.in">✉️ hello@zelqio.in</a></div></div>'
+ f'<div class="bar"><input id="q" type="search" placeholder="Search tees, mugs, desk mats…" aria-label="Search products"><div class="chs">{chips}</div></div>'
+ '<div class="g" id="g"></div><div class="no" id="no">No match. Try another word.</div>'
+ f'<div class="ft">Questions? Email <a href="mailto:hello@zelqio.in">hello@zelqio.in</a><br><br><a href="{FB}">Facebook</a><a href="{IG}">Instagram</a><a href="/shipping.html">Shipping</a><a href="/refund.html">Refunds</a><a href="/privacy.html">Privacy</a></div>'
+ '<script type="application/json" id="pd">' + json.dumps(items, ensure_ascii=False).replace("</", "<\\/") + '</script><script>' + SJS + '</script></body></html>')
+open(os.path.join(R, "shop.html"), "w", encoding="utf-8").write(sp)
 # home page block
 ix = open(os.path.join(R, "index.html"), encoding="utf-8").read()
 blk = ('<!--SEO-START--><section class="rv" id="seo" style="max-width:1040px;margin:0 auto;padding:30px 22px"><style>#seo h2{margin:0 0 12px}#seo .ts{display:flex;flex-wrap:wrap;gap:8px 18px;color:#c9c9de;font-size:.88rem;border:1px solid rgba(255,255,255,.14);border-radius:12px;padding:10px 14px;margin:0 0 22px}'
