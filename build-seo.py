@@ -17,7 +17,7 @@ def prices(p):
     return int(m), int(o)
 P = [p for p in d["products"] if not p.get("hidden") and p.get("id") and p.get("name")]
 for p in P:
-    p["_imgs"] = [ab(x) for x in ([p.get("image")] + (p.get("images") or [])) if x][:8]
+    p["_imgs"] = list(dict.fromkeys(ab(x) for x in ([p.get("image")] + (p.get("images") or [])) if x))[:8]
 P = [p for p in P if p["_imgs"]]
 P.sort(key=lambda p: p.get("updatedAt") or "", reverse=True)
 cats = {}
