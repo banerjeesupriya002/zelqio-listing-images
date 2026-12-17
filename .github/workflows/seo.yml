@@ -6,11 +6,14 @@ on:
   workflow_dispatch:
 permissions:
   contents: write
+concurrency:
+  group: rebuild-seo
+  cancel-in-progress: false
 jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - run: pip install pillow && python3 make-thumbs.py
       - run: python3 build-seo.py
       - run: |
@@ -18,4 +21,10 @@ jobs:
           git config user.email "studio@zelqio.in"
           git add -A p c t sitemap.xml products.xml index.html shop.html
           git diff --cached --quiet || git commit -m "Rebuild SEO pages, sitemap and product feed"
-          git push
+          for i in 1 2 3 4 5; do
+            git push && exit 0
+            echo "main moved on while building; catching up and trying again"
+            sleep $((i*5))
+            git pull --rebase origin main || { git rebase --abort; echo "newer run will rebuild the pages"; exit 0; }
+          done
+          exit 1
