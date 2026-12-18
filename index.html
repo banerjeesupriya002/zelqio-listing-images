@@ -687,16 +687,22 @@ if(an)h+='<a class="btn" style="display:block;text-align:center;margin-top:10px"
 else h+='<div class="note" style="margin-top:8px">Tap the ⋯ or share button at the top, then choose Open in browser or Open in Safari.</div>';
 h+='<button class="btn ghost" id="cpl" type="button" style="margin-top:10px">Copy page link</button>';g.innerHTML=h;
 var c=$("cpl");if(c)c.onclick=function(){function ok(){c.textContent="Link copied. Paste it in your browser."}try{navigator.clipboard.writeText(u).then(ok,function(){prompt("Copy this link:",u)})}catch(e){prompt("Copy this link:",u)}}}
+var authHooked=false,payPend=false;
+function hookAuth(){if(authHooked||!window.ZAUTH)return;authHooked=true;ZAUTH.on(function(t,j){idt=t;gu=j;var f=$("fm");if(f&&f.style.display!=="grid")showForm();var r=$("fr");if(r){r.style.display="none";r.innerHTML=""}if(payPend){payPend=false;doPay()}})}
 function wireCheckout(onBack){
-if(!idt){try{var st=localStorage.getItem("zct");var sp=st&&jwt(st);if(sp&&sp.exp*1000>Date.now()+120000){idt=st;gu=sp}}catch(e){}}
 $("bk").onclick=onBack;
 if(!ready())return;
-if(idt&&gu){showForm()}else if(inApp()){inAppPay()}else{
-loadJs("https://accounts.google.com/gsi/client").then(function(){
-google.accounts.id.initialize({client_id:C.googleClientId,callback:function(r){idt=r.credential;gu=jwt(idt);try{localStorage.setItem("zct",idt);sessionStorage.setItem("zct",idt)}catch(e){}if(gu)showForm()}});
-google.accounts.id.renderButton($("gs"),{theme:"filled_black",size:"large",shape:"pill",text:"continue_with"})
-}).catch(function(){$("gs").textContent="Could not load Google sign-in. Please check your connection."})}
+hookAuth();
+var A=window.ZAUTH,p=A&&A.prof();
+if(p&&p.email){gu=p;idt=A.token(120);showForm()}
+else if(inApp()){inAppPay()}
+else if(A){A.button($("gs"),"continue_with")}
+else{$("gs").textContent="Loading sign-in... please try again in a moment."}
 var pay=$("pay");if(pay)pay.onclick=doPay}
+/* get a fresh Google pass quietly; only if Google can't, show a one-tap confirm button */
+function needAuth(go){var A=window.ZAUTH;if(!A)return go(idt);A.fresh().then(function(t){if(t){idt=t;return go(t)}
+var b=$("pay");b.disabled=false;b.textContent="Pay now";payPend=true;var r=$("fr");if(!r){r=document.createElement("div");r.id="fr";r.style.cssText="display:flex;flex-direction:column;align-items:center;gap:8px;margin:4px 0";b.parentNode.insertBefore(r,b)}
+r.style.display="flex";r.innerHTML='<div class="note">Please confirm your Google account to place the order.</div><div id="frb"></div>';A.button($("frb"),"continue_with")})}
 function paid(){if(co&&co.src==="bag"){BAG=[];bagSave();bagUpd();bstep="s";renderBag()}else{view="s";render()}}
 function post(o){return fetch(C.backendUrl,{method:"POST",body:JSON.stringify(o)}).then(function(r){return r.json()})}
 function doPay(){
@@ -710,6 +716,8 @@ if(!/^[0-9]{6}$/.test(c.pin))return e.textContent="Enter a valid 6-digit PIN cod
 if(!c.state)return e.textContent="Please choose your state.";
 if(!$("fk").checked)return e.textContent="Please accept the terms to continue.";
 var b=$("pay");b.disabled=true;b.textContent="Starting payment...";
+needAuth(function(){startPay(c,b,e)})}
+function startPay(c,b,e){
 var L=co.lines;
 var ZI=L.map(function(l){return{item_id:String(l.p.id),item_name:l.p.name,price:offer(l.p),quantity:l.q}});try{window.zt&&zt("begin_checkout",{value:bagTot(L).t,currency:"INR",items:ZI})}catch(e){}
 post({action:"createOrder",idToken:idt,productId:L[0].p.id,qty:L[0].q,items:L.map(function(l){return{productId:l.p.id,qty:l.q}}),customer:c}).then(function(r){
@@ -718,7 +726,7 @@ if(L.length>1&&(r.n!==L.length||r.amount!==bagTot(L).t*100))throw new Error("Che
 return loadJs("https://checkout.razorpay.com/v1/checkout.js").then(function(){
 var rz=new Razorpay({key:r.keyId,order_id:r.orderId,amount:r.amount,currency:"INR",name:"ZELQIO",description:L.length===1?L[0].p.name:L.length+" items",prefill:{name:c.name,email:gu.email,contact:c.phone},theme:{color:"#7c5cff"},
 handler:function(resp){b.textContent="Confirming payment...";
-post({action:"verify",idToken:idt,razorpay_order_id:resp.razorpay_order_id,razorpay_payment_id:resp.razorpay_payment_id,razorpay_signature:resp.razorpay_signature}).then(function(v){
+(window.ZAUTH?ZAUTH.fresh():Promise.resolve(null)).then(function(t){return post({action:"verify",idToken:t||idt,razorpay_order_id:resp.razorpay_order_id,razorpay_payment_id:resp.razorpay_payment_id,razorpay_signature:resp.razorpay_signature})}).then(function(v){
 if(!v.ok)throw new Error(v.error||"Verification failed");window.__oid=resp.razorpay_order_id;try{window.zt&&zt("purchase",{value:r.amount/100,currency:"INR",transaction_id:resp.razorpay_order_id,items:ZI})}catch(e){}paid()}).catch(function(x){e.textContent="Payment received but confirmation is pending: "+x.message+" Keep your payment ID "+resp.razorpay_payment_id+" and contact us."})},
 modal:{ondismiss:function(){b.disabled=false;b.textContent="Pay now"}}});
 rz.open()})}).catch(function(x){e.textContent=x.message||"Something went wrong. Please try again.";b.disabled=false;b.textContent="Try again"})}
@@ -884,6 +892,6 @@ var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isInter
 })();
 
 </script>
-<script src="acct.js?v=6916917a" defer></script>
+<script src="acct.js?v=9ca2cc59" defer></script>
 </body>
 </html>

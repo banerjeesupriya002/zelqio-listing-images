@@ -70,8 +70,7 @@ html = ('<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">'
         '<style>' + css + page_css + '</style></head><body>\n'
         '<div class="orb o1"></div><div class="orb o2"></div><div class="orb o3"></div>\n'
         + nav + mtop + '\n' + body + '\n' + foot + '\n'
-        '<script src="config.js?v=' + ver('config.js') + '"></script><script src="orders.js?v=' + ver('orders.js') + '"></script><script src="acct.js?v=' + ver('acct.js') + '"></script>'
-        '<script src="https://accounts.google.com/gsi/client" async defer onload="init()"></script>'
+        '<script src="config.js?v=' + ver('config.js') + '"></script><script src="acct.js?v=' + ver('acct.js') + '"></script><script src="orders.js?v=' + ver('orders.js') + '"></script>'
         '</body></html>\n')
 open('orders.html', 'w', encoding='utf-8').write(html)
 idx = re.sub(r'<script src="acct\.js(\?v=[0-9a-f]+)?" defer>', '<script src="acct.js?v=' + ver('acct.js') + '" defer>', s)
