@@ -6,7 +6,7 @@
     googleAds: "AW-386474502",                              // Google Ads account tag
     googleAdsPurchase: "AW-386474502/DyVwCNbhuc8dEIbEpLgB", // "ZELQIO Purchase" conversion
     ga4: "G-086GSCVMPB", // Google Analytics 4 (property ZELQIO.in)
-    metaPixel: "",  // Meta (Facebook/Instagram) pixel ID, digits only
+    metaPixel: "2256627245259016", // Meta pixel "ZELQIO website" (business Zelqio)
     clarity: ""     // Microsoft Clarity project ID (heatmaps, visitor behaviour)
   };
 
