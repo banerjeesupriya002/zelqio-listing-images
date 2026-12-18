@@ -6880,6 +6880,59 @@
     "zelqio"
    ],
    "updatedAt": "2026-12-18T00:35:27.004Z"
+  },
+  {
+   "category": "apparel",
+   "description": "A printed design that says “Neend vs plans”, made for the desi memes & hinglish humour crowd.",
+   "id": "netflix-aur-neend-tee",
+   "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/netflix-aur-neend-tee/gz04-11-1-main.jpg",
+   "images": [
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/netflix-aur-neend-tee/gz04-11-2-lifestyle.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/netflix-aur-neend-tee/gz04-11-3-closeup.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/netflix-aur-neend-tee/gz04-11-4-explainer.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/netflix-aur-neend-tee/gz04-11-5-sizeguide.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/netflix-aur-neend-tee/gz04-11-6-benefits.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/netflix-aur-neend-tee/gz04-11-7-artwork.jpg"
+   ],
+   "mrp": 829,
+   "name": "Netflix Aur Neend Tee",
+   "offerPrice": 705,
+   "price": 829,
+   "tags": [
+    "apparel",
+    "aur",
+    "neend",
+    "netflix",
+    "tee",
+    "the-line"
+   ],
+   "updatedAt": "2026-12-18T00:43:27.132Z"
+  },
+  {
+   "category": "apparel",
+   "description": "A printed design that says “s okay to rest”, made for the mental health & self-care crowd.",
+   "id": "it-s-okay-to-rest-tee",
+   "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/it-s-okay-to-rest-tee/gz05-01-1-main.jpg",
+   "images": [
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/it-s-okay-to-rest-tee/gz05-01-2-lifestyle.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/it-s-okay-to-rest-tee/gz05-01-3-closeup.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/it-s-okay-to-rest-tee/gz05-01-4-explainer.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/it-s-okay-to-rest-tee/gz05-01-5-sizeguide.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/it-s-okay-to-rest-tee/gz05-01-6-benefits.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/it-s-okay-to-rest-tee/gz05-01-7-artwork.jpg"
+   ],
+   "mrp": 829,
+   "name": "It's Okay To Rest Tee",
+   "offerPrice": 705,
+   "price": 829,
+   "tags": [
+    "apparel",
+    "okay",
+    "rest",
+    "tee",
+    "the-line"
+   ],
+   "updatedAt": "2026-12-18T00:43:27.651Z"
   }
  ]
 }
