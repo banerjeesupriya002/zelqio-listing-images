@@ -679,11 +679,18 @@ return h}
 function loadJs(src){return new Promise(function(res,rej){var s=document.createElement("script");s.src=src;s.async=true;s.onload=res;s.onerror=rej;document.head.appendChild(s)})}
 function jwt(t){try{var b=t.split(".")[1].replace(/-/g,"+").replace(/_/g,"/");return JSON.parse(decodeURIComponent(escape(atob(b))))}catch(e){return null}}
 function showForm(){try{if(gu&&(gu.given_name||gu.name))localStorage.setItem("zq_user",gu.given_name||gu.name)}catch(e){}accUpd();var f=$("fm");if(!f)return;f.style.display="grid";$("gs").style.display="none";$("who").textContent="Signed in as "+(gu.email||"");if(gu.name&&!$("fn").value)$("fn").value=gu.name}
+function inApp(){var u=navigator.userAgent||"";return /Instagram|FBAN|FBAV|FB_IAB|FBIOS/i.test(u)}
+function outLink(){var L=(co&&co.lines)||[],g=L.length===1&&co.src!=="bag"&&L[0].q===1?"buy-"+L[0].p.id:"cart-"+L.map(function(l){return l.p.id+"."+l.q}).join(","),q=location.search.replace(/[?&]zgo=[^&]*/g,"").replace(/^&/,"?");return "https://"+location.host+location.pathname+(q?q+"&":"?")+"zgo="+encodeURIComponent(g)}
+function inAppPay(){var g=$("gs");if(!g)return;var u=outLink(),an=/Android/i.test(navigator.userAgent),h='<div class="note">Instagram and Facebook can\'t open the secure Google sign-in, so please open this page in '+(an?"Chrome":"Safari")+' to pay. Your items come with you.</div>';
+if(an)h+='<a class="btn" style="display:block;text-align:center;margin-top:10px" href="intent://'+esc(u.replace(/^https:\/\//,""))+'#Intent;scheme=https;package=com.android.chrome;S.browser_fallback_url='+esc(encodeURIComponent(u))+';end">Open in Chrome to pay</a>';
+else h+='<div class="note" style="margin-top:8px">Tap the ⋯ or share button at the top, then choose Open in browser or Open in Safari.</div>';
+h+='<button class="btn ghost" id="cpl" type="button" style="margin-top:10px">Copy page link</button>';g.innerHTML=h;
+var c=$("cpl");if(c)c.onclick=function(){function ok(){c.textContent="Link copied. Paste it in your browser."}try{navigator.clipboard.writeText(u).then(ok,function(){prompt("Copy this link:",u)})}catch(e){prompt("Copy this link:",u)}}}
 function wireCheckout(onBack){
 if(!idt){try{var st=localStorage.getItem("zct");var sp=st&&jwt(st);if(sp&&sp.exp*1000>Date.now()+120000){idt=st;gu=sp}}catch(e){}}
 $("bk").onclick=onBack;
 if(!ready())return;
-if(idt&&gu){showForm()}else{
+if(idt&&gu){showForm()}else if(inApp()){inAppPay()}else{
 loadJs("https://accounts.google.com/gsi/client").then(function(){
 google.accounts.id.initialize({client_id:C.googleClientId,callback:function(r){idt=r.credential;gu=jwt(idt);try{localStorage.setItem("zct",idt);sessionStorage.setItem("zct",idt)}catch(e){}if(gu)showForm()}});
 google.accounts.id.renderButton($("gs"),{theme:"filled_black",size:"large",shape:"pill",text:"continue_with"})
@@ -853,9 +860,11 @@ if(!sOpen&&e.key==="/"&&!/input|textarea|select/i.test((document.activeElement||
 function accUpd(){var n="";try{n=localStorage.getItem("zq_user")||""}catch(e){}var el=$("nacl");if(el)el.textContent=n?"Hi, "+n.split(" ")[0].slice(0,12):"Sign in";document.documentElement.classList.toggle("zin",!!n)}
 (function(){try{var t=localStorage.getItem("zct"),p=t&&jwt(t);if(!p||!p.email||p.exp*1000<Date.now()+60000||!C.backendUrl)return;(window.requestIdleCallback||setTimeout)(function(){fetch(C.backendUrl,{method:"POST",body:JSON.stringify({action:"myOrders",idToken:t})}).then(function(r){return r.json()}).then(function(j){if(j&&j.ok)try{localStorage.setItem("zq_orders",JSON.stringify({e:p.email,o:j.orders||[]}))}catch(e){}}).catch(function(){})},{timeout:4000})}catch(e){}})();
 accUpd();addEventListener("storage",function(e){if(e.key==="zq_user")accUpd()});
+(function(){try{var m=/[?&]zgo=([^&]+)/.exec(location.search);if(!m)return;var v=decodeURIComponent(m[1]),q=location.search.replace(/[?&]zgo=[^&]*/g,"").replace(/^&/,"?");history.replaceState(null,"",location.pathname+q+"#"+v)}catch(e){}})();
 (window.ZPJ||fetch("products.json?v="+Date.now()).then(function(r){return r.json()})).then(function(j){
 if(location.hash==="#search"){try{history.replaceState(null,"",location.pathname)}catch(e){}setTimeout(function(){openSearch()},300)}
 if(location.hash==="#bag"){try{history.replaceState(null,"",location.pathname)}catch(e){}setTimeout(function(){openBag("b")},400)}
+if(location.hash.indexOf("#cart-")===0){try{var cl=decodeURIComponent(location.hash.slice(6)).split(","),nb=[];cl.forEach(function(x){var i=x.lastIndexOf("."),id=i>0?x.slice(0,i):x,q=i>0?parseInt(x.slice(i+1),10):1;if(id)nb.push({id:id,q:Math.min(10,Math.max(1,q||1))})});if(nb.length){BAG=nb;bagSave()}history.replaceState(null,"",location.pathname+location.search)}catch(e){}setTimeout(function(){bagUpd();openBag("b")},400)}
 products=(j.products||[]).filter(function(p){return p&&p.id&&p.price&&!p.hidden});
 if(typeof j.discountPercent==="number")disc=j.discountPercent;
 products.forEach(function(p){var r=ZC.resolve(p.category,p);if(!r.ok&&window.console)console.warn("ZELQIO: product "+p.id+" has unknown category \""+p.category+"\", shown under "+r.slug);p.category=r.slug;(by[r.slug]=by[r.slug]||[]).push(p)});
