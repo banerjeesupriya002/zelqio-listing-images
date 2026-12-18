@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head><link rel="icon" href="logo-192.png"><link rel="apple-touch-icon" href="logo-192.png">
-<meta charset="utf-8">
+<meta charset="utf-8"><script src="/track.js" async></script>
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>ZELQIO | Aesthetic Desk Mats, Cushion Covers, Tees, Mugs &amp; Gifts | Made in India</title>
 <meta name="description" content="Shop funny tees, hoodies, mugs, desk mats, cushion covers, planners and gifts by ZELQIO. Bold India-inspired designs, made to order and shipped across India. Secure UPI and card payment.">
@@ -710,6 +710,7 @@ if(!c.state)return e.textContent="Please choose your state.";
 if(!$("fk").checked)return e.textContent="Please accept the terms to continue.";
 var b=$("pay");b.disabled=true;b.textContent="Starting payment...";
 var L=co.lines;
+var ZI=L.map(function(l){return{item_id:String(l.p.id),item_name:l.p.name,price:offer(l.p),quantity:l.q}});try{window.zt&&zt("begin_checkout",{value:bagTot(L).t,currency:"INR",items:ZI})}catch(e){}
 post({action:"createOrder",idToken:idt,productId:L[0].p.id,qty:L[0].q,items:L.map(function(l){return{productId:l.p.id,qty:l.q}}),customer:c}).then(function(r){
 if(!r.ok)throw new Error(r.error||"Could not start payment");
 if(L.length>1&&(r.n!==L.length||r.amount!==bagTot(L).t*100))throw new Error("Checking out several items together is being upgraded. Please buy one item at a time for now, or refresh and try again.");
@@ -717,7 +718,7 @@ return loadJs("https://checkout.razorpay.com/v1/checkout.js").then(function(){
 var rz=new Razorpay({key:r.keyId,order_id:r.orderId,amount:r.amount,currency:"INR",name:"ZELQIO",description:L.length===1?L[0].p.name:L.length+" items",prefill:{name:c.name,email:gu.email,contact:c.phone},theme:{color:"#7c5cff"},
 handler:function(resp){b.textContent="Confirming payment...";
 post({action:"verify",idToken:idt,razorpay_order_id:resp.razorpay_order_id,razorpay_payment_id:resp.razorpay_payment_id,razorpay_signature:resp.razorpay_signature}).then(function(v){
-if(!v.ok)throw new Error(v.error||"Verification failed");window.__oid=resp.razorpay_order_id;paid()}).catch(function(x){e.textContent="Payment received but confirmation is pending: "+x.message+" Keep your payment ID "+resp.razorpay_payment_id+" and contact us."})},
+if(!v.ok)throw new Error(v.error||"Verification failed");window.__oid=resp.razorpay_order_id;try{window.zt&&zt("purchase",{value:r.amount/100,currency:"INR",transaction_id:resp.razorpay_order_id,items:ZI})}catch(e){}paid()}).catch(function(x){e.textContent="Payment received but confirmation is pending: "+x.message+" Keep your payment ID "+resp.razorpay_payment_id+" and contact us."})},
 modal:{ondismiss:function(){b.disabled=false;b.textContent="Pay now"}}});
 rz.open()})}).catch(function(x){e.textContent=x.message||"Something went wrong. Please try again.";b.disabled=false;b.textContent="Try again"})}
 /* ---- Shopping bag ---- */
@@ -729,7 +730,7 @@ function pById(id){for(var i=0;i<products.length;i++)if(String(products[i].id)==
 function bagLines(){var r=[];BAG.forEach(function(x){var p=pById(x.id);if(p)r.push({p:p,q:x.q})});return r}
 function bagTot(ls){var t=0,m=0,n=0;ls.forEach(function(l){t+=offer(l.p)*l.q;m+=mrp(l.p)*l.q;n+=l.q});return{t:t,m:m,s:m-t,n:n}}
 function bagPrune(){var n=BAG.length;BAG=BAG.filter(function(x){return pById(x.id)});bagSave();if(BAG.length<n)setTimeout(function(){toast("Some items in your bag are no longer available and were removed")},900)}
-function bagAdd(p,q){var f=null;BAG.forEach(function(x){if(String(x.id)===String(p.id))f=x});if(f)f.q=Math.min(10,f.q+q);else BAG.push({id:p.id,q:Math.min(10,q)});bagSave();bagUpd()}
+function bagAdd(p,q){try{window.zt&&zt("add_to_cart",{value:offer(p)*q,currency:"INR",items:[{item_id:String(p.id),item_name:p.name,price:offer(p),quantity:q}]})}catch(e){}var f=null;BAG.forEach(function(x){if(String(x.id)===String(p.id))f=x});if(f)f.q=Math.min(10,f.q+q);else BAG.push({id:p.id,q:Math.min(10,q)});bagSave();bagUpd()}
 function bagUpd(){
 var ls=bagLines(),tt=bagTot(ls),n=tt.n;
 [].forEach.call(document.querySelectorAll(".bdg"),function(b){b.textContent=n>9?"9+":String(n);b.classList.toggle("on",n>0)});

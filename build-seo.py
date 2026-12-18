@@ -46,7 +46,7 @@ def head(title, desc, canon, img, extra=""):
     return ('<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'
      f'<title>{E(title)}</title><meta name="description" content="{E(desc)}"><link rel="canonical" href="{canon}"><meta name="robots" content="index,follow,max-image-preview:large">'
      f'<meta property="og:type" content="website"><meta property="og:site_name" content="ZELQIO"><meta property="og:title" content="{E(title)}"><meta property="og:description" content="{E(desc)}"><meta property="og:url" content="{canon}"><meta property="og:image" content="{E(img)}">'
-     f'<meta name="twitter:card" content="summary_large_image"><link rel="icon" href="/logo-192.png">{extra}<style>{CSS}</style></head><body>'
+     f'<meta name="twitter:card" content="summary_large_image"><link rel="icon" href="/logo-192.png"><script src="/track.js" async></script>{extra}<style>{CSS}</style></head><body>'
      '<div class="top"><a class="logo" href="/">ZELQIO</a><a class="n" href="/#shop">Shop</a><a class="n" href="/orders.html">My orders</a></div>')
 def card(p):
     m, o = prices(p)
@@ -156,7 +156,7 @@ SJS = ('var D=JSON.parse(document.getElementById("pd").textContent),g=document.g
 sp = ('<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'
  '<title>Shop ZELQIO | Tap, pay with UPI, done</title><meta name="description" content="Shop every ZELQIO design in one place: tees, hoodies, mugs, desk mats, cushions, totes and gifts. One-tap Buy now with UPI, cards or netbanking. Made to order in India.">'
  f'<link rel="canonical" href="{U}shop.html"><meta property="og:title" content="Shop ZELQIO"><meta property="og:image" content="{U}Gemini_Generated_Image_5d1f65d1f65d1f65.png"><meta property="og:url" content="{U}shop.html">'
- f'<link rel="icon" href="/logo-192.png"><style>{SCSS}</style></head><body>'
+ f'<link rel="icon" href="/logo-192.png"><script src="/track.js" async></script><style>{SCSS}</style></head><body>'
  '<div class="hd"><a class="lg" href="/">ZELQIO</a><div class="tl">Desi designs for your everyday. Tap <b>Buy now</b>, pay with UPI, done.</div>'
  '<div class="tr"><span>UPI · Cards · Netbanking</span><span>Sign in with Google</span><span>Ships pan-India</span><span>Free replacement if damaged</span></div>'
  '<div class="ql"><a class="hi" href="/trending.html">🔥 Trending now</a><a href="/">🛍️ Full store</a><a href="/orders.html">📦 Track my order</a><a href="mailto:hello@zelqio.in">✉️ hello@zelqio.in</a></div></div>'
