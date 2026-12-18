@@ -5,7 +5,7 @@
   var Z = window.ZT_IDS = {
     googleAds: "AW-386474502",                              // Google Ads account tag
     googleAdsPurchase: "AW-386474502/DyVwCNbhuc8dEIbEpLgB", // "ZELQIO Purchase" conversion
-    ga4: "",        // Google Analytics 4, e.g. "G-XXXXXXX"
+    ga4: "G-086GSCVMPB", // Google Analytics 4 (property ZELQIO.in)
     metaPixel: "",  // Meta (Facebook/Instagram) pixel ID, digits only
     clarity: ""     // Microsoft Clarity project ID (heatmaps, visitor behaviour)
   };
