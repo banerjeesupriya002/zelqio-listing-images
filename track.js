@@ -52,8 +52,8 @@
   if (!sid) {
     sid = rid(); SS("zq_sid", sid);
     var ref = "", rh = ""; try { if (document.referrer) { rh = new URL(document.referrer).hostname; ref = rh.indexOf("zelqio.in") >= 0 ? "" : rh } } catch (e) {}
-    var s = q.get("utm_source") || (q.get("gclid") ? "google" : q.get("fbclid") ? "facebook" : "") || (ref ? ref.replace(/^www\.|^l\.|^m\.|^lm\./, "") : "direct");
-    var m = q.get("utm_medium") || (q.get("gclid") ? "cpc" : q.get("fbclid") ? "social" : ref ? (/google|bing|yahoo|duckduckgo/.test(ref) ? "organic" : "referral") : "none");
+    var s = q.get("utm_source") || ((q.get("gclid") || q.get("gbraid") || q.get("wbraid") || q.get("gad_source")) ? "google" : q.get("fbclid") ? "facebook" : "") || (ref ? ref.replace(/^www\.|^l\.|^m\.|^lm\./, "") : "direct");
+    var m = q.get("utm_medium") || ((q.get("gclid") || q.get("gbraid") || q.get("wbraid") || q.get("gad_source")) ? "cpc" : q.get("fbclid") ? "social" : ref ? (/google|bing|yahoo|duckduckgo/.test(ref) ? "organic" : "referral") : "none");
     src = JSON.stringify({ s: s, m: m, c: q.get("utm_campaign") || "", l: location.pathname });
     SS("zq_src", src); SS("zq_new", String(isNew));
   }
