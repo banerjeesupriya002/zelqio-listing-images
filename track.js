@@ -71,7 +71,9 @@
     try { if (!(navigator.sendBeacon && navigator.sendBeacon(ZF, body))) fetch(ZF, { method: "POST", mode: "no-cors", body: body, keepalive: true }) } catch (e) {}
   }
   window.ztLog = send;
-  send("page_view");
+  /* If Chrome pre-loads the page before the visitor opens it, wait until it is actually shown */
+  function whenShown(fn) { if (document.prerendering) document.addEventListener("prerenderingchange", fn, { once: true }); else fn() }
+  whenShown(function () { send("page_view") });
   /* time on page (visible seconds) and scroll depth, sent once when the visitor leaves */
   var vis = 0, last = document.visibilityState === "visible" ? Date.now() : 0, maxSc = 0, sentLeave = false;
   document.addEventListener("visibilitychange", function () { if (document.visibilityState === "visible") last = Date.now(); else { if (last) vis += Date.now() - last; last = 0; leave() } });
@@ -104,6 +106,6 @@
     var price = 0;
     try { var ld = document.querySelector('script[type="application/ld+json"]'); var j = ld && JSON.parse(ld.textContent); var o = j && (j.offers || (j["@graph"] || []).map(function (x) { return x.offers }).filter(Boolean)[0]); price = +(o && (o.price || (o[0] && o[0].price))) || 0 } catch (e) {}
     var name = (document.querySelector("h1") || {}).textContent || m[1];
-    window.zt("view_item", { value: price, currency: "INR", items: [{ item_id: m[1], item_name: name.trim(), price: price, quantity: 1 }] });
+    whenShown(function () { window.zt("view_item", { value: price, currency: "INR", items: [{ item_id: m[1], item_name: name.trim(), price: price, quantity: 1 }] }) });
   }
 })();
