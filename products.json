@@ -1,6 +1,6 @@
 {
  "discountPercent": 15,
- "updated": "2026-12-19",
+ "updated": "2026-12-21",
  "products": [
   {
    "category": "planners",
@@ -8142,6 +8142,32 @@
     "meal"
    ],
    "updatedAt": "2026-12-18T19:01:27.803Z"
+  },
+  {
+   "category": "cushions",
+   "description": "Say it on your sofa -- the ZELQIO Street Dog Love cushion cover carries a bold 'ADOPT, DON'T SHOP' print in warm rust and ink, with a soft sage paw icon and…",
+   "id": "street-dog-love-cushion",
+   "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/street-dog-love-cushion/01-main-white.jpg",
+   "images": [
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/street-dog-love-cushion/02-lifestyle.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/street-dog-love-cushion/03-closeup.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/street-dog-love-cushion/04-whats-on-it.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/street-dog-love-cushion/05-size-guide.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/street-dog-love-cushion/06-benefits.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/street-dog-love-cushion/07-artwork.jpg"
+   ],
+   "mrp": 529,
+   "name": "Street Dog Love Cushion",
+   "offerPrice": 450,
+   "price": 529,
+   "tags": [
+    "cushion",
+    "cushions",
+    "dog",
+    "love",
+    "street"
+   ],
+   "updatedAt": "2026-12-21T06:20:41.565Z"
   }
  ]
 }
