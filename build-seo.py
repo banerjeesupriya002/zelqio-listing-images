@@ -9,6 +9,11 @@ disc = d.get("discountPercent", 15) if isinstance(d.get("discountPercent"), (int
 LABEL = {"desk-mats": "Desk Mats", "cushions": "Cushion Covers", "dining": "Dining & Table", "puzzles": "Jigsaw Puzzles",
          "planners": "Planners & Notebooks", "totes": "Tote Bags", "drinkware": "Mugs & Bottles", "apparel": "T-shirts & Hoodies",
          "cards": "Greeting Cards", "wall-art": "Posters & Wall Art", "accessories": "Accessories & Small Gifts"}
+# search-friendly page titles for category pages (H1 stays the short label)
+CTITLE = {"apparel": "Funny Desi T-shirts & Hoodies Online India", "drinkware": "Quirky Coffee Mugs & Bottles - Gifts Online India",
+          "desk-mats": "Desk Mats & Large Mouse Pads Online India", "cushions": "Printed Cushion Covers Online India",
+          "accessories": "Quirky Small Gifts & Accessories Online India", "totes": "Printed Tote Bags Online India",
+          "planners": "Planners & Notebooks Online India", "wall-art": "Posters & Wall Art Online India"}
 E = lambda s: html.escape(str(s or ""), quote=True)
 ab = lambda s: s if re.match(r"^https?:", s or "") else U + (s or "")
 def prices(p):
@@ -89,7 +94,7 @@ for k, lst in cats.items():
     desc = f"Shop {cl.lower()} by ZELQIO: bold, India-inspired designs, printed on demand and shipped across India. {len(lst)} designs."
     ld = {"@context": "https://schema.org", "@type": "CollectionPage", "name": f"{cl} | ZELQIO", "url": canon,
           "mainEntity": {"@type": "ItemList", "itemListElement": [{"@type": "ListItem", "position": i + 1, "url": f'{U}p/{q["id"]}.html'} for i, q in enumerate(lst[:50])]}}
-    body = (head(f"{cl} | ZELQIO - Made in India", desc, canon, lst[0]["_imgs"][0], f'<script type="application/ld+json">{json.dumps(ld)}</script>') +
+    body = (head(f"{CTITLE.get(k, cl)} | ZELQIO", desc, canon, lst[0]["_imgs"][0], f'<script type="application/ld+json">{json.dumps(ld)}</script>') +
       f'<div class="w"><h1>{E(cl)}</h1><p>{E(desc)}</p>{TRUST}<div class="g">{"".join(card(q) for q in lst)}</div></div>' + FOOT + '</body></html>')
     open(os.path.join(R, "c", k + ".html"), "w", encoding="utf-8").write(body)
 # sitemap
