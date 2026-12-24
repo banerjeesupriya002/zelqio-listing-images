@@ -8361,6 +8361,90 @@
     "pro"
    ],
    "updatedAt": "2026-12-24T04:03:44.890Z"
+  },
+  {
+   "category": "apparel",
+   "description": "Step into the cozy season with the ZELQIO Snowflake Sweatshirt - a soft, warm pullover built for winter mornings, festive evenings and everything in between.",
+   "id": "christmas-cozy-sweatshirt",
+   "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/christmas-cozy-sweatshirt/01-main-white.jpg",
+   "images": [
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/christmas-cozy-sweatshirt/02-lifestyle.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/christmas-cozy-sweatshirt/03-closeup.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/christmas-cozy-sweatshirt/04-explainer.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/christmas-cozy-sweatshirt/05-benefits.jpg"
+   ],
+   "mrp": 1809,
+   "name": "Christmas Cozy Sweatshirt",
+   "offerPrice": 1538,
+   "price": 1809,
+   "tags": [
+    "apparel",
+    "christmas",
+    "cozy",
+    "sweatshirt",
+    "warm-winter-favourite"
+   ],
+   "updatedAt": "2026-12-24T04:04:09.184Z"
+  },
+  {
+   "category": "apparel",
+   "description": "Say it without saying too much.",
+   "id": "zelqio-pookie-certified-minimal-typography-oversized-tee",
+   "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-pookie-certified-minimal-typography-oversized-tee/main-image-front-white-2000-2000-pure-white-background.jpg",
+   "images": [
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-pookie-certified-minimal-typography-oversized-tee/back-view-white-showing-the-zelqio-back-logo.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-pookie-certified-minimal-typography-oversized-tee/lifestyle-white-tee-flat-laid-on-a-warm-wood-surface.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-pookie-certified-minimal-typography-oversized-tee/close-up-chest-print-detail.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-pookie-certified-minimal-typography-oversized-tee/explainer-print-placement-and-back-logo.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-pookie-certified-minimal-typography-oversized-tee/size-guide-oversized-fit-xs-xxl.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-pookie-certified-minimal-typography-oversized-tee/benefits-240-gsm-cotton-oversized-fit-two-colourways.jpg"
+   ],
+   "mrp": 999,
+   "name": "ZELQIO “Pookie Certified” Minimal Typography Oversized Tee",
+   "offerPrice": 849,
+   "price": 999,
+   "tags": [
+    "apparel",
+    "certified",
+    "minimal",
+    "minimal-chest-print",
+    "oversized",
+    "pookie",
+    "tee",
+    "typography",
+    "zelqio"
+   ],
+   "updatedAt": "2026-12-24T04:04:09.562Z"
+  },
+  {
+   "category": "apparel",
+   "description": "ZELQIO's Think 3 Moves Ahead Chess Winter Sweatshirt is made for anyone who thinks a few moves ahead - on the board and off it.",
+   "id": "zelqio-think-3-moves-ahead-chess-winter-sweatshirt",
+   "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-think-3-moves-ahead-chess-winter-sweatshirt/01_main_white.jpg",
+   "images": [
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-think-3-moves-ahead-chess-winter-sweatshirt/02_lifestyle_front.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-think-3-moves-ahead-chess-winter-sweatshirt/03_lifestyle_back.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-think-3-moves-ahead-chess-winter-sweatshirt/04_closeup_print.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-think-3-moves-ahead-chess-winter-sweatshirt/05_whats_on_it.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-think-3-moves-ahead-chess-winter-sweatshirt/06_size_guide.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-think-3-moves-ahead-chess-winter-sweatshirt/07_benefits.jpg"
+   ],
+   "mrp": 2099,
+   "name": "ZELQIO \"Think 3 Moves Ahead\" Chess Winter Sweatshirt",
+   "offerPrice": 1784,
+   "price": 2099,
+   "tags": [
+    "ahead",
+    "apparel",
+    "chess",
+    "chess-lover-design",
+    "moves",
+    "sweatshirt",
+    "think",
+    "winter",
+    "zelqio"
+   ],
+   "updatedAt": "2026-12-24T04:04:09.978Z"
   }
  ]
 }
