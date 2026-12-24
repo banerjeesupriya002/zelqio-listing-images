@@ -8252,6 +8252,84 @@
     "zelqio"
    ],
    "updatedAt": "2026-12-24T03:47:50.201Z"
+  },
+  {
+   "category": "apparel",
+   "description": "Some days ask you to hurry.",
+   "id": "slow-down-sweatshirt",
+   "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/slow-down-sweatshirt/gz05-12-01-main-white.jpg",
+   "images": [
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/slow-down-sweatshirt/gz05-12-02-lifestyle-desk.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/slow-down-sweatshirt/gz05-12-03-lifestyle-angle.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/slow-down-sweatshirt/gz05-12-05-closeup-print.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/slow-down-sweatshirt/gz05-12-06-closeup-logo.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/slow-down-sweatshirt/gz05-12-benefits.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/slow-down-sweatshirt/gz05-12-explainer.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/slow-down-sweatshirt/gz05-12-size-guide.jpg"
+   ],
+   "mrp": 1329,
+   "name": "Slow Down Sweatshirt",
+   "offerPrice": 1130,
+   "price": 1329,
+   "tags": [
+    "apparel",
+    "down",
+    "slow",
+    "sweatshirt"
+   ],
+   "updatedAt": "2026-12-24T03:48:03.564Z"
+  },
+  {
+   "category": "apparel",
+   "description": "One more year, then the whole world.",
+   "id": "batch-of-2026-sweatshirt",
+   "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/batch-of-2026-sweatshirt/gz06-14-01-main-white.jpg",
+   "images": [
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/batch-of-2026-sweatshirt/gz06-14-02-lifestyle-desk.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/batch-of-2026-sweatshirt/gz06-14-03-lifestyle-angle.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/batch-of-2026-sweatshirt/gz06-14-05-closeup-print.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/batch-of-2026-sweatshirt/gz06-14-06-closeup-logo.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/batch-of-2026-sweatshirt/gz06-14-benefits.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/batch-of-2026-sweatshirt/gz06-14-explainer.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/batch-of-2026-sweatshirt/gz06-14-size-guide.jpg"
+   ],
+   "mrp": 1449,
+   "name": "Batch Of 2026 Sweatshirt",
+   "offerPrice": 1232,
+   "price": 1449,
+   "tags": [
+    "apparel",
+    "batch",
+    "retro-varsity-badge",
+    "sweatshirt"
+   ],
+   "updatedAt": "2026-12-24T03:48:06.080Z"
+  },
+  {
+   "category": "apparel",
+   "description": "Est.",
+   "id": "vintage-varsity-sweatshirt",
+   "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/vintage-varsity-sweatshirt/01-main-white.jpg",
+   "images": [
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/vintage-varsity-sweatshirt/02-lifestyle-hanger.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/vintage-varsity-sweatshirt/03-closeup.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/vintage-varsity-sweatshirt/04-whats-on-it.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/vintage-varsity-sweatshirt/05-size-guide.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/vintage-varsity-sweatshirt/06-benefits.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/vintage-varsity-sweatshirt/07-artwork-front.jpg"
+   ],
+   "mrp": 1169,
+   "name": "Vintage Varsity Sweatshirt",
+   "offerPrice": 994,
+   "price": 1169,
+   "tags": [
+    "apparel",
+    "sweatshirt",
+    "varsity",
+    "vintage",
+    "y2k-chrome-varsity-print"
+   ],
+   "updatedAt": "2026-12-24T03:48:08.180Z"
   }
  ]
 }
