@@ -5089,7 +5089,8 @@
     "sipper",
     "varnamala"
    ],
-   "updatedAt": "2026-12-17T18:08:05.000Z"
+   "updatedAt": "2026-12-17T18:08:05.000Z",
+   "hidden": true
   },
   {
    "category": "drinkware",
@@ -8150,7 +8151,8 @@
     "vintage",
     "y2k-chrome-varsity-print"
    ],
-   "updatedAt": "2026-12-24T03:48:08.180Z"
+   "updatedAt": "2026-12-24T03:48:08.180Z",
+   "hidden": true
   },
   {
    "category": "accessories",
@@ -8208,7 +8210,8 @@
     "sweatshirt",
     "warm-winter-favourite"
    ],
-   "updatedAt": "2026-12-24T04:04:09.184Z"
+   "updatedAt": "2026-12-24T04:04:09.184Z",
+   "hidden": true
   },
   {
    "category": "apparel",
