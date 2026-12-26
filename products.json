@@ -28,7 +28,8 @@
     "savings"
    ],
    "updatedAt": "2026-12-04T13:13:13.740Z",
-   "amazonUrl": ""
+   "amazonUrl": "",
+   "hidden": true
   },
   {
    "id": "kolkata-landmarks-jigsaw-puzzle-120-pcs",
@@ -4431,9 +4432,7 @@
    "price": 499,
    "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/couch-selector-cushion/mock-2-flat-lay.jpg",
    "images": [
-    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/couch-selector-cushion/gz03-11-3-closeup.jpg",
-    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/couch-selector-cushion/gz03-11-5-sizeguide.jpg",
-    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/couch-selector-cushion/gz03-11-6-benefits.jpg"
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/couch-selector-cushion/gz03-11-3-closeup.jpg"
    ],
    "amazonUrl": "",
    "description": "A printed cushion cover that says “Couch selector, expert since birth”, made for the cricket and match day crowd.\n\nPoly lycra, 180 GSM, all-over sublimation print. 16 × 16 in (about 40 × 40 cm), cover only; fits a standard 16 inch insert.\n\nCare: gentle wash in cold water, dry in shade, warm iron on the reverse. Colours may look slightly different on screen. Pack contains 1 cushion cover (no filler).\n\nDesigned by ZELQIO and printed in India on demand.",
@@ -4648,8 +4647,6 @@
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/quest-log-notebook/gz02-13-2-lifestyle.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/quest-log-notebook/gz02-13-3-closeup.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/quest-log-notebook/gz02-13-4-explainer.jpg",
-    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/quest-log-notebook/gz02-13-5-sizeguide.jpg",
-    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/quest-log-notebook/gz02-13-6-benefits.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/quest-log-notebook/gz02-13-7-artwork.jpg"
    ],
    "mrp": 579,
@@ -4674,8 +4671,6 @@
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/to-do-kal-dekhenge-notebook/gz04-10-2-lifestyle.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/to-do-kal-dekhenge-notebook/gz04-10-3-closeup.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/to-do-kal-dekhenge-notebook/gz04-10-4-explainer.jpg",
-    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/to-do-kal-dekhenge-notebook/gz04-10-5-sizeguide.jpg",
-    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/to-do-kal-dekhenge-notebook/gz04-10-6-benefits.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/to-do-kal-dekhenge-notebook/gz04-10-7-artwork.jpg"
    ],
    "mrp": 579,
@@ -4700,8 +4695,6 @@
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/gratitude-journal-notebook/gz05-04-2-lifestyle.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/gratitude-journal-notebook/gz05-04-3-closeup.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/gratitude-journal-notebook/gz05-04-4-explainer.jpg",
-    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/gratitude-journal-notebook/gz05-04-5-sizeguide.jpg",
-    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/gratitude-journal-notebook/gz05-04-6-benefits.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/gratitude-journal-notebook/gz05-04-7-artwork.jpg"
    ],
    "mrp": 579,
@@ -4726,8 +4719,6 @@
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/last-night-syllabus-notebook/gz06-04-2-lifestyle.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/last-night-syllabus-notebook/gz06-04-3-closeup.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/last-night-syllabus-notebook/gz06-04-4-explainer.jpg",
-    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/last-night-syllabus-notebook/gz06-04-5-sizeguide.jpg",
-    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/last-night-syllabus-notebook/gz06-04-6-benefits.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/last-night-syllabus-notebook/gz06-04-7-artwork.jpg"
    ],
    "mrp": 579,
@@ -4753,8 +4744,6 @@
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/workout-log-notebook/gz07-10-2-lifestyle.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/workout-log-notebook/gz07-10-3-closeup.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/workout-log-notebook/gz07-10-4-explainer.jpg",
-    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/workout-log-notebook/gz07-10-5-sizeguide.jpg",
-    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/workout-log-notebook/gz07-10-6-benefits.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/workout-log-notebook/gz07-10-7-artwork.jpg"
    ],
    "mrp": 579,
@@ -4779,8 +4768,6 @@
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/travel-journal-notebook/gz08-09-2-lifestyle.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/travel-journal-notebook/gz08-09-3-closeup.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/travel-journal-notebook/gz08-09-4-explainer.jpg",
-    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/travel-journal-notebook/gz08-09-5-sizeguide.jpg",
-    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/travel-journal-notebook/gz08-09-6-benefits.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/travel-journal-notebook/gz08-09-7-artwork.jpg"
    ],
    "mrp": 579,
@@ -4805,8 +4792,6 @@
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/lyrics-notebook/gz09-09-2-lifestyle.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/lyrics-notebook/gz09-09-3-closeup.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/lyrics-notebook/gz09-09-4-explainer.jpg",
-    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/lyrics-notebook/gz09-09-5-sizeguide.jpg",
-    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/lyrics-notebook/gz09-09-6-benefits.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/lyrics-notebook/gz09-09-7-artwork.jpg"
    ],
    "mrp": 579,
@@ -4830,8 +4815,6 @@
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/vet-visit-notebook/gz11-10-2-lifestyle.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/vet-visit-notebook/gz11-10-3-closeup.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/vet-visit-notebook/gz11-10-4-explainer.jpg",
-    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/vet-visit-notebook/gz11-10-5-sizeguide.jpg",
-    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/vet-visit-notebook/gz11-10-6-benefits.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/vet-visit-notebook/gz11-10-7-artwork.jpg"
    ],
    "mrp": 579,
@@ -4856,8 +4839,6 @@
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/birthday-wishes-notebook/gz15-10-2-lifestyle.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/birthday-wishes-notebook/gz15-10-3-closeup.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/birthday-wishes-notebook/gz15-10-4-explainer.jpg",
-    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/birthday-wishes-notebook/gz15-10-5-sizeguide.jpg",
-    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/birthday-wishes-notebook/gz15-10-6-benefits.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/birthday-wishes-notebook/gz15-10-7-artwork.jpg"
    ],
    "mrp": 579,
@@ -4882,8 +4863,6 @@
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/retro-arcade-night-poster/gz02-09-2-lifestyle.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/retro-arcade-night-poster/gz02-09-3-closeup.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/retro-arcade-night-poster/gz02-09-4-explainer.jpg",
-    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/retro-arcade-night-poster/gz02-09-5-sizeguide.jpg",
-    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/retro-arcade-night-poster/gz02-09-6-benefits.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/retro-arcade-night-poster/gz02-09-7-artwork.jpg"
    ],
    "mrp": 389,
@@ -4909,8 +4888,6 @@
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/boundary-rope-poster/gz03-07-2-lifestyle.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/boundary-rope-poster/gz03-07-3-closeup.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/boundary-rope-poster/gz03-07-4-explainer.jpg",
-    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/boundary-rope-poster/gz03-07-5-sizeguide.jpg",
-    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/boundary-rope-poster/gz03-07-6-benefits.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/boundary-rope-poster/gz03-07-7-artwork.jpg"
    ],
    "mrp": 389,
@@ -4935,8 +4912,6 @@
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/indian-mom-rules-poster/gz04-09-2-lifestyle.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/indian-mom-rules-poster/gz04-09-3-closeup.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/indian-mom-rules-poster/gz04-09-4-explainer.jpg",
-    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/indian-mom-rules-poster/gz04-09-5-sizeguide.jpg",
-    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/indian-mom-rules-poster/gz04-09-6-benefits.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/indian-mom-rules-poster/gz04-09-7-artwork.jpg"
    ],
    "mrp": 389,
@@ -4962,8 +4937,6 @@
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/daily-affirmations-poster/gz05-07-2-lifestyle.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/daily-affirmations-poster/gz05-07-3-closeup.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/daily-affirmations-poster/gz05-07-4-explainer.jpg",
-    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/daily-affirmations-poster/gz05-07-5-sizeguide.jpg",
-    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/daily-affirmations-poster/gz05-07-6-benefits.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/daily-affirmations-poster/gz05-07-7-artwork.jpg"
    ],
    "mrp": 389,
@@ -4988,8 +4961,6 @@
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/exam-timetable-poster/gz06-09-2-lifestyle.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/exam-timetable-poster/gz06-09-3-closeup.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/exam-timetable-poster/gz06-09-4-explainer.jpg",
-    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/exam-timetable-poster/gz06-09-5-sizeguide.jpg",
-    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/exam-timetable-poster/gz06-09-6-benefits.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/exam-timetable-poster/gz06-09-7-artwork.jpg"
    ],
    "mrp": 389,
@@ -5014,8 +4985,6 @@
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/workout-plan-poster/gz07-09-2-lifestyle.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/workout-plan-poster/gz07-09-3-closeup.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/workout-plan-poster/gz07-09-4-explainer.jpg",
-    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/workout-plan-poster/gz07-09-5-sizeguide.jpg",
-    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/workout-plan-poster/gz07-09-6-benefits.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/workout-plan-poster/gz07-09-7-artwork.jpg"
    ],
    "mrp": 389,
@@ -5060,8 +5029,6 @@
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/startup-founder-poster/gz13-09-2-lifestyle.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/startup-founder-poster/gz13-09-3-closeup.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/startup-founder-poster/gz13-09-4-explainer.jpg",
-    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/startup-founder-poster/gz13-09-5-sizeguide.jpg",
-    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/startup-founder-poster/gz13-09-6-benefits.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/startup-founder-poster/gz13-09-7-artwork.jpg"
    ],
    "mrp": 389,
@@ -5086,8 +5053,6 @@
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/festive-greeting-poster/gz15-08-2-lifestyle.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/festive-greeting-poster/gz15-08-3-closeup.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/festive-greeting-poster/gz15-08-4-explainer.jpg",
-    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/festive-greeting-poster/gz15-08-5-sizeguide.jpg",
-    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/festive-greeting-poster/gz15-08-6-benefits.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/festive-greeting-poster/gz15-08-7-artwork.jpg"
    ],
    "mrp": 389,
@@ -5167,9 +5132,6 @@
    "images": [
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/health-potion-bottle/gz02-14-2-lifestyle.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/health-potion-bottle/gz02-14-3-closeup.jpg",
-    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/health-potion-bottle/gz02-14-4-explainer.jpg",
-    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/health-potion-bottle/gz02-14-5-sizeguide.jpg",
-    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/health-potion-bottle/gz02-14-6-benefits.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/health-potion-bottle/gz02-14-7-artwork.jpg"
    ],
    "mrp": 729,
@@ -5221,9 +5183,6 @@
    "images": [
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/drinks-break-bottle/gz03-12-2-lifestyle.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/drinks-break-bottle/gz03-12-3-closeup.jpg",
-    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/drinks-break-bottle/gz03-12-4-explainer.jpg",
-    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/drinks-break-bottle/gz03-12-5-sizeguide.jpg",
-    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/drinks-break-bottle/gz03-12-6-benefits.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/drinks-break-bottle/gz03-12-7-artwork.jpg"
    ],
    "mrp": 729,
@@ -5274,9 +5233,6 @@
    "images": [
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/hydrate-ya-maro-bottle/gz04-13-2-lifestyle.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/hydrate-ya-maro-bottle/gz04-13-3-closeup.jpg",
-    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/hydrate-ya-maro-bottle/gz04-13-4-explainer.jpg",
-    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/hydrate-ya-maro-bottle/gz04-13-5-sizeguide.jpg",
-    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/hydrate-ya-maro-bottle/gz04-13-6-benefits.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/hydrate-ya-maro-bottle/gz04-13-7-artwork.jpg"
    ],
    "mrp": 729,
@@ -5355,9 +5311,6 @@
    "images": [
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/drink-water-be-kind-bottle/gz05-10-2-lifestyle.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/drink-water-be-kind-bottle/gz05-10-3-closeup.jpg",
-    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/drink-water-be-kind-bottle/gz05-10-4-explainer.jpg",
-    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/drink-water-be-kind-bottle/gz05-10-5-sizeguide.jpg",
-    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/drink-water-be-kind-bottle/gz05-10-6-benefits.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/drink-water-be-kind-bottle/gz05-10-7-artwork.jpg"
    ],
    "mrp": 729,
@@ -5409,9 +5362,6 @@
    "images": [
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/study-hour-tracker-bottle/gz06-11-2-lifestyle.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/study-hour-tracker-bottle/gz06-11-3-closeup.jpg",
-    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/study-hour-tracker-bottle/gz06-11-4-explainer.jpg",
-    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/study-hour-tracker-bottle/gz06-11-5-sizeguide.jpg",
-    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/study-hour-tracker-bottle/gz06-11-6-benefits.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/study-hour-tracker-bottle/gz06-11-7-artwork.jpg"
    ],
    "mrp": 729,
@@ -5436,9 +5386,6 @@
    "images": [
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/gallon-goals-bottle/gz07-03-2-lifestyle.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/gallon-goals-bottle/gz07-03-3-closeup.jpg",
-    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/gallon-goals-bottle/gz07-03-4-explainer.jpg",
-    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/gallon-goals-bottle/gz07-03-5-sizeguide.jpg",
-    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/gallon-goals-bottle/gz07-03-6-benefits.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/gallon-goals-bottle/gz07-03-7-artwork.jpg"
    ],
    "mrp": 729,
@@ -5488,9 +5435,6 @@
    "images": [
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/trek-bottle/gz08-10-2-lifestyle.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/trek-bottle/gz08-10-3-closeup.jpg",
-    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/trek-bottle/gz08-10-4-explainer.jpg",
-    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/trek-bottle/gz08-10-5-sizeguide.jpg",
-    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/trek-bottle/gz08-10-6-benefits.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/trek-bottle/gz08-10-7-artwork.jpg"
    ],
    "mrp": 729,
@@ -5513,9 +5457,6 @@
    "images": [
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/festival-season-bottle/gz09-11-2-lifestyle.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/festival-season-bottle/gz09-11-3-closeup.jpg",
-    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/festival-season-bottle/gz09-11-4-explainer.jpg",
-    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/festival-season-bottle/gz09-11-5-sizeguide.jpg",
-    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/festival-season-bottle/gz09-11-6-benefits.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/festival-season-bottle/gz09-11-7-artwork.jpg"
    ],
    "mrp": 729,
@@ -5620,9 +5561,6 @@
    "images": [
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/gujarati-garva-bottle/gz12-11-2-lifestyle.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/gujarati-garva-bottle/gz12-11-3-closeup.jpg",
-    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/gujarati-garva-bottle/gz12-11-4-explainer.jpg",
-    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/gujarati-garva-bottle/gz12-11-5-sizeguide.jpg",
-    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/gujarati-garva-bottle/gz12-11-6-benefits.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/gujarati-garva-bottle/gz12-11-7-artwork.jpg"
    ],
    "mrp": 729,
@@ -5673,9 +5611,6 @@
    "images": [
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/hydration-debug-bottle/gz13-12-2-lifestyle.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/hydration-debug-bottle/gz13-12-3-closeup.jpg",
-    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/hydration-debug-bottle/gz13-12-4-explainer.jpg",
-    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/hydration-debug-bottle/gz13-12-5-sizeguide.jpg",
-    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/hydration-debug-bottle/gz13-12-6-benefits.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/hydration-debug-bottle/gz13-12-7-artwork.jpg"
    ],
    "mrp": 729,
@@ -5699,9 +5634,6 @@
    "images": [
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/cosmic-hydration-bottle/gz14-11-2-lifestyle.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/cosmic-hydration-bottle/gz14-11-3-closeup.jpg",
-    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/cosmic-hydration-bottle/gz14-11-4-explainer.jpg",
-    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/cosmic-hydration-bottle/gz14-11-5-sizeguide.jpg",
-    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/cosmic-hydration-bottle/gz14-11-6-benefits.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/cosmic-hydration-bottle/gz14-11-7-artwork.jpg"
    ],
    "mrp": 729,
@@ -5752,9 +5684,6 @@
    "images": [
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/rakhi-gift-bottle/gz15-11-2-lifestyle.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/rakhi-gift-bottle/gz15-11-3-closeup.jpg",
-    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/rakhi-gift-bottle/gz15-11-4-explainer.jpg",
-    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/rakhi-gift-bottle/gz15-11-5-sizeguide.jpg",
-    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/rakhi-gift-bottle/gz15-11-6-benefits.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/rakhi-gift-bottle/gz15-11-7-artwork.jpg"
    ],
    "mrp": 729,
@@ -6546,9 +6475,6 @@
    "images": [
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/afk-cap/gz02-08-2-lifestyle.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/afk-cap/gz02-08-3-closeup.jpg",
-    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/afk-cap/gz02-08-4-explainer.jpg",
-    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/afk-cap/gz02-08-5-sizeguide.jpg",
-    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/afk-cap/gz02-08-6-benefits.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/afk-cap/gz02-08-7-artwork.jpg"
    ],
    "mrp": 789,
@@ -6580,9 +6506,7 @@
    ],
    "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/clutch-mode-on-hoodie/mock-2-flat-lay.jpg",
    "images": [
-    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/clutch-mode-on-hoodie/gz02-11-3-closeup.jpg",
-    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/clutch-mode-on-hoodie/gz02-11-5-sizeguide.jpg",
-    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/clutch-mode-on-hoodie/gz02-11-6-benefits.jpg"
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/clutch-mode-on-hoodie/gz02-11-3-closeup.jpg"
    ],
    "updatedAt": "2026-12-17T18:36:23.000Z"
   },
@@ -6657,9 +6581,6 @@
    "images": [
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/six-cap/gz03-04-2-lifestyle.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/six-cap/gz03-04-3-closeup.jpg",
-    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/six-cap/gz03-04-4-explainer.jpg",
-    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/six-cap/gz03-04-5-sizeguide.jpg",
-    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/six-cap/gz03-04-6-benefits.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/six-cap/gz03-04-7-artwork.jpg"
    ],
    "updatedAt": "2026-12-17T18:38:22.000Z"
@@ -6681,9 +6602,7 @@
    ],
    "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/floodlight-nights-hoodie/mock-2-flat-lay.jpg",
    "images": [
-    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/floodlight-nights-hoodie/gz03-05-3-closeup.jpg",
-    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/floodlight-nights-hoodie/gz03-05-5-sizeguide.jpg",
-    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/floodlight-nights-hoodie/gz03-05-6-benefits.jpg"
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/floodlight-nights-hoodie/gz03-05-3-closeup.jpg"
    ],
    "updatedAt": "2026-12-17T18:38:22.000Z"
   },
@@ -6772,9 +6691,7 @@
    "id": "overthinking-ka-degree-hoodie",
    "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/overthinking-ka-degree-hoodie/mock-2-flat-lay.jpg",
    "images": [
-    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/overthinking-ka-degree-hoodie/gz04-04-3-closeup.jpg",
-    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/overthinking-ka-degree-hoodie/gz04-04-5-sizeguide.jpg",
-    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/overthinking-ka-degree-hoodie/gz04-04-6-benefits.jpg"
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/overthinking-ka-degree-hoodie/gz04-04-3-closeup.jpg"
    ],
    "mrp": 1169,
    "name": "Overthinking Ka Degree Hoodie",
@@ -6797,9 +6714,6 @@
    "images": [
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/kal-se-pakka-cap/gz04-08-2-lifestyle.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/kal-se-pakka-cap/gz04-08-3-closeup.jpg",
-    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/kal-se-pakka-cap/gz04-08-4-explainer.jpg",
-    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/kal-se-pakka-cap/gz04-08-5-sizeguide.jpg",
-    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/kal-se-pakka-cap/gz04-08-6-benefits.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/kal-se-pakka-cap/gz04-08-7-artwork.jpg"
    ],
    "mrp": 789,
@@ -6954,9 +6868,7 @@
    "id": "healing-era-hoodie",
    "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/healing-era-hoodie/mock-2-flat-lay.jpg",
    "images": [
-    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/healing-era-hoodie/gz05-02-3-closeup.jpg",
-    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/healing-era-hoodie/gz05-02-5-sizeguide.jpg",
-    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/healing-era-hoodie/gz05-02-6-benefits.jpg"
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/healing-era-hoodie/gz05-02-3-closeup.jpg"
    ],
    "mrp": 1169,
    "name": "Healing Era Hoodie",
@@ -7065,9 +6977,6 @@
    "images": [
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/grow-at-your-pace-cap/gz05-13-2-lifestyle.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/grow-at-your-pace-cap/gz05-13-3-closeup.jpg",
-    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/grow-at-your-pace-cap/gz05-13-4-explainer.jpg",
-    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/grow-at-your-pace-cap/gz05-13-5-sizeguide.jpg",
-    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/grow-at-your-pace-cap/gz05-13-6-benefits.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/grow-at-your-pace-cap/gz05-13-7-artwork.jpg"
    ],
    "mrp": 789,
@@ -7142,9 +7051,7 @@
    "id": "backbencher-club-hoodie",
    "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/backbencher-club-hoodie/mock-2-flat-lay.jpg",
    "images": [
-    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/backbencher-club-hoodie/gz06-02-3-closeup.jpg",
-    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/backbencher-club-hoodie/gz06-02-5-sizeguide.jpg",
-    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/backbencher-club-hoodie/gz06-02-6-benefits.jpg"
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/backbencher-club-hoodie/gz06-02-3-closeup.jpg"
    ],
    "mrp": 1169,
    "name": "Backbencher Club Hoodie",
@@ -7167,9 +7074,6 @@
    "images": [
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/no-excuses-cap/gz07-04-2-lifestyle.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/no-excuses-cap/gz07-04-3-closeup.jpg",
-    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/no-excuses-cap/gz07-04-4-explainer.jpg",
-    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/no-excuses-cap/gz07-04-5-sizeguide.jpg",
-    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/no-excuses-cap/gz07-04-6-benefits.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/no-excuses-cap/gz07-04-7-artwork.jpg"
    ],
    "mrp": 789,
@@ -7474,9 +7378,6 @@
    "images": [
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/birthday-squad-cap/gz15-07-2-lifestyle.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/birthday-squad-cap/gz15-07-3-closeup.jpg",
-    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/birthday-squad-cap/gz15-07-4-explainer.jpg",
-    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/birthday-squad-cap/gz15-07-5-sizeguide.jpg",
-    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/birthday-squad-cap/gz15-07-6-benefits.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/birthday-squad-cap/gz15-07-7-artwork.jpg"
    ],
    "mrp": 789,
@@ -7526,9 +7427,7 @@
    "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/dark-mode-sweatshirt/mock-3-styled.jpg",
    "images": [
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/dark-mode-sweatshirt/mock-2-flat-lay.jpg",
-    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/dark-mode-sweatshirt/gz13-14-3-closeup.jpg",
-    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/dark-mode-sweatshirt/gz13-14-5-sizeguide.jpg",
-    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/dark-mode-sweatshirt/gz13-14-6-benefits.jpg"
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/dark-mode-sweatshirt/gz13-14-3-closeup.jpg"
    ],
    "mrp": 1089,
    "name": "Dark Mode Sweatshirt",
@@ -7601,9 +7500,7 @@
    "id": "friendship-squad-hoodie",
    "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/friendship-squad-hoodie/mock-2-flat-lay.jpg",
    "images": [
-    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/friendship-squad-hoodie/gz15-02-3-closeup.jpg",
-    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/friendship-squad-hoodie/gz15-02-5-sizeguide.jpg",
-    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/friendship-squad-hoodie/gz15-02-6-benefits.jpg"
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/friendship-squad-hoodie/gz15-02-3-closeup.jpg"
    ],
    "mrp": 1169,
    "name": "Friendship Squad Hoodie",
@@ -7624,9 +7521,7 @@
    "id": "git-push-pray-hoodie",
    "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/git-push-pray-hoodie/mock-2-flat-lay.jpg",
    "images": [
-    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/git-push-pray-hoodie/gz13-02-3-closeup.jpg",
-    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/git-push-pray-hoodie/gz13-02-5-sizeguide.jpg",
-    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/git-push-pray-hoodie/gz13-02-6-benefits.jpg"
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/git-push-pray-hoodie/gz13-02-3-closeup.jpg"
    ],
    "mrp": 1169,
    "name": "Git Push Pray Hoodie",
@@ -7650,9 +7545,6 @@
    "images": [
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/hyderabadi-cap/gz12-07-2-lifestyle.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/hyderabadi-cap/gz12-07-3-closeup.jpg",
-    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/hyderabadi-cap/gz12-07-4-explainer.jpg",
-    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/hyderabadi-cap/gz12-07-5-sizeguide.jpg",
-    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/hyderabadi-cap/gz12-07-6-benefits.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/hyderabadi-cap/gz12-07-7-artwork.jpg"
    ],
    "mrp": 789,
@@ -7778,9 +7670,7 @@
    "id": "moon-child-hoodie",
    "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/moon-child-hoodie/mock-2-flat-lay.jpg",
    "images": [
-    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/moon-child-hoodie/gz14-02-3-closeup.jpg",
-    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/moon-child-hoodie/gz14-02-5-sizeguide.jpg",
-    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/moon-child-hoodie/gz14-02-6-benefits.jpg"
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/moon-child-hoodie/gz14-02-3-closeup.jpg"
    ],
    "mrp": 1169,
    "name": "Moon Child Hoodie",
@@ -7801,9 +7691,7 @@
    "id": "pet-hair-is-glitter-hoodie",
    "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/pet-hair-is-glitter-hoodie/mock-2-flat-lay.jpg",
    "images": [
-    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/pet-hair-is-glitter-hoodie/gz11-07-3-closeup.jpg",
-    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/pet-hair-is-glitter-hoodie/gz11-07-5-sizeguide.jpg",
-    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/pet-hair-is-glitter-hoodie/gz11-07-6-benefits.jpg"
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/pet-hair-is-glitter-hoodie/gz11-07-3-closeup.jpg"
    ],
    "mrp": 1169,
    "name": "Pet Hair Is Glitter Hoodie",
@@ -7827,9 +7715,6 @@
    "images": [
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/placement-season-cap/gz06-08-2-lifestyle.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/placement-season-cap/gz06-08-3-closeup.jpg",
-    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/placement-season-cap/gz06-08-4-explainer.jpg",
-    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/placement-season-cap/gz06-08-5-sizeguide.jpg",
-    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/placement-season-cap/gz06-08-6-benefits.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/placement-season-cap/gz06-08-7-artwork.jpg"
    ],
    "mrp": 789,
@@ -7851,9 +7736,7 @@
    "id": "pump-cover-hoodie",
    "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/pump-cover-hoodie/mock-2-flat-lay.jpg",
    "images": [
-    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/pump-cover-hoodie/gz07-02-3-closeup.jpg",
-    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/pump-cover-hoodie/gz07-02-5-sizeguide.jpg",
-    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/pump-cover-hoodie/gz07-02-6-benefits.jpg"
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/pump-cover-hoodie/gz07-02-3-closeup.jpg"
    ],
    "mrp": 1169,
    "name": "Pump Cover Hoodie",
@@ -7902,9 +7785,6 @@
    "images": [
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/ship-it-cap/gz13-08-2-lifestyle.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/ship-it-cap/gz13-08-3-closeup.jpg",
-    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/ship-it-cap/gz13-08-4-explainer.jpg",
-    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/ship-it-cap/gz13-08-5-sizeguide.jpg",
-    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/ship-it-cap/gz13-08-6-benefits.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/ship-it-cap/gz13-08-7-artwork.jpg"
    ],
    "mrp": 789,
