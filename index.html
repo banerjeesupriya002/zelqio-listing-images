@@ -85,7 +85,7 @@ h2{font-size:clamp(1.9rem,5vw,3.2rem);font-weight:800;margin-bottom:8px}
 #ov{position:fixed;inset:0;z-index:60;background:rgba(3,3,8,.8);display:none;align-items:center;justify-content:center;padding:20px}
 #ov.on{display:flex}
 .pn{position:relative;background:#0e0e1a;border:1px solid var(--bd);border-radius:26px;width:min(980px,100%);max-height:90vh;overflow:auto;display:grid;grid-template-columns:1fr 1fr;animation:pop .4s both}
-.clr{margin:14px 0 4px}.cll{font-size:.9rem;color:var(--mut);margin-bottom:8px}.cll b{color:#fff}.sws{display:flex;flex-wrap:wrap;gap:10px}.swb{width:34px;height:34px;border-radius:50%;border:2px solid rgba(255,255,255,.25);cursor:pointer;padding:0}.swb.on{outline:2px solid #7c5cff;outline-offset:2px;border-color:#fff}.cln{font-size:.78rem;color:var(--mut);margin-top:8px}.bgcl{font-size:.8rem;color:var(--mut);margin:2px 0 4px}
+.clr{margin:14px 0 4px}.cll{font-size:.9rem;color:var(--mut);margin-bottom:8px}.cll b{color:#fff}.sws{display:flex;flex-wrap:wrap;gap:10px}.swb{width:34px;height:34px;border-radius:50%;border:2px solid rgba(255,255,255,.25);cursor:pointer;padding:0}.opb{min-width:46px;padding:9px 14px;border-radius:12px;border:1px solid rgba(255,255,255,.25);background:rgba(255,255,255,.06);color:#fff;font-size:.9rem;cursor:pointer}.opb.on{background:#fff;color:#07070d;border-color:#fff}.swb.on{outline:2px solid #7c5cff;outline-offset:2px;border-color:#fff}.cln{font-size:.78rem;color:var(--mut);margin-top:8px}.bgcl{font-size:.8rem;color:var(--mut);margin:2px 0 4px}
 .x{position:absolute;top:12px;right:12px;z-index:3;width:40px;height:40px;border-radius:50%;border:1px solid var(--bd);background:rgba(7,7,13,.8);cursor:pointer;font-size:1.1rem}
 .gal{background:#fff;display:flex;flex-direction:column}
 .gal .mi{aspect-ratio:1/1;width:100%;object-fit:contain;background:#fff;max-height:52vh;cursor:zoom-in}
@@ -650,9 +650,9 @@ keys.forEach(function(k){(by[k]||[]).sort(function(a,b){return a._rank-b._rank})
 var hr=$("hotr");if(hr){hr.textContent="";R.slice(0,10).forEach(function(p,i){var w=document.createElement("div");w.className="zrk";w.innerHTML='<span class="num" aria-hidden="true">'+(i+1)+'</span>';var c=card(p,i);c.style.animation="none";w.appendChild(c);hr.appendChild(w)});
 var hk=$("hotk");if(hk)hk.textContent="Week "+T.week(Date.now())+" · updated every week"}
 var vb=$("vib");if(vb){vb.textContent="";T.vibes.forEach(function(v){var n=products.filter(function(p){return v.f(p,T.txt(p),T.offer(p,disc))}).length;if(!n)return;var b=document.createElement("button");b.type="button";b.style.setProperty("--g",v.g);b.innerHTML='<span class="e" aria-hidden="true">'+v.e+'</span><b>'+esc(v.l)+'</b><small>'+esc(v.s)+' · '+n+'</small>';b.onclick=function(){showVibe(v)};vb.appendChild(b)})}}
-var cp=null,cc="",qty=1,idt=null,gu=null,view="p",gi=0;
+var cp=null,sel={},qty=1,idt=null,gu=null,view="p",gi=0;
 var shy=0,hist=false;
-function openP(p){cp=p;cc=defCol(p);qty=1;view="p";gi=0;shy=window.scrollY;$("ov").classList.add("on");document.body.style.overflow="hidden";render();try{history.pushState({zs:1},"");hist=true}catch(e){hist=false}}
+function openP(p){cp=p;sel=defSel(p);qty=1;view="p";gi=0;shy=window.scrollY;$("ov").classList.add("on");document.body.style.overflow="hidden";render();try{history.pushState({zs:1},"");hist=true}catch(e){hist=false}}
 function unlock(){var o=$("ov");if(o)o.classList.remove("on");document.body.style.overflow="";var lb=document.getElementById("zlb");if(lb)lb.remove();if(Math.abs(window.scrollY-shy)>2)window.scrollTo({top:shy,behavior:"instant"});bagUpd()}
 function closeP(){unlock();if(hist){hist=false;try{if(history.state&&history.state.zs)history.back()}catch(e){}}}
 addEventListener("popstate",function(){if(bagSkip){bagSkip=false;return}if($("bag").classList.contains("on")){bagHist=false;bagUi();return}hist=false;if($("ov").classList.contains("on"))unlock()});
@@ -709,10 +709,15 @@ lb.addEventListener("pointerup",up);lb.addEventListener("pointercancel",up);
 lb.addEventListener("wheel",function(e){e.preventDefault();zoomAt(Math.max(1,Math.min(5,sc*(e.deltaY<0?1.2:1/1.2))),e.clientX,e.clientY)},{passive:false});
 load()}
 var CM={"White":"#ffffff","Off White":"#f1ead8","Black":"#111111","Navy Blue":"#1d2a55","Grey Melange":"#a7a9ad","Bottle Green":"#0b5d3b","Royal Blue":"#2646b8","Red":"#d7263d","Maroon":"#6d1428","Purple":"#6a2c91","Golden Yellow":"#f2b705","Petrol Blue":"#0f5d73","Olive Green":"#5f6b2c","Mustard Yellow":"#d9a21b","Light Baby Pink":"#f6c9d6","Lavender":"#c9b6e4","Coral":"#f26d5b","Mint":"#a9e5c8","Baby Blue":"#a8d4f2","Beige":"#d9c3a0","Khaki":"#b5a26b","SkyBlue":"#69b7e8","Yellow":"#f6d33b","Orchid Blue":"#7a8fd8","Orange":"#f08a24","Dark Blue":"#14234d","Green":"#2e9b57","Light Pink":"#f8d0dc"};
-function defCol(p){var a=p&&p.colours;if(!a||a.length<2)return"";return a.indexOf(p.defaultColour)>=0?p.defaultColour:a[0]}
-function colourHtml(p){var a=p.colours;if(!a||a.length<2)return"";var h='<div class="clr"><div class="cll">Colour: <b id="ccn">'+esc(cc)+'</b></div><div class="sws">';
-a.forEach(function(n){h+='<button type="button" class="swb'+(n===cc?" on":"")+'" data-c="'+esc(n)+'" aria-label="'+esc(n)+'" aria-pressed="'+(n===cc?"true":"false")+'" title="'+esc(n)+'" style="background:'+(CM[n]||"#888")+'"></button>'});
-return h+'</div><div class="cln">Pictures show '+esc(defCol(p))+'. Your item is printed in the colour you choose.</div></div>'}
+function defSel(p){var o={};(p.options||[]).forEach(function(g){if(g.default&&g.values.indexOf(g.default)>=0)o[g.name]=g.default});return o}
+function varStr(p){var parts=[],miss=null;(p.options||[]).forEach(function(g){var v=sel[g.name];if(!v){if(!miss)miss=g.name;return}parts.push(g.name==="Colour"?v:g.name+" "+v)});return miss?{miss:miss}:{v:parts.join(" \u00b7 ")}}
+function pickOk(){var r=varStr(cp);if(r.miss){toast("Please choose "+r.miss.toLowerCase()+" first");var e=document.querySelector("#pn .opts");if(e&&e.scrollIntoView)e.scrollIntoView({block:"center",behavior:"smooth"});return null}return r.v||""}
+function optionsHtml(p){var a=p.options;if(!a||!a.length)return"";var h='<div class="opts">';
+a.forEach(function(g,gi){var cur=sel[g.name]||"";h+='<div class="clr" data-g="'+esc(g.name)+'"><div class="cll">'+esc(g.name)+': <b class="ccn">'+(cur?esc(cur):"<i style=\"color:#ff8aa1;font-style:normal\">choose</i>")+'</b></div><div class="sws">';
+g.values.forEach(function(n){var on=n===cur;if(g.name==="Colour")h+='<button type="button" class="swb'+(on?" on":"")+'" data-n="'+esc(n)+'" aria-label="'+esc(n)+'" aria-pressed="'+on+'" title="'+esc(n)+'" style="background:'+(CM[n]||"#888")+'"></button>';else h+='<button type="button" class="opb'+(on?" on":"")+'" data-n="'+esc(n)+'" aria-pressed="'+on+'">'+esc(n)+'</button>'});
+h+='</div></div>'});
+var dc=(a.filter(function(g){return g.name==="Colour"})[0]||{}).default;
+return h+(dc?'<div class="cln">Pictures show '+esc(dc)+'. Your item is printed in the colour you choose.</div>':'')+'</div>'}
 function render(){
 var p=cp,o=offer(p),m=mrp(p),off=Math.round((1-o/m)*100),a=good(imgs(p));if(gi>=a.length)gi=0;
 var h='<div class="hdl"></div><button class="x" id="cx" aria-label="Close">✕</button><button class="sbag" id="sbag" aria-label="Open bag">'+BAGSVG+'<i class="bdg"></i></button><div class="gal"><div class="car" id="car">';
@@ -725,7 +730,7 @@ h+='</div><div class="det">';
 if(view==="p"){
 h+='<h2>'+esc(p.name)+'</h2><div class="big"><span class="of">'+RS+fmt(o*qty)+'</span>'+(off>0?'<s style="color:var(--mut)">'+RS+fmt(m*qty)+'</s><em style="font-style:normal;color:#3dffb0;font-weight:700">'+off+'% off</em>':'')+'</div>';
 if(p.description)h+='<p>'+esc(p.description)+'</p>'+moreInfo(p);
-h+=colourHtml(p);h+='<div class="qty"><button id="qm">&minus;</button><b id="qv">'+qty+'</b><button id="qp">+</button></div>';
+h+=optionsHtml(p);h+='<div class="qty"><button id="qm">&minus;</button><b id="qv">'+qty+'</b><button id="qp">+</button></div>';
 h+='<div class="mbuy mbtns"><button class="btn ghost" id="addb">Add to bag</button><button class="btn" id="buy">Buy now</button></div>';
 if(p.amazonUrl)h+='<a class="btn ghost" style="text-align:center" target="_blank" rel="noopener" href="'+esc(p.amazonUrl)+'">Also on Amazon</a>';
 h+='<div class="note">Made to order and printed for you. Damaged or wrong items are covered, see <a href="refund.html" style="color:var(--b)">policy</a>.</div>'}
@@ -745,7 +750,7 @@ if(car&&cdts){car.addEventListener('scroll',function(){var i=Math.round(car.scro
 [].forEach.call(pn.querySelectorAll('.cs'),function(si,k){si.onerror=function(){var o=si.getAttribute('data-o');if(o&&si.getAttribute('src')!==o){si.onerror=null;si.src=o}};si.addEventListener('click',function(){zoomView(a.slice(),k)})});
 mi.addEventListener('click',function(){var u=mi.getAttribute('data-full')||'';zoomView(a.slice(),Math.max(0,a.indexOf(u)))})
 var sbuy=pn.querySelector('#sbuy');if(sbuy)sbuy.onclick=goBuy;var sadd=pn.querySelector('#sadd');if(sadd)sadd.onclick=function(){addFromSheet(sadd)};$("sbag").onclick=function(){openBag("b")};
-if(view==="p"){[].forEach.call(pn.querySelectorAll(".swb"),function(b){b.onclick=function(){cc=b.getAttribute("data-c");[].forEach.call(pn.querySelectorAll(".swb"),function(x){x.classList.toggle("on",x===b);x.setAttribute("aria-pressed",x===b?"true":"false")});var n=$("ccn");if(n)n.textContent=cc}});$("qm").onclick=function(){qty=Math.max(1,qty-1);render()};$("qp").onclick=function(){qty=Math.min(10,qty+1);render()};$("buy").onclick=goBuy;$("addb").onclick=function(){addFromSheet(this)}}
+if(view==="p"){[].forEach.call(pn.querySelectorAll(".opts .clr"),function(grp){var gn=grp.getAttribute("data-g");[].forEach.call(grp.querySelectorAll("button"),function(bt){bt.onclick=function(){sel[gn]=bt.getAttribute("data-n");[].forEach.call(grp.querySelectorAll("button"),function(x){var on=x===bt;x.classList.toggle("on",on);x.setAttribute("aria-pressed",on)});grp.querySelector(".ccn").textContent=sel[gn]}})});$("qm").onclick=function(){qty=Math.max(1,qty-1);render()};$("qp").onclick=function(){qty=Math.min(10,qty+1);render()};$("buy").onclick=goBuy;$("addb").onclick=function(){addFromSheet(this)}}
 else if(view==="c"){wireCheckout(function(){view="p";render()})}
 else{$("done").onclick=closeP}
 bagUpd()}
@@ -800,7 +805,7 @@ var b=$("pay");b.disabled=true;b.textContent="Starting payment...";
 needAuth(function(){startPay(c,b,e)})}
 function startPay(c,b,e){
 var L=co.lines;
-var cx=Object.assign({},c),ctag=L.filter(function(l){return l.c}).map(function(l){return(L.length>1?l.p.name.slice(0,40)+": ":"")+l.c}).join("; ");if(ctag){cx.colour=ctag;cx.address=String(c.address)+" [COLOUR: "+ctag+"]"}
+var cx=Object.assign({},c),ctag=L.filter(function(l){return l.c}).map(function(l){return(L.length>1?l.p.name.slice(0,24)+": ":"")+l.c}).join("; ");if(ctag){cx.colour=ctag;cx.address=String(c.address)+" [OPTIONS: "+ctag+"]"}
 var ZI=L.map(function(l){return{item_id:String(l.p.id),item_name:l.p.name,price:offer(l.p),quantity:l.q}});try{window.zt&&zt("begin_checkout",{value:bagTot(L).t,currency:"INR",items:ZI})}catch(e){}
 post({action:"createOrder",idToken:idt,productId:L[0].p.id,qty:L[0].q,items:L.map(function(l){return{productId:l.p.id,qty:l.q,colour:l.c||""}}),customer:cx}).then(function(r){
 if(!r.ok)throw new Error(r.error||"Could not start payment");
@@ -846,9 +851,9 @@ if(label){var b=document.createElement("button");b.textContent=label;b.onclick=f
 t.classList.add("on");clearTimeout(tT);tT=setTimeout(hideToast,label?4500:2200)}
 function hideToast(){clearTimeout(tT);$("tst").classList.remove("on")}
 function sheetImg(){var m=$("mi");if(m&&m.offsetParent!==null)return m;var car=$("car");if(car){var i=Math.round(car.scrollLeft/Math.max(1,car.offsetWidth));return car.querySelectorAll(".cs")[i]||car.querySelector(".cs")}return null}
-function goBuy(){co={lines:[{p:cp,q:qty,c:cc}],src:"buy"};view="c";render()}
+function goBuy(){var v=pickOk();if(v===null)return;co={lines:[{p:cp,q:qty,c:v}],src:"buy"};view="c";render()}
 function addFromSheet(btn){
-bagAdd(cp,qty,cc);fly(sheetImg(),$("sbag"));
+var v=pickOk();if(v===null)return;bagAdd(cp,qty,v);fly(sheetImg(),$("sbag"));
 toast("Added to bag","View bag",function(){openBag("b")});
 if(btn){var t=btn.textContent;btn.textContent="✓ Added";btn.classList.add("okb");setTimeout(function(){btn.textContent=t;btn.classList.remove("okb")},1400)}}
 function openBag(step){
@@ -864,7 +869,7 @@ var f=$("bgx");if(f)f.focus({preventScroll:true})}
 function bagUi(){$("bag").classList.remove("on");document.body.style.overflow="";bagUpd()}
 function closeBag(){bagUi();if(bagHist){bagHist=false;bagSkip=true;try{if(history.state&&history.state.zb)history.back();else bagSkip=false}catch(e){bagSkip=false}}}
 function rowHtml(l){var p=l.p,u=imgs(p)[0]||"";
-return '<div class="bgi" data-id="'+esc(p.id)+'" data-c="'+esc(l.c||"")+'"><div class="bgrm">Remove</div><div class="bgc"><img alt="" width="76" height="76" decoding="async" data-o="'+esc(u)+'" src="'+esc(tu(u,600))+'"><div class="bgt"><div class="bgn2">'+esc(p.name)+'</div>'+(l.c?'<div class="bgcl">Colour: '+esc(l.c)+'</div>':"")+'<div class="bgp"><div class="bgq"><button data-a="m" aria-label="Decrease quantity"'+(l.q<=1?' disabled':'')+'>&minus;</button><b>'+l.q+'</b><button data-a="p" aria-label="Increase quantity"'+(l.q>=10?' disabled':'')+'>+</button></div><span class="bgpr">'+RS+fmt(offer(p)*l.q)+'</span></div><button class="bgx2" data-a="r">Remove</button></div></div></div>'}
+return '<div class="bgi" data-id="'+esc(p.id)+'" data-c="'+esc(l.c||"")+'"><div class="bgrm">Remove</div><div class="bgc"><img alt="" width="76" height="76" decoding="async" data-o="'+esc(u)+'" src="'+esc(tu(u,600))+'"><div class="bgt"><div class="bgn2">'+esc(p.name)+'</div>'+(l.c?'<div class="bgcl">'+esc(l.c)+'</div>':"")+'<div class="bgp"><div class="bgq"><button data-a="m" aria-label="Decrease quantity"'+(l.q<=1?' disabled':'')+'>&minus;</button><b>'+l.q+'</b><button data-a="p" aria-label="Increase quantity"'+(l.q>=10?' disabled':'')+'>+</button></div><span class="bgpr">'+RS+fmt(offer(p)*l.q)+'</span></div><button class="bgx2" data-a="r">Remove</button></div></div></div>'}
 function sumHtml(ls){var tt=bagTot(ls),h='<div class="bgs">';
 ls.forEach(function(l){h+='<div class="bgsr"><span>'+esc(l.p.name)+(l.c?' ('+esc(l.c)+')':'')+' &times; '+l.q+'</span><b>'+RS+fmt(offer(l.p)*l.q)+'</b></div>'});
 return h+'<div class="bgsr t"><span>Total</span><b>'+RS+fmt(tt.t)+'</b></div></div>'}

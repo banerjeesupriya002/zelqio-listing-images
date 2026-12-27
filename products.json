@@ -200,11 +200,16 @@
    "updated": "2026-11-27",
    "mrp": 609,
    "offerPrice": 518,
-   "colours": [
-    "White",
-    "Black"
-   ],
-   "defaultColour": "White"
+   "options": [
+    {
+     "name": "Colour",
+     "values": [
+      "White",
+      "Black"
+     ],
+     "default": "White"
+    }
+   ]
   },
   {
    "id": "kolam-pattern-cushion-covers-set-of-2-16-16-in",
@@ -416,11 +421,16 @@
    "offerPrice": 569,
    "mrp": 669,
    "updated": "2026-11-27",
-   "colours": [
-    "White",
-    "Black"
-   ],
-   "defaultColour": "White"
+   "options": [
+    {
+     "name": "Colour",
+     "values": [
+      "White",
+      "Black"
+     ],
+     "default": "White"
+    }
+   ]
   },
   {
    "id": "madhubani-fish-peacock-lotus-cushion-covers-set-of-3-for-sofa-16-16-in",
@@ -970,21 +980,38 @@
    "offerPrice": 951,
    "mrp": 1119,
    "updatedAt": "2026-11-27T18:08:33.945Z",
-   "colours": [
-    "White",
-    "Black",
-    "Navy Blue",
-    "Grey Melange",
-    "Maroon",
-    "Olive Green",
-    "Mustard Yellow",
-    "Light Baby Pink",
-    "Lavender",
-    "Coral",
-    "Mint",
-    "Baby Blue"
-   ],
-   "defaultColour": "Black"
+   "options": [
+    {
+     "name": "Colour",
+     "values": [
+      "White",
+      "Black",
+      "Navy Blue",
+      "Grey Melange",
+      "Maroon",
+      "Olive Green",
+      "Mustard Yellow",
+      "Light Baby Pink",
+      "Lavender",
+      "Coral",
+      "Mint",
+      "Baby Blue"
+     ],
+     "default": "Black"
+    },
+    {
+     "name": "Size",
+     "values": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+     ]
+    }
+   ]
   },
   {
    "category": "drinkware",
@@ -1045,28 +1072,44 @@
     "zelqio"
    ],
    "updatedAt": "2026-11-28T07:14:33.907Z",
-   "colours": [
-    "White",
-    "Black",
-    "Navy Blue",
-    "Grey Melange",
-    "Bottle Green",
-    "Royal Blue",
-    "Red",
-    "Maroon",
-    "Purple",
-    "Golden Yellow",
-    "Petrol Blue",
-    "Olive Green",
-    "Mustard Yellow",
-    "Light Baby Pink",
-    "Lavender",
-    "Coral",
-    "Mint",
-    "Baby Blue",
-    "Off White"
-   ],
-   "defaultColour": "White"
+   "options": [
+    {
+     "name": "Colour",
+     "values": [
+      "White",
+      "Black",
+      "Navy Blue",
+      "Grey Melange",
+      "Bottle Green",
+      "Royal Blue",
+      "Red",
+      "Maroon",
+      "Purple",
+      "Golden Yellow",
+      "Petrol Blue",
+      "Olive Green",
+      "Mustard Yellow",
+      "Light Baby Pink",
+      "Lavender",
+      "Coral",
+      "Mint",
+      "Baby Blue",
+      "Off White"
+     ],
+     "default": "White"
+    },
+    {
+     "name": "Size",
+     "values": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+     ]
+    }
+   ]
   },
   {
    "category": "apparel",
@@ -1097,11 +1140,16 @@
     "zelqio"
    ],
    "updatedAt": "2026-11-29T07:10:34.684Z",
-   "colours": [
-    "White",
-    "Black"
-   ],
-   "defaultColour": "White"
+   "options": [
+    {
+     "name": "Colour",
+     "values": [
+      "White",
+      "Black"
+     ],
+     "default": "White"
+    }
+   ]
   },
   {
    "category": "wall-art",
@@ -1163,28 +1211,44 @@
     "zelqio"
    ],
    "updatedAt": "2026-12-03T03:47:58.691Z",
-   "colours": [
-    "White",
-    "Black",
-    "Navy Blue",
-    "Grey Melange",
-    "Bottle Green",
-    "Royal Blue",
-    "Red",
-    "Maroon",
-    "Purple",
-    "Golden Yellow",
-    "Petrol Blue",
-    "Olive Green",
-    "Mustard Yellow",
-    "Light Baby Pink",
-    "Lavender",
-    "Coral",
-    "Mint",
-    "Baby Blue",
-    "Off White"
-   ],
-   "defaultColour": "White"
+   "options": [
+    {
+     "name": "Colour",
+     "values": [
+      "White",
+      "Black",
+      "Navy Blue",
+      "Grey Melange",
+      "Bottle Green",
+      "Royal Blue",
+      "Red",
+      "Maroon",
+      "Purple",
+      "Golden Yellow",
+      "Petrol Blue",
+      "Olive Green",
+      "Mustard Yellow",
+      "Light Baby Pink",
+      "Lavender",
+      "Coral",
+      "Mint",
+      "Baby Blue",
+      "Off White"
+     ],
+     "default": "White"
+    },
+    {
+     "name": "Size",
+     "values": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+     ]
+    }
+   ]
   },
   {
    "category": "apparel",
@@ -1215,13 +1279,30 @@
     "zelqio"
    ],
    "updatedAt": "2026-12-03T03:48:01.082Z",
-   "colours": [
-    "White",
-    "Black",
-    "Navy Blue",
-    "Off White"
-   ],
-   "defaultColour": "White"
+   "options": [
+    {
+     "name": "Colour",
+     "values": [
+      "White",
+      "Black",
+      "Navy Blue",
+      "Off White"
+     ],
+     "default": "White"
+    },
+    {
+     "name": "Size",
+     "values": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+     ]
+    }
+   ]
   },
   {
    "category": "apparel",
@@ -1246,28 +1327,44 @@
     "zelqio"
    ],
    "updatedAt": "2026-12-04T04:03:05.429Z",
-   "colours": [
-    "White",
-    "Black",
-    "Navy Blue",
-    "Grey Melange",
-    "Bottle Green",
-    "Royal Blue",
-    "Red",
-    "Maroon",
-    "Purple",
-    "Golden Yellow",
-    "Petrol Blue",
-    "Olive Green",
-    "Mustard Yellow",
-    "Light Baby Pink",
-    "Lavender",
-    "Coral",
-    "Mint",
-    "Baby Blue",
-    "Off White"
-   ],
-   "defaultColour": "Black"
+   "options": [
+    {
+     "name": "Colour",
+     "values": [
+      "White",
+      "Black",
+      "Navy Blue",
+      "Grey Melange",
+      "Bottle Green",
+      "Royal Blue",
+      "Red",
+      "Maroon",
+      "Purple",
+      "Golden Yellow",
+      "Petrol Blue",
+      "Olive Green",
+      "Mustard Yellow",
+      "Light Baby Pink",
+      "Lavender",
+      "Coral",
+      "Mint",
+      "Baby Blue",
+      "Off White"
+     ],
+     "default": "Black"
+    },
+    {
+     "name": "Size",
+     "values": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+     ]
+    }
+   ]
   },
   {
    "category": "apparel",
@@ -1292,21 +1389,38 @@
     "sweatshirt"
    ],
    "updatedAt": "2026-12-04T07:16:58.804Z",
-   "colours": [
-    "White",
-    "Black",
-    "Navy Blue",
-    "Grey Melange",
-    "Maroon",
-    "Olive Green",
-    "Mustard Yellow",
-    "Light Baby Pink",
-    "Lavender",
-    "Coral",
-    "Mint",
-    "Baby Blue"
-   ],
-   "defaultColour": "White"
+   "options": [
+    {
+     "name": "Colour",
+     "values": [
+      "White",
+      "Black",
+      "Navy Blue",
+      "Grey Melange",
+      "Maroon",
+      "Olive Green",
+      "Mustard Yellow",
+      "Light Baby Pink",
+      "Lavender",
+      "Coral",
+      "Mint",
+      "Baby Blue"
+     ],
+     "default": "White"
+    },
+    {
+     "name": "Size",
+     "values": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+     ]
+    }
+   ]
   },
   {
    "category": "drinkware",
@@ -1350,11 +1464,16 @@
     "explorer"
    ],
    "updatedAt": "2026-12-04T07:17:57.142Z",
-   "colours": [
-    "Black",
-    "Red"
-   ],
-   "defaultColour": "Black"
+   "options": [
+    {
+     "name": "Colour",
+     "values": [
+      "Black",
+      "Red"
+     ],
+     "default": "Black"
+    }
+   ]
   },
   {
    "category": "wall-art",
@@ -1401,21 +1520,38 @@
     "under"
    ],
    "updatedAt": "2026-12-04T07:18:36.735Z",
-   "colours": [
-    "White",
-    "Black",
-    "Navy Blue",
-    "Grey Melange",
-    "Maroon",
-    "Olive Green",
-    "Mustard Yellow",
-    "Light Baby Pink",
-    "Lavender",
-    "Coral",
-    "Mint",
-    "Baby Blue"
-   ],
-   "defaultColour": "Black"
+   "options": [
+    {
+     "name": "Colour",
+     "values": [
+      "White",
+      "Black",
+      "Navy Blue",
+      "Grey Melange",
+      "Maroon",
+      "Olive Green",
+      "Mustard Yellow",
+      "Light Baby Pink",
+      "Lavender",
+      "Coral",
+      "Mint",
+      "Baby Blue"
+     ],
+     "default": "Black"
+    },
+    {
+     "name": "Size",
+     "values": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+     ]
+    }
+   ]
   },
   {
    "category": "accessories",
@@ -1506,21 +1642,38 @@
     "sweatshirt"
    ],
    "updatedAt": "2026-12-04T07:19:04.891Z",
-   "colours": [
-    "White",
-    "Black",
-    "Navy Blue",
-    "Grey Melange",
-    "Maroon",
-    "Olive Green",
-    "Mustard Yellow",
-    "Light Baby Pink",
-    "Lavender",
-    "Coral",
-    "Mint",
-    "Baby Blue"
-   ],
-   "defaultColour": "Black"
+   "options": [
+    {
+     "name": "Colour",
+     "values": [
+      "White",
+      "Black",
+      "Navy Blue",
+      "Grey Melange",
+      "Maroon",
+      "Olive Green",
+      "Mustard Yellow",
+      "Light Baby Pink",
+      "Lavender",
+      "Coral",
+      "Mint",
+      "Baby Blue"
+     ],
+     "default": "Black"
+    },
+    {
+     "name": "Size",
+     "values": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+     ]
+    }
+   ]
   },
   {
    "category": "apparel",
@@ -1543,28 +1696,44 @@
     "tee"
    ],
    "updatedAt": "2026-12-04T07:19:01.006Z",
-   "colours": [
-    "White",
-    "Black",
-    "Navy Blue",
-    "Grey Melange",
-    "Bottle Green",
-    "Royal Blue",
-    "Red",
-    "Maroon",
-    "Purple",
-    "Golden Yellow",
-    "Petrol Blue",
-    "Olive Green",
-    "Mustard Yellow",
-    "Light Baby Pink",
-    "Lavender",
-    "Coral",
-    "Mint",
-    "Baby Blue",
-    "Off White"
-   ],
-   "defaultColour": "White"
+   "options": [
+    {
+     "name": "Colour",
+     "values": [
+      "White",
+      "Black",
+      "Navy Blue",
+      "Grey Melange",
+      "Bottle Green",
+      "Royal Blue",
+      "Red",
+      "Maroon",
+      "Purple",
+      "Golden Yellow",
+      "Petrol Blue",
+      "Olive Green",
+      "Mustard Yellow",
+      "Light Baby Pink",
+      "Lavender",
+      "Coral",
+      "Mint",
+      "Baby Blue",
+      "Off White"
+     ],
+     "default": "White"
+    },
+    {
+     "name": "Size",
+     "values": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+     ]
+    }
+   ]
   },
   {
    "category": "accessories",
@@ -1615,28 +1784,44 @@
     "tee"
    ],
    "updatedAt": "2026-12-04T07:25:05.063Z",
-   "colours": [
-    "White",
-    "Black",
-    "Navy Blue",
-    "Grey Melange",
-    "Bottle Green",
-    "Royal Blue",
-    "Red",
-    "Maroon",
-    "Purple",
-    "Golden Yellow",
-    "Petrol Blue",
-    "Olive Green",
-    "Mustard Yellow",
-    "Light Baby Pink",
-    "Lavender",
-    "Coral",
-    "Mint",
-    "Baby Blue",
-    "Off White"
-   ],
-   "defaultColour": "Black"
+   "options": [
+    {
+     "name": "Colour",
+     "values": [
+      "White",
+      "Black",
+      "Navy Blue",
+      "Grey Melange",
+      "Bottle Green",
+      "Royal Blue",
+      "Red",
+      "Maroon",
+      "Purple",
+      "Golden Yellow",
+      "Petrol Blue",
+      "Olive Green",
+      "Mustard Yellow",
+      "Light Baby Pink",
+      "Lavender",
+      "Coral",
+      "Mint",
+      "Baby Blue",
+      "Off White"
+     ],
+     "default": "Black"
+    },
+    {
+     "name": "Size",
+     "values": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+     ]
+    }
+   ]
   },
   {
    "category": "apparel",
@@ -1659,28 +1844,44 @@
     "tee"
    ],
    "updatedAt": "2026-12-04T07:25:22.972Z",
-   "colours": [
-    "White",
-    "Black",
-    "Navy Blue",
-    "Grey Melange",
-    "Bottle Green",
-    "Royal Blue",
-    "Red",
-    "Maroon",
-    "Purple",
-    "Golden Yellow",
-    "Petrol Blue",
-    "Olive Green",
-    "Mustard Yellow",
-    "Light Baby Pink",
-    "Lavender",
-    "Coral",
-    "Mint",
-    "Baby Blue",
-    "Off White"
-   ],
-   "defaultColour": "Black"
+   "options": [
+    {
+     "name": "Colour",
+     "values": [
+      "White",
+      "Black",
+      "Navy Blue",
+      "Grey Melange",
+      "Bottle Green",
+      "Royal Blue",
+      "Red",
+      "Maroon",
+      "Purple",
+      "Golden Yellow",
+      "Petrol Blue",
+      "Olive Green",
+      "Mustard Yellow",
+      "Light Baby Pink",
+      "Lavender",
+      "Coral",
+      "Mint",
+      "Baby Blue",
+      "Off White"
+     ],
+     "default": "Black"
+    },
+    {
+     "name": "Size",
+     "values": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+     ]
+    }
+   ]
   },
   {
    "category": "wall-art",
@@ -1773,28 +1974,44 @@
     "zodiac"
    ],
    "updatedAt": "2026-12-04T07:26:17.990Z",
-   "colours": [
-    "White",
-    "Black",
-    "Navy Blue",
-    "Grey Melange",
-    "Bottle Green",
-    "Royal Blue",
-    "Red",
-    "Maroon",
-    "Purple",
-    "Golden Yellow",
-    "Petrol Blue",
-    "Olive Green",
-    "Mustard Yellow",
-    "Light Baby Pink",
-    "Lavender",
-    "Coral",
-    "Mint",
-    "Baby Blue",
-    "Off White"
-   ],
-   "defaultColour": "Black"
+   "options": [
+    {
+     "name": "Colour",
+     "values": [
+      "White",
+      "Black",
+      "Navy Blue",
+      "Grey Melange",
+      "Bottle Green",
+      "Royal Blue",
+      "Red",
+      "Maroon",
+      "Purple",
+      "Golden Yellow",
+      "Petrol Blue",
+      "Olive Green",
+      "Mustard Yellow",
+      "Light Baby Pink",
+      "Lavender",
+      "Coral",
+      "Mint",
+      "Baby Blue",
+      "Off White"
+     ],
+     "default": "Black"
+    },
+    {
+     "name": "Size",
+     "values": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+     ]
+    }
+   ]
   },
   {
    "category": "accessories",
@@ -1838,28 +2055,44 @@
     "wings"
    ],
    "updatedAt": "2026-12-04T07:25:55.943Z",
-   "colours": [
-    "White",
-    "Black",
-    "Navy Blue",
-    "Grey Melange",
-    "Bottle Green",
-    "Royal Blue",
-    "Red",
-    "Maroon",
-    "Purple",
-    "Golden Yellow",
-    "Petrol Blue",
-    "Olive Green",
-    "Mustard Yellow",
-    "Light Baby Pink",
-    "Lavender",
-    "Coral",
-    "Mint",
-    "Baby Blue",
-    "Off White"
-   ],
-   "defaultColour": "White"
+   "options": [
+    {
+     "name": "Colour",
+     "values": [
+      "White",
+      "Black",
+      "Navy Blue",
+      "Grey Melange",
+      "Bottle Green",
+      "Royal Blue",
+      "Red",
+      "Maroon",
+      "Purple",
+      "Golden Yellow",
+      "Petrol Blue",
+      "Olive Green",
+      "Mustard Yellow",
+      "Light Baby Pink",
+      "Lavender",
+      "Coral",
+      "Mint",
+      "Baby Blue",
+      "Off White"
+     ],
+     "default": "White"
+    },
+    {
+     "name": "Size",
+     "values": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+     ]
+    }
+   ]
   },
   {
    "category": "accessories",
@@ -1905,21 +2138,38 @@
     "sweatshirt"
    ],
    "updatedAt": "2026-12-04T07:26:51.492Z",
-   "colours": [
-    "White",
-    "Black",
-    "Navy Blue",
-    "Grey Melange",
-    "Maroon",
-    "Olive Green",
-    "Mustard Yellow",
-    "Light Baby Pink",
-    "Lavender",
-    "Coral",
-    "Mint",
-    "Baby Blue"
-   ],
-   "defaultColour": "Black"
+   "options": [
+    {
+     "name": "Colour",
+     "values": [
+      "White",
+      "Black",
+      "Navy Blue",
+      "Grey Melange",
+      "Maroon",
+      "Olive Green",
+      "Mustard Yellow",
+      "Light Baby Pink",
+      "Lavender",
+      "Coral",
+      "Mint",
+      "Baby Blue"
+     ],
+     "default": "Black"
+    },
+    {
+     "name": "Size",
+     "values": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+     ]
+    }
+   ]
   },
   {
    "category": "apparel",
@@ -1942,28 +2192,44 @@
     "tee"
    ],
    "updatedAt": "2026-12-04T07:25:43.524Z",
-   "colours": [
-    "White",
-    "Black",
-    "Navy Blue",
-    "Grey Melange",
-    "Bottle Green",
-    "Royal Blue",
-    "Red",
-    "Maroon",
-    "Purple",
-    "Golden Yellow",
-    "Petrol Blue",
-    "Olive Green",
-    "Mustard Yellow",
-    "Light Baby Pink",
-    "Lavender",
-    "Coral",
-    "Mint",
-    "Baby Blue",
-    "Off White"
-   ],
-   "defaultColour": "White"
+   "options": [
+    {
+     "name": "Colour",
+     "values": [
+      "White",
+      "Black",
+      "Navy Blue",
+      "Grey Melange",
+      "Bottle Green",
+      "Royal Blue",
+      "Red",
+      "Maroon",
+      "Purple",
+      "Golden Yellow",
+      "Petrol Blue",
+      "Olive Green",
+      "Mustard Yellow",
+      "Light Baby Pink",
+      "Lavender",
+      "Coral",
+      "Mint",
+      "Baby Blue",
+      "Off White"
+     ],
+     "default": "White"
+    },
+    {
+     "name": "Size",
+     "values": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+     ]
+    }
+   ]
   },
   {
    "category": "totes",
@@ -1989,16 +2255,21 @@
     "zipper"
    ],
    "updatedAt": "2026-12-04T07:27:05.148Z",
-   "colours": [
-    "White",
-    "Black",
-    "Navy Blue",
-    "Bottle Green",
-    "Red",
-    "Maroon",
-    "Khaki"
-   ],
-   "defaultColour": "White"
+   "options": [
+    {
+     "name": "Colour",
+     "values": [
+      "White",
+      "Black",
+      "Navy Blue",
+      "Bottle Green",
+      "Red",
+      "Maroon",
+      "Khaki"
+     ],
+     "default": "White"
+    }
+   ]
   },
   {
    "category": "apparel",
@@ -2025,28 +2296,44 @@
     "zelqio"
    ],
    "updatedAt": "2026-12-04T07:26:56.940Z",
-   "colours": [
-    "White",
-    "Black",
-    "Navy Blue",
-    "Grey Melange",
-    "Bottle Green",
-    "Royal Blue",
-    "Red",
-    "Maroon",
-    "Purple",
-    "Golden Yellow",
-    "Petrol Blue",
-    "Olive Green",
-    "Mustard Yellow",
-    "Light Baby Pink",
-    "Lavender",
-    "Coral",
-    "Mint",
-    "Baby Blue",
-    "Off White"
-   ],
-   "defaultColour": "Black"
+   "options": [
+    {
+     "name": "Colour",
+     "values": [
+      "White",
+      "Black",
+      "Navy Blue",
+      "Grey Melange",
+      "Bottle Green",
+      "Royal Blue",
+      "Red",
+      "Maroon",
+      "Purple",
+      "Golden Yellow",
+      "Petrol Blue",
+      "Olive Green",
+      "Mustard Yellow",
+      "Light Baby Pink",
+      "Lavender",
+      "Coral",
+      "Mint",
+      "Baby Blue",
+      "Off White"
+     ],
+     "default": "Black"
+    },
+    {
+     "name": "Size",
+     "values": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+     ]
+    }
+   ]
   },
   {
    "category": "cushions",
@@ -2114,7 +2401,16 @@
     "original-design-–-moon-cover.",
     "planners"
    ],
-   "updatedAt": "2026-12-04T07:26:36.383Z"
+   "updatedAt": "2026-12-04T07:26:36.383Z",
+   "options": [
+    {
+     "name": "Type",
+     "values": [
+      "Ruled",
+      "Unruled"
+     ]
+    }
+   ]
   },
   {
    "category": "apparel",
@@ -2141,24 +2437,41 @@
     "zelqio"
    ],
    "updatedAt": "2026-12-04T07:27:08.148Z",
-   "colours": [
-    "White",
-    "Black",
-    "Navy Blue",
-    "Grey Melange",
-    "Bottle Green",
-    "Royal Blue",
-    "Red",
-    "Maroon",
-    "Olive Green",
-    "Mustard Yellow",
-    "Light Baby Pink",
-    "Lavender",
-    "Coral",
-    "Mint",
-    "Baby Blue"
-   ],
-   "defaultColour": "Black"
+   "options": [
+    {
+     "name": "Colour",
+     "values": [
+      "White",
+      "Black",
+      "Navy Blue",
+      "Grey Melange",
+      "Bottle Green",
+      "Royal Blue",
+      "Red",
+      "Maroon",
+      "Olive Green",
+      "Mustard Yellow",
+      "Light Baby Pink",
+      "Lavender",
+      "Coral",
+      "Mint",
+      "Baby Blue"
+     ],
+     "default": "Black"
+    },
+    {
+     "name": "Size",
+     "values": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+     ]
+    }
+   ]
   },
   {
    "category": "apparel",
@@ -2184,21 +2497,38 @@
     "zelqio"
    ],
    "updatedAt": "2026-12-04T07:54:19.653Z",
-   "colours": [
-    "White",
-    "Black",
-    "Navy Blue",
-    "Grey Melange",
-    "Maroon",
-    "Olive Green",
-    "Mustard Yellow",
-    "Light Baby Pink",
-    "Lavender",
-    "Coral",
-    "Mint",
-    "Baby Blue"
-   ],
-   "defaultColour": "Black"
+   "options": [
+    {
+     "name": "Colour",
+     "values": [
+      "White",
+      "Black",
+      "Navy Blue",
+      "Grey Melange",
+      "Maroon",
+      "Olive Green",
+      "Mustard Yellow",
+      "Light Baby Pink",
+      "Lavender",
+      "Coral",
+      "Mint",
+      "Baby Blue"
+     ],
+     "default": "Black"
+    },
+    {
+     "name": "Size",
+     "values": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+     ]
+    }
+   ]
   },
   {
    "category": "wall-art",
@@ -2359,28 +2689,44 @@
    "offerPrice": 705,
    "mrp": 829,
    "updatedAt": "2026-12-04T12:59:14.515Z",
-   "colours": [
-    "White",
-    "Black",
-    "Navy Blue",
-    "Grey Melange",
-    "Bottle Green",
-    "Royal Blue",
-    "Red",
-    "Maroon",
-    "Purple",
-    "Golden Yellow",
-    "Petrol Blue",
-    "Olive Green",
-    "Mustard Yellow",
-    "Light Baby Pink",
-    "Lavender",
-    "Coral",
-    "Mint",
-    "Baby Blue",
-    "Off White"
-   ],
-   "defaultColour": "White"
+   "options": [
+    {
+     "name": "Colour",
+     "values": [
+      "White",
+      "Black",
+      "Navy Blue",
+      "Grey Melange",
+      "Bottle Green",
+      "Royal Blue",
+      "Red",
+      "Maroon",
+      "Purple",
+      "Golden Yellow",
+      "Petrol Blue",
+      "Olive Green",
+      "Mustard Yellow",
+      "Light Baby Pink",
+      "Lavender",
+      "Coral",
+      "Mint",
+      "Baby Blue",
+      "Off White"
+     ],
+     "default": "White"
+    },
+    {
+     "name": "Size",
+     "values": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+     ]
+    }
+   ]
   },
   {
    "category": "apparel",
@@ -2404,24 +2750,41 @@
     "trip"
    ],
    "updatedAt": "2026-12-04T13:07:32.272Z",
-   "colours": [
-    "White",
-    "Black",
-    "Navy Blue",
-    "Grey Melange",
-    "Bottle Green",
-    "Royal Blue",
-    "Red",
-    "Maroon",
-    "Olive Green",
-    "Mustard Yellow",
-    "Light Baby Pink",
-    "Lavender",
-    "Coral",
-    "Mint",
-    "Baby Blue"
-   ],
-   "defaultColour": "White"
+   "options": [
+    {
+     "name": "Colour",
+     "values": [
+      "White",
+      "Black",
+      "Navy Blue",
+      "Grey Melange",
+      "Bottle Green",
+      "Royal Blue",
+      "Red",
+      "Maroon",
+      "Olive Green",
+      "Mustard Yellow",
+      "Light Baby Pink",
+      "Lavender",
+      "Coral",
+      "Mint",
+      "Baby Blue"
+     ],
+     "default": "White"
+    },
+    {
+     "name": "Size",
+     "values": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+     ]
+    }
+   ]
   },
   {
    "category": "accessories",
@@ -2487,16 +2850,21 @@
     "wanderlust"
    ],
    "updatedAt": "2026-12-04T12:26:24.402Z",
-   "colours": [
-    "White",
-    "Black",
-    "Navy Blue",
-    "Bottle Green",
-    "Red",
-    "Maroon",
-    "Khaki"
-   ],
-   "defaultColour": "White"
+   "options": [
+    {
+     "name": "Colour",
+     "values": [
+      "White",
+      "Black",
+      "Navy Blue",
+      "Bottle Green",
+      "Red",
+      "Maroon",
+      "Khaki"
+     ],
+     "default": "White"
+    }
+   ]
   },
   {
    "category": "apparel",
@@ -2519,24 +2887,41 @@
     "vinyl"
    ],
    "updatedAt": "2026-12-04T13:07:32.837Z",
-   "colours": [
-    "White",
-    "Black",
-    "Navy Blue",
-    "Grey Melange",
-    "Bottle Green",
-    "Royal Blue",
-    "Red",
-    "Maroon",
-    "Olive Green",
-    "Mustard Yellow",
-    "Light Baby Pink",
-    "Lavender",
-    "Coral",
-    "Mint",
-    "Baby Blue"
-   ],
-   "defaultColour": "White"
+   "options": [
+    {
+     "name": "Colour",
+     "values": [
+      "White",
+      "Black",
+      "Navy Blue",
+      "Grey Melange",
+      "Bottle Green",
+      "Royal Blue",
+      "Red",
+      "Maroon",
+      "Olive Green",
+      "Mustard Yellow",
+      "Light Baby Pink",
+      "Lavender",
+      "Coral",
+      "Mint",
+      "Baby Blue"
+     ],
+     "default": "White"
+    },
+    {
+     "name": "Size",
+     "values": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+     ]
+    }
+   ]
   },
   {
    "category": "apparel",
@@ -2559,11 +2944,16 @@
     "sound"
    ],
    "updatedAt": "2026-12-04T13:07:33.390Z",
-   "colours": [
-    "Black",
-    "Red"
-   ],
-   "defaultColour": "Black"
+   "options": [
+    {
+     "name": "Colour",
+     "values": [
+      "Black",
+      "Red"
+     ],
+     "default": "Black"
+    }
+   ]
   },
   {
    "category": "cushions",
@@ -2636,11 +3026,16 @@
     "girl"
    ],
    "updatedAt": "2026-12-04T13:13:21.211Z",
-   "colours": [
-    "Black",
-    "Red"
-   ],
-   "defaultColour": "Black"
+   "options": [
+    {
+     "name": "Colour",
+     "values": [
+      "Black",
+      "Red"
+     ],
+     "default": "Black"
+    }
+   ]
   },
   {
    "category": "apparel",
@@ -2663,24 +3058,41 @@
     "moon"
    ],
    "updatedAt": "2026-12-04T13:07:33.928Z",
-   "colours": [
-    "White",
-    "Black",
-    "Navy Blue",
-    "Grey Melange",
-    "Bottle Green",
-    "Royal Blue",
-    "Red",
-    "Maroon",
-    "Olive Green",
-    "Mustard Yellow",
-    "Light Baby Pink",
-    "Lavender",
-    "Coral",
-    "Mint",
-    "Baby Blue"
-   ],
-   "defaultColour": "White"
+   "options": [
+    {
+     "name": "Colour",
+     "values": [
+      "White",
+      "Black",
+      "Navy Blue",
+      "Grey Melange",
+      "Bottle Green",
+      "Royal Blue",
+      "Red",
+      "Maroon",
+      "Olive Green",
+      "Mustard Yellow",
+      "Light Baby Pink",
+      "Lavender",
+      "Coral",
+      "Mint",
+      "Baby Blue"
+     ],
+     "default": "White"
+    },
+    {
+     "name": "Size",
+     "values": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+     ]
+    }
+   ]
   },
   {
    "category": "accessories",
@@ -2798,7 +3210,16 @@
     "planner",
     "planners"
    ],
-   "updatedAt": "2026-12-04T12:28:10.745Z"
+   "updatedAt": "2026-12-04T12:28:10.745Z",
+   "options": [
+    {
+     "name": "Type",
+     "values": [
+      "Ruled",
+      "Unruled"
+     ]
+    }
+   ]
   },
   {
    "category": "totes",
@@ -2820,16 +3241,21 @@
     "totes"
    ],
    "updatedAt": "2026-12-04T12:28:27.185Z",
-   "colours": [
-    "White",
-    "Black",
-    "Navy Blue",
-    "Bottle Green",
-    "Red",
-    "Maroon",
-    "Khaki"
-   ],
-   "defaultColour": "White"
+   "options": [
+    {
+     "name": "Colour",
+     "values": [
+      "White",
+      "Black",
+      "Navy Blue",
+      "Bottle Green",
+      "Red",
+      "Maroon",
+      "Khaki"
+     ],
+     "default": "White"
+    }
+   ]
   },
   {
    "category": "drinkware",
@@ -2945,7 +3371,16 @@
     "notebook",
     "planners"
    ],
-   "updatedAt": "2026-12-04T12:30:15.783Z"
+   "updatedAt": "2026-12-04T12:30:15.783Z",
+   "options": [
+    {
+     "name": "Type",
+     "values": [
+      "Ruled",
+      "Unruled"
+     ]
+    }
+   ]
   },
   {
    "category": "desk-mats",
@@ -3020,7 +3455,16 @@
     "planners",
     "sprint"
    ],
-   "updatedAt": "2026-12-04T12:30:48.490Z"
+   "updatedAt": "2026-12-04T12:30:48.490Z",
+   "options": [
+    {
+     "name": "Type",
+     "values": [
+      "Ruled",
+      "Unruled"
+     ]
+    }
+   ]
   },
   {
    "category": "accessories",
@@ -3160,16 +3604,32 @@
     "tee"
    ],
    "updatedAt": "2026-12-04T13:13:16.395Z",
-   "colours": [
-    "White",
-    "Black",
-    "Navy Blue",
-    "Grey Melange",
-    "Light Baby Pink",
-    "Lavender",
-    "Beige"
-   ],
-   "defaultColour": "White"
+   "options": [
+    {
+     "name": "Colour",
+     "values": [
+      "White",
+      "Black",
+      "Navy Blue",
+      "Grey Melange",
+      "Light Baby Pink",
+      "Lavender",
+      "Beige"
+     ],
+     "default": "White"
+    },
+    {
+     "name": "Size",
+     "values": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+     ]
+    }
+   ]
   },
   {
    "category": "cushions",
@@ -3225,28 +3685,44 @@
     "zelqio"
    ],
    "updatedAt": "2026-12-04T13:13:17.302Z",
-   "colours": [
-    "White",
-    "Black",
-    "Navy Blue",
-    "Grey Melange",
-    "Bottle Green",
-    "Royal Blue",
-    "Red",
-    "Maroon",
-    "Purple",
-    "Golden Yellow",
-    "Petrol Blue",
-    "Olive Green",
-    "Mustard Yellow",
-    "Light Baby Pink",
-    "Lavender",
-    "Coral",
-    "Mint",
-    "Baby Blue",
-    "Off White"
-   ],
-   "defaultColour": "White"
+   "options": [
+    {
+     "name": "Colour",
+     "values": [
+      "White",
+      "Black",
+      "Navy Blue",
+      "Grey Melange",
+      "Bottle Green",
+      "Royal Blue",
+      "Red",
+      "Maroon",
+      "Purple",
+      "Golden Yellow",
+      "Petrol Blue",
+      "Olive Green",
+      "Mustard Yellow",
+      "Light Baby Pink",
+      "Lavender",
+      "Coral",
+      "Mint",
+      "Baby Blue",
+      "Off White"
+     ],
+     "default": "White"
+    },
+    {
+     "name": "Size",
+     "values": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+     ]
+    }
+   ]
   },
   {
    "category": "apparel",
@@ -3272,21 +3748,38 @@
     "zelqio"
    ],
    "updatedAt": "2026-12-04T13:13:17.749Z",
-   "colours": [
-    "White",
-    "Black",
-    "Navy Blue",
-    "Grey Melange",
-    "Maroon",
-    "Olive Green",
-    "Mustard Yellow",
-    "Light Baby Pink",
-    "Lavender",
-    "Coral",
-    "Mint",
-    "Baby Blue"
-   ],
-   "defaultColour": "Black"
+   "options": [
+    {
+     "name": "Colour",
+     "values": [
+      "White",
+      "Black",
+      "Navy Blue",
+      "Grey Melange",
+      "Maroon",
+      "Olive Green",
+      "Mustard Yellow",
+      "Light Baby Pink",
+      "Lavender",
+      "Coral",
+      "Mint",
+      "Baby Blue"
+     ],
+     "default": "Black"
+    },
+    {
+     "name": "Size",
+     "values": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+     ]
+    }
+   ]
   },
   {
    "category": "accessories",
@@ -3342,7 +3835,16 @@
     "planners",
     "zelqio"
    ],
-   "updatedAt": "2026-12-04T13:13:18.814Z"
+   "updatedAt": "2026-12-04T13:13:18.814Z",
+   "options": [
+    {
+     "name": "Type",
+     "values": [
+      "Ruled",
+      "Unruled"
+     ]
+    }
+   ]
   },
   {
    "category": "drinkware",
@@ -3419,24 +3921,41 @@
     "zelqio"
    ],
    "updatedAt": "2026-12-04T13:13:20.184Z",
-   "colours": [
-    "White",
-    "Black",
-    "Navy Blue",
-    "Grey Melange",
-    "Bottle Green",
-    "Royal Blue",
-    "Red",
-    "Maroon",
-    "Olive Green",
-    "Mustard Yellow",
-    "Light Baby Pink",
-    "Lavender",
-    "Coral",
-    "Mint",
-    "Baby Blue"
-   ],
-   "defaultColour": "Black"
+   "options": [
+    {
+     "name": "Colour",
+     "values": [
+      "White",
+      "Black",
+      "Navy Blue",
+      "Grey Melange",
+      "Bottle Green",
+      "Royal Blue",
+      "Red",
+      "Maroon",
+      "Olive Green",
+      "Mustard Yellow",
+      "Light Baby Pink",
+      "Lavender",
+      "Coral",
+      "Mint",
+      "Baby Blue"
+     ],
+     "default": "Black"
+    },
+    {
+     "name": "Size",
+     "values": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+     ]
+    }
+   ]
   },
   {
    "category": "accessories",
@@ -3507,11 +4026,16 @@
     "rescue"
    ],
    "updatedAt": "2026-12-04T13:13:22.374Z",
-   "colours": [
-    "Black",
-    "Red"
-   ],
-   "defaultColour": "Black"
+   "options": [
+    {
+     "name": "Colour",
+     "values": [
+      "Black",
+      "Red"
+     ],
+     "default": "Black"
+    }
+   ]
   },
   {
    "category": "apparel",
@@ -3536,21 +4060,38 @@
     "woof"
    ],
    "updatedAt": "2026-12-04T13:13:22.817Z",
-   "colours": [
-    "White",
-    "Black",
-    "Navy Blue",
-    "Grey Melange",
-    "Maroon",
-    "Olive Green",
-    "Mustard Yellow",
-    "Light Baby Pink",
-    "Lavender",
-    "Coral",
-    "Mint",
-    "Baby Blue"
-   ],
-   "defaultColour": "Black"
+   "options": [
+    {
+     "name": "Colour",
+     "values": [
+      "White",
+      "Black",
+      "Navy Blue",
+      "Grey Melange",
+      "Maroon",
+      "Olive Green",
+      "Mustard Yellow",
+      "Light Baby Pink",
+      "Lavender",
+      "Coral",
+      "Mint",
+      "Baby Blue"
+     ],
+     "default": "Black"
+    },
+    {
+     "name": "Size",
+     "values": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+     ]
+    }
+   ]
   },
   {
    "category": "cushions",
@@ -3599,28 +4140,44 @@
     "tee"
    ],
    "updatedAt": "2026-12-04T13:13:23.877Z",
-   "colours": [
-    "White",
-    "Black",
-    "Navy Blue",
-    "Grey Melange",
-    "Bottle Green",
-    "Royal Blue",
-    "Red",
-    "Maroon",
-    "Purple",
-    "Golden Yellow",
-    "Petrol Blue",
-    "Olive Green",
-    "Mustard Yellow",
-    "Light Baby Pink",
-    "Lavender",
-    "Coral",
-    "Mint",
-    "Baby Blue",
-    "Off White"
-   ],
-   "defaultColour": "Black"
+   "options": [
+    {
+     "name": "Colour",
+     "values": [
+      "White",
+      "Black",
+      "Navy Blue",
+      "Grey Melange",
+      "Bottle Green",
+      "Royal Blue",
+      "Red",
+      "Maroon",
+      "Purple",
+      "Golden Yellow",
+      "Petrol Blue",
+      "Olive Green",
+      "Mustard Yellow",
+      "Light Baby Pink",
+      "Lavender",
+      "Coral",
+      "Mint",
+      "Baby Blue",
+      "Off White"
+     ],
+     "default": "Black"
+    },
+    {
+     "name": "Size",
+     "values": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+     ]
+    }
+   ]
   },
   {
    "category": "drinkware",
@@ -3696,11 +4253,16 @@
     "celestial"
    ],
    "updatedAt": "2026-12-04T13:13:25.730Z",
-   "colours": [
-    "Black",
-    "Red"
-   ],
-   "defaultColour": "Black"
+   "options": [
+    {
+     "name": "Colour",
+     "values": [
+      "Black",
+      "Red"
+     ],
+     "default": "Black"
+    }
+   ]
   },
   {
    "category": "desk-mats",
@@ -3804,28 +4366,44 @@
     "zelqio"
    ],
    "updatedAt": "2026-12-05T11:06:14.359Z",
-   "colours": [
-    "White",
-    "Black",
-    "Navy Blue",
-    "Grey Melange",
-    "Bottle Green",
-    "Royal Blue",
-    "Red",
-    "Maroon",
-    "Purple",
-    "Golden Yellow",
-    "Petrol Blue",
-    "Olive Green",
-    "Mustard Yellow",
-    "Light Baby Pink",
-    "Lavender",
-    "Coral",
-    "Mint",
-    "Baby Blue",
-    "Off White"
-   ],
-   "defaultColour": "White"
+   "options": [
+    {
+     "name": "Colour",
+     "values": [
+      "White",
+      "Black",
+      "Navy Blue",
+      "Grey Melange",
+      "Bottle Green",
+      "Royal Blue",
+      "Red",
+      "Maroon",
+      "Purple",
+      "Golden Yellow",
+      "Petrol Blue",
+      "Olive Green",
+      "Mustard Yellow",
+      "Light Baby Pink",
+      "Lavender",
+      "Coral",
+      "Mint",
+      "Baby Blue",
+      "Off White"
+     ],
+     "default": "White"
+    },
+    {
+     "name": "Size",
+     "values": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+     ]
+    }
+   ]
   },
   {
    "category": "accessories",
@@ -3886,28 +4464,44 @@
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-bengali-proverb-oversized-tee/size-chart-qikink-v2.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-bengali-proverb-oversized-tee/benefits.jpg"
    ],
-   "colours": [
-    "White",
-    "Black",
-    "Navy Blue",
-    "Grey Melange",
-    "Bottle Green",
-    "Royal Blue",
-    "Red",
-    "Maroon",
-    "Purple",
-    "Golden Yellow",
-    "Petrol Blue",
-    "Olive Green",
-    "Mustard Yellow",
-    "Light Baby Pink",
-    "Lavender",
-    "Coral",
-    "Mint",
-    "Baby Blue",
-    "Off White"
-   ],
-   "defaultColour": "White"
+   "options": [
+    {
+     "name": "Colour",
+     "values": [
+      "White",
+      "Black",
+      "Navy Blue",
+      "Grey Melange",
+      "Bottle Green",
+      "Royal Blue",
+      "Red",
+      "Maroon",
+      "Purple",
+      "Golden Yellow",
+      "Petrol Blue",
+      "Olive Green",
+      "Mustard Yellow",
+      "Light Baby Pink",
+      "Lavender",
+      "Coral",
+      "Mint",
+      "Baby Blue",
+      "Off White"
+     ],
+     "default": "White"
+    },
+    {
+     "name": "Size",
+     "values": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+     ]
+    }
+   ]
   },
   {
    "category": "apparel",
@@ -3936,21 +4530,38 @@
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-chai-club-trilingual-sweatshirt-chai/size-chart-qikink-uh26.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-chai-club-trilingual-sweatshirt-chai/benefits.jpg"
    ],
-   "colours": [
-    "White",
-    "Black",
-    "Navy Blue",
-    "Grey Melange",
-    "Maroon",
-    "Olive Green",
-    "Mustard Yellow",
-    "Light Baby Pink",
-    "Lavender",
-    "Coral",
-    "Mint",
-    "Baby Blue"
-   ],
-   "defaultColour": "White"
+   "options": [
+    {
+     "name": "Colour",
+     "values": [
+      "White",
+      "Black",
+      "Navy Blue",
+      "Grey Melange",
+      "Maroon",
+      "Olive Green",
+      "Mustard Yellow",
+      "Light Baby Pink",
+      "Lavender",
+      "Coral",
+      "Mint",
+      "Baby Blue"
+     ],
+     "default": "White"
+    },
+    {
+     "name": "Size",
+     "values": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+     ]
+    }
+   ]
   },
   {
    "category": "drinkware",
@@ -4005,11 +4616,16 @@
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/kitsune-cap/benefits.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/kitsune-cap/cap-spec-v1.jpg"
    ],
-   "colours": [
-    "Black",
-    "Red"
-   ],
-   "defaultColour": "Black"
+   "options": [
+    {
+     "name": "Colour",
+     "values": [
+      "Black",
+      "Red"
+     ],
+     "default": "Black"
+    }
+   ]
   },
   {
    "category": "cushions",
@@ -4218,16 +4834,21 @@
    "mrp": 769,
    "offerPrice": 654,
    "updatedAt": "2026-12-12T13:29:19.000Z",
-   "colours": [
-    "White",
-    "Black",
-    "Navy Blue",
-    "Bottle Green",
-    "Red",
-    "Maroon",
-    "Khaki"
-   ],
-   "defaultColour": "White"
+   "options": [
+    {
+     "name": "Colour",
+     "values": [
+      "White",
+      "Black",
+      "Navy Blue",
+      "Bottle Green",
+      "Red",
+      "Maroon",
+      "Khaki"
+     ],
+     "default": "White"
+    }
+   ]
   },
   {
    "id": "zelqio-class-11-12-accountancy-formulas-ratios-study-desk-mat-80-33-cm",
@@ -5173,17 +5794,29 @@
    "mrp": 539,
    "offerPrice": 458,
    "updatedAt": "2026-12-17T16:25:00.000Z",
-   "colours": [
-    "White",
-    "Black",
-    "Grey Melange",
-    "SkyBlue",
-    "Yellow",
-    "Royal Blue",
-    "Red",
-    "Orchid Blue"
-   ],
-   "defaultColour": "White"
+   "options": [
+    {
+     "name": "Colour",
+     "values": [
+      "White",
+      "Black",
+      "Grey Melange",
+      "SkyBlue",
+      "Yellow",
+      "Royal Blue",
+      "Red",
+      "Orchid Blue"
+     ],
+     "default": "White"
+    },
+    {
+     "name": "Size",
+     "values": [
+      "0-5 months",
+      "6-12 months"
+     ]
+    }
+   ]
   },
   {
    "category": "accessories",
@@ -5337,7 +5970,16 @@
     "quest",
     "the-design"
    ],
-   "updatedAt": "2026-12-17T17:20:25.695Z"
+   "updatedAt": "2026-12-17T17:20:25.695Z",
+   "options": [
+    {
+     "name": "Type",
+     "values": [
+      "Ruled",
+      "Unruled"
+     ]
+    }
+   ]
   },
   {
    "category": "planners",
@@ -5361,7 +6003,16 @@
     "planners",
     "the-line"
    ],
-   "updatedAt": "2026-12-17T17:22:10.278Z"
+   "updatedAt": "2026-12-17T17:22:10.278Z",
+   "options": [
+    {
+     "name": "Type",
+     "values": [
+      "Ruled",
+      "Unruled"
+     ]
+    }
+   ]
   },
   {
    "category": "planners",
@@ -5385,7 +6036,16 @@
     "planners",
     "the-design"
    ],
-   "updatedAt": "2026-12-17T17:25:16.479Z"
+   "updatedAt": "2026-12-17T17:25:16.479Z",
+   "options": [
+    {
+     "name": "Type",
+     "values": [
+      "Ruled",
+      "Unruled"
+     ]
+    }
+   ]
   },
   {
    "category": "planners",
@@ -5410,7 +6070,16 @@
     "syllabus",
     "the-line"
    ],
-   "updatedAt": "2026-12-17T17:25:17.337Z"
+   "updatedAt": "2026-12-17T17:25:17.337Z",
+   "options": [
+    {
+     "name": "Type",
+     "values": [
+      "Ruled",
+      "Unruled"
+     ]
+    }
+   ]
   },
   {
    "category": "planners",
@@ -5434,7 +6103,16 @@
     "the-design",
     "workout"
    ],
-   "updatedAt": "2026-12-17T17:25:17.908Z"
+   "updatedAt": "2026-12-17T17:25:17.908Z",
+   "options": [
+    {
+     "name": "Type",
+     "values": [
+      "Ruled",
+      "Unruled"
+     ]
+    }
+   ]
   },
   {
    "category": "planners",
@@ -5458,7 +6136,16 @@
     "the-design",
     "travel"
    ],
-   "updatedAt": "2026-12-17T17:25:18.573Z"
+   "updatedAt": "2026-12-17T17:25:18.573Z",
+   "options": [
+    {
+     "name": "Type",
+     "values": [
+      "Ruled",
+      "Unruled"
+     ]
+    }
+   ]
   },
   {
    "category": "planners",
@@ -5481,7 +6168,16 @@
     "planners",
     "the-line"
    ],
-   "updatedAt": "2026-12-17T17:25:19.179Z"
+   "updatedAt": "2026-12-17T17:25:19.179Z",
+   "options": [
+    {
+     "name": "Type",
+     "values": [
+      "Ruled",
+      "Unruled"
+     ]
+    }
+   ]
   },
   {
    "category": "planners",
@@ -5505,7 +6201,16 @@
     "vet",
     "visit"
    ],
-   "updatedAt": "2026-12-17T17:25:19.897Z"
+   "updatedAt": "2026-12-17T17:25:19.897Z",
+   "options": [
+    {
+     "name": "Type",
+     "values": [
+      "Ruled",
+      "Unruled"
+     ]
+    }
+   ]
   },
   {
    "category": "planners",
@@ -5529,7 +6234,16 @@
     "the-line",
     "wishes"
    ],
-   "updatedAt": "2026-12-17T17:25:20.431Z"
+   "updatedAt": "2026-12-17T17:25:20.431Z",
+   "options": [
+    {
+     "name": "Type",
+     "values": [
+      "Ruled",
+      "Unruled"
+     ]
+    }
+   ]
   },
   {
    "category": "wall-art",
@@ -6604,11 +7318,26 @@
     "zelqio"
    ],
    "updatedAt": "2026-12-17T18:12:40.369Z",
-   "colours": [
-    "White",
-    "Black"
-   ],
-   "defaultColour": "White"
+   "options": [
+    {
+     "name": "Colour",
+     "values": [
+      "White",
+      "Black"
+     ],
+     "default": "White"
+    },
+    {
+     "name": "Size",
+     "values": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+     ]
+    }
+   ]
   },
   {
    "category": "apparel",
@@ -6638,11 +7367,26 @@
     "zelqio"
    ],
    "updatedAt": "2026-12-17T18:12:41.099Z",
-   "colours": [
-    "White",
-    "Black"
-   ],
-   "defaultColour": "White"
+   "options": [
+    {
+     "name": "Colour",
+     "values": [
+      "White",
+      "Black"
+     ],
+     "default": "White"
+    },
+    {
+     "name": "Size",
+     "values": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+     ]
+    }
+   ]
   },
   {
    "category": "apparel",
@@ -6675,14 +7419,30 @@
     "zelqio"
    ],
    "updatedAt": "2026-12-17T18:12:41.725Z",
-   "colours": [
-    "Black",
-    "Navy Blue",
-    "Bottle Green",
-    "Maroon",
-    "Olive Green"
-   ],
-   "defaultColour": "Black"
+   "options": [
+    {
+     "name": "Colour",
+     "values": [
+      "Black",
+      "Navy Blue",
+      "Bottle Green",
+      "Maroon",
+      "Olive Green"
+     ],
+     "default": "Black"
+    },
+    {
+     "name": "Size",
+     "values": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+     ]
+    }
+   ]
   },
   {
    "category": "apparel",
@@ -6710,28 +7470,44 @@
     "zelqio"
    ],
    "updatedAt": "2026-12-17T18:12:42.311Z",
-   "colours": [
-    "White",
-    "Black",
-    "Navy Blue",
-    "Grey Melange",
-    "Bottle Green",
-    "Royal Blue",
-    "Red",
-    "Maroon",
-    "Purple",
-    "Golden Yellow",
-    "Petrol Blue",
-    "Olive Green",
-    "Mustard Yellow",
-    "Light Baby Pink",
-    "Lavender",
-    "Coral",
-    "Mint",
-    "Baby Blue",
-    "Off White"
-   ],
-   "defaultColour": "Black"
+   "options": [
+    {
+     "name": "Colour",
+     "values": [
+      "White",
+      "Black",
+      "Navy Blue",
+      "Grey Melange",
+      "Bottle Green",
+      "Royal Blue",
+      "Red",
+      "Maroon",
+      "Purple",
+      "Golden Yellow",
+      "Petrol Blue",
+      "Olive Green",
+      "Mustard Yellow",
+      "Light Baby Pink",
+      "Lavender",
+      "Coral",
+      "Mint",
+      "Baby Blue",
+      "Off White"
+     ],
+     "default": "Black"
+    },
+    {
+     "name": "Size",
+     "values": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+     ]
+    }
+   ]
   },
   {
    "category": "apparel",
@@ -6761,28 +7537,44 @@
     "zelqio"
    ],
    "updatedAt": "2026-12-17T18:12:42.853Z",
-   "colours": [
-    "White",
-    "Black",
-    "Navy Blue",
-    "Grey Melange",
-    "Bottle Green",
-    "Royal Blue",
-    "Red",
-    "Maroon",
-    "Purple",
-    "Golden Yellow",
-    "Petrol Blue",
-    "Olive Green",
-    "Mustard Yellow",
-    "Light Baby Pink",
-    "Lavender",
-    "Coral",
-    "Mint",
-    "Baby Blue",
-    "Off White"
-   ],
-   "defaultColour": "Black"
+   "options": [
+    {
+     "name": "Colour",
+     "values": [
+      "White",
+      "Black",
+      "Navy Blue",
+      "Grey Melange",
+      "Bottle Green",
+      "Royal Blue",
+      "Red",
+      "Maroon",
+      "Purple",
+      "Golden Yellow",
+      "Petrol Blue",
+      "Olive Green",
+      "Mustard Yellow",
+      "Light Baby Pink",
+      "Lavender",
+      "Coral",
+      "Mint",
+      "Baby Blue",
+      "Off White"
+     ],
+     "default": "Black"
+    },
+    {
+     "name": "Size",
+     "values": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+     ]
+    }
+   ]
   },
   {
    "category": "apparel",
@@ -6808,24 +7600,41 @@
     "zelqio"
    ],
    "updatedAt": "2026-12-17T18:12:43.372Z",
-   "colours": [
-    "White",
-    "Black",
-    "Navy Blue",
-    "Grey Melange",
-    "Bottle Green",
-    "Royal Blue",
-    "Red",
-    "Maroon",
-    "Olive Green",
-    "Mustard Yellow",
-    "Light Baby Pink",
-    "Lavender",
-    "Coral",
-    "Mint",
-    "Baby Blue"
-   ],
-   "defaultColour": "Black"
+   "options": [
+    {
+     "name": "Colour",
+     "values": [
+      "White",
+      "Black",
+      "Navy Blue",
+      "Grey Melange",
+      "Bottle Green",
+      "Royal Blue",
+      "Red",
+      "Maroon",
+      "Olive Green",
+      "Mustard Yellow",
+      "Light Baby Pink",
+      "Lavender",
+      "Coral",
+      "Mint",
+      "Baby Blue"
+     ],
+     "default": "Black"
+    },
+    {
+     "name": "Size",
+     "values": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+     ]
+    }
+   ]
   },
   {
    "category": "apparel",
@@ -6856,28 +7665,44 @@
     "zelqio"
    ],
    "updatedAt": "2026-12-17T18:12:43.890Z",
-   "colours": [
-    "White",
-    "Black",
-    "Navy Blue",
-    "Grey Melange",
-    "Bottle Green",
-    "Royal Blue",
-    "Red",
-    "Maroon",
-    "Purple",
-    "Golden Yellow",
-    "Petrol Blue",
-    "Olive Green",
-    "Mustard Yellow",
-    "Light Baby Pink",
-    "Lavender",
-    "Coral",
-    "Mint",
-    "Baby Blue",
-    "Off White"
-   ],
-   "defaultColour": "Black"
+   "options": [
+    {
+     "name": "Colour",
+     "values": [
+      "White",
+      "Black",
+      "Navy Blue",
+      "Grey Melange",
+      "Bottle Green",
+      "Royal Blue",
+      "Red",
+      "Maroon",
+      "Purple",
+      "Golden Yellow",
+      "Petrol Blue",
+      "Olive Green",
+      "Mustard Yellow",
+      "Light Baby Pink",
+      "Lavender",
+      "Coral",
+      "Mint",
+      "Baby Blue",
+      "Off White"
+     ],
+     "default": "Black"
+    },
+    {
+     "name": "Size",
+     "values": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+     ]
+    }
+   ]
   },
   {
    "category": "apparel",
@@ -6905,12 +7730,30 @@
     "zelqio"
    ],
    "updatedAt": "2026-12-17T18:12:44.336Z",
-   "colours": [
-    "White",
-    "Black",
-    "Off White"
-   ],
-   "defaultColour": "White"
+   "options": [
+    {
+     "name": "Colour",
+     "values": [
+      "White",
+      "Black",
+      "Off White"
+     ],
+     "default": "White"
+    },
+    {
+     "name": "Size",
+     "values": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL",
+      "4XL"
+     ]
+    }
+   ]
   },
   {
    "category": "apparel",
@@ -6943,28 +7786,44 @@
     "zelqio"
    ],
    "updatedAt": "2026-12-17T18:12:44.859Z",
-   "colours": [
-    "White",
-    "Black",
-    "Navy Blue",
-    "Grey Melange",
-    "Bottle Green",
-    "Royal Blue",
-    "Red",
-    "Maroon",
-    "Purple",
-    "Golden Yellow",
-    "Petrol Blue",
-    "Olive Green",
-    "Mustard Yellow",
-    "Light Baby Pink",
-    "Lavender",
-    "Coral",
-    "Mint",
-    "Baby Blue",
-    "Off White"
-   ],
-   "defaultColour": "White"
+   "options": [
+    {
+     "name": "Colour",
+     "values": [
+      "White",
+      "Black",
+      "Navy Blue",
+      "Grey Melange",
+      "Bottle Green",
+      "Royal Blue",
+      "Red",
+      "Maroon",
+      "Purple",
+      "Golden Yellow",
+      "Petrol Blue",
+      "Olive Green",
+      "Mustard Yellow",
+      "Light Baby Pink",
+      "Lavender",
+      "Coral",
+      "Mint",
+      "Baby Blue",
+      "Off White"
+     ],
+     "default": "White"
+    },
+    {
+     "name": "Size",
+     "values": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+     ]
+    }
+   ]
   },
   {
    "category": "apparel",
@@ -6991,24 +7850,41 @@
     "zelqio"
    ],
    "updatedAt": "2026-12-17T18:12:45.396Z",
-   "colours": [
-    "White",
-    "Black",
-    "Navy Blue",
-    "Grey Melange",
-    "Bottle Green",
-    "Royal Blue",
-    "Red",
-    "Maroon",
-    "Olive Green",
-    "Mustard Yellow",
-    "Light Baby Pink",
-    "Lavender",
-    "Coral",
-    "Mint",
-    "Baby Blue"
-   ],
-   "defaultColour": "Black"
+   "options": [
+    {
+     "name": "Colour",
+     "values": [
+      "White",
+      "Black",
+      "Navy Blue",
+      "Grey Melange",
+      "Bottle Green",
+      "Royal Blue",
+      "Red",
+      "Maroon",
+      "Olive Green",
+      "Mustard Yellow",
+      "Light Baby Pink",
+      "Lavender",
+      "Coral",
+      "Mint",
+      "Baby Blue"
+     ],
+     "default": "Black"
+    },
+    {
+     "name": "Size",
+     "values": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+     ]
+    }
+   ]
   },
   {
    "category": "apparel",
@@ -7039,28 +7915,44 @@
     "zelqio"
    ],
    "updatedAt": "2026-12-17T18:12:45.813Z",
-   "colours": [
-    "White",
-    "Black",
-    "Navy Blue",
-    "Grey Melange",
-    "Bottle Green",
-    "Royal Blue",
-    "Red",
-    "Maroon",
-    "Purple",
-    "Golden Yellow",
-    "Petrol Blue",
-    "Olive Green",
-    "Mustard Yellow",
-    "Light Baby Pink",
-    "Lavender",
-    "Coral",
-    "Mint",
-    "Baby Blue",
-    "Off White"
-   ],
-   "defaultColour": "Black"
+   "options": [
+    {
+     "name": "Colour",
+     "values": [
+      "White",
+      "Black",
+      "Navy Blue",
+      "Grey Melange",
+      "Bottle Green",
+      "Royal Blue",
+      "Red",
+      "Maroon",
+      "Purple",
+      "Golden Yellow",
+      "Petrol Blue",
+      "Olive Green",
+      "Mustard Yellow",
+      "Light Baby Pink",
+      "Lavender",
+      "Coral",
+      "Mint",
+      "Baby Blue",
+      "Off White"
+     ],
+     "default": "Black"
+    },
+    {
+     "name": "Size",
+     "values": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+     ]
+    }
+   ]
   },
   {
    "category": "apparel",
@@ -7088,21 +7980,38 @@
     "zelqio"
    ],
    "updatedAt": "2026-12-17T18:12:46.377Z",
-   "colours": [
-    "White",
-    "Black",
-    "Navy Blue",
-    "Grey Melange",
-    "Maroon",
-    "Olive Green",
-    "Mustard Yellow",
-    "Light Baby Pink",
-    "Lavender",
-    "Coral",
-    "Mint",
-    "Baby Blue"
-   ],
-   "defaultColour": "Black"
+   "options": [
+    {
+     "name": "Colour",
+     "values": [
+      "White",
+      "Black",
+      "Navy Blue",
+      "Grey Melange",
+      "Maroon",
+      "Olive Green",
+      "Mustard Yellow",
+      "Light Baby Pink",
+      "Lavender",
+      "Coral",
+      "Mint",
+      "Baby Blue"
+     ],
+     "default": "Black"
+    },
+    {
+     "name": "Size",
+     "values": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+     ]
+    }
+   ]
   },
   {
    "category": "apparel",
@@ -7132,21 +8041,38 @@
     "zelqio"
    ],
    "updatedAt": "2026-12-17T18:12:46.801Z",
-   "colours": [
-    "White",
-    "Black",
-    "Navy Blue",
-    "Grey Melange",
-    "Maroon",
-    "Olive Green",
-    "Mustard Yellow",
-    "Light Baby Pink",
-    "Lavender",
-    "Coral",
-    "Mint",
-    "Baby Blue"
-   ],
-   "defaultColour": "Black"
+   "options": [
+    {
+     "name": "Colour",
+     "values": [
+      "White",
+      "Black",
+      "Navy Blue",
+      "Grey Melange",
+      "Maroon",
+      "Olive Green",
+      "Mustard Yellow",
+      "Light Baby Pink",
+      "Lavender",
+      "Coral",
+      "Mint",
+      "Baby Blue"
+     ],
+     "default": "Black"
+    },
+    {
+     "name": "Size",
+     "values": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+     ]
+    }
+   ]
   },
   {
    "category": "apparel",
@@ -7177,7 +8103,20 @@
     "tee",
     "zelqio"
    ],
-   "updatedAt": "2026-12-17T18:12:47.225Z"
+   "updatedAt": "2026-12-17T18:12:47.225Z",
+   "options": [
+    {
+     "name": "Size",
+     "values": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+     ]
+    }
+   ]
   },
   {
    "category": "apparel",
@@ -7207,12 +8146,30 @@
     "zelqio"
    ],
    "updatedAt": "2026-12-17T18:12:47.756Z",
-   "colours": [
-    "White",
-    "Black",
-    "Off White"
-   ],
-   "defaultColour": "White"
+   "options": [
+    {
+     "name": "Colour",
+     "values": [
+      "White",
+      "Black",
+      "Off White"
+     ],
+     "default": "White"
+    },
+    {
+     "name": "Size",
+     "values": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL",
+      "4XL"
+     ]
+    }
+   ]
   },
   {
    "category": "apparel",
@@ -7244,28 +8201,44 @@
     "zelqio"
    ],
    "updatedAt": "2026-12-17T18:12:48.194Z",
-   "colours": [
-    "White",
-    "Black",
-    "Navy Blue",
-    "Grey Melange",
-    "Bottle Green",
-    "Royal Blue",
-    "Red",
-    "Maroon",
-    "Purple",
-    "Golden Yellow",
-    "Petrol Blue",
-    "Olive Green",
-    "Mustard Yellow",
-    "Light Baby Pink",
-    "Lavender",
-    "Coral",
-    "Mint",
-    "Baby Blue",
-    "Off White"
-   ],
-   "defaultColour": "Black"
+   "options": [
+    {
+     "name": "Colour",
+     "values": [
+      "White",
+      "Black",
+      "Navy Blue",
+      "Grey Melange",
+      "Bottle Green",
+      "Royal Blue",
+      "Red",
+      "Maroon",
+      "Purple",
+      "Golden Yellow",
+      "Petrol Blue",
+      "Olive Green",
+      "Mustard Yellow",
+      "Light Baby Pink",
+      "Lavender",
+      "Coral",
+      "Mint",
+      "Baby Blue",
+      "Off White"
+     ],
+     "default": "Black"
+    },
+    {
+     "name": "Size",
+     "values": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+     ]
+    }
+   ]
   },
   {
    "category": "apparel",
@@ -7296,28 +8269,44 @@
     "zelqio"
    ],
    "updatedAt": "2026-12-17T18:12:48.623Z",
-   "colours": [
-    "White",
-    "Black",
-    "Navy Blue",
-    "Grey Melange",
-    "Bottle Green",
-    "Royal Blue",
-    "Red",
-    "Maroon",
-    "Purple",
-    "Golden Yellow",
-    "Petrol Blue",
-    "Olive Green",
-    "Mustard Yellow",
-    "Light Baby Pink",
-    "Lavender",
-    "Coral",
-    "Mint",
-    "Baby Blue",
-    "Off White"
-   ],
-   "defaultColour": "White"
+   "options": [
+    {
+     "name": "Colour",
+     "values": [
+      "White",
+      "Black",
+      "Navy Blue",
+      "Grey Melange",
+      "Bottle Green",
+      "Royal Blue",
+      "Red",
+      "Maroon",
+      "Purple",
+      "Golden Yellow",
+      "Petrol Blue",
+      "Olive Green",
+      "Mustard Yellow",
+      "Light Baby Pink",
+      "Lavender",
+      "Coral",
+      "Mint",
+      "Baby Blue",
+      "Off White"
+     ],
+     "default": "White"
+    },
+    {
+     "name": "Size",
+     "values": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+     ]
+    }
+   ]
   },
   {
    "category": "apparel",
@@ -7344,28 +8333,44 @@
     "the-line"
    ],
    "updatedAt": "2026-12-17T18:18:09.854Z",
-   "colours": [
-    "White",
-    "Black",
-    "Navy Blue",
-    "Grey Melange",
-    "Bottle Green",
-    "Royal Blue",
-    "Red",
-    "Maroon",
-    "Purple",
-    "Golden Yellow",
-    "Petrol Blue",
-    "Olive Green",
-    "Mustard Yellow",
-    "Light Baby Pink",
-    "Lavender",
-    "Coral",
-    "Mint",
-    "Baby Blue",
-    "Off White"
-   ],
-   "defaultColour": "Black"
+   "options": [
+    {
+     "name": "Colour",
+     "values": [
+      "White",
+      "Black",
+      "Navy Blue",
+      "Grey Melange",
+      "Bottle Green",
+      "Royal Blue",
+      "Red",
+      "Maroon",
+      "Purple",
+      "Golden Yellow",
+      "Petrol Blue",
+      "Olive Green",
+      "Mustard Yellow",
+      "Light Baby Pink",
+      "Lavender",
+      "Coral",
+      "Mint",
+      "Baby Blue",
+      "Off White"
+     ],
+     "default": "Black"
+    },
+    {
+     "name": "Size",
+     "values": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+     ]
+    }
+   ]
   },
   {
    "category": "apparel",
@@ -7393,28 +8398,44 @@
     "the-design"
    ],
    "updatedAt": "2026-12-17T18:18:10.309Z",
-   "colours": [
-    "White",
-    "Black",
-    "Navy Blue",
-    "Grey Melange",
-    "Bottle Green",
-    "Royal Blue",
-    "Red",
-    "Maroon",
-    "Purple",
-    "Golden Yellow",
-    "Petrol Blue",
-    "Olive Green",
-    "Mustard Yellow",
-    "Light Baby Pink",
-    "Lavender",
-    "Coral",
-    "Mint",
-    "Baby Blue",
-    "Off White"
-   ],
-   "defaultColour": "Black"
+   "options": [
+    {
+     "name": "Colour",
+     "values": [
+      "White",
+      "Black",
+      "Navy Blue",
+      "Grey Melange",
+      "Bottle Green",
+      "Royal Blue",
+      "Red",
+      "Maroon",
+      "Purple",
+      "Golden Yellow",
+      "Petrol Blue",
+      "Olive Green",
+      "Mustard Yellow",
+      "Light Baby Pink",
+      "Lavender",
+      "Coral",
+      "Mint",
+      "Baby Blue",
+      "Off White"
+     ],
+     "default": "Black"
+    },
+    {
+     "name": "Size",
+     "values": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+     ]
+    }
+   ]
   },
   {
    "category": "apparel",
@@ -7438,11 +8459,16 @@
     "the-line"
    ],
    "updatedAt": "2026-12-17T18:18:10.751Z",
-   "colours": [
-    "Black",
-    "Red"
-   ],
-   "defaultColour": "Black"
+   "options": [
+    {
+     "name": "Colour",
+     "values": [
+      "Black",
+      "Red"
+     ],
+     "default": "Black"
+    }
+   ]
   },
   {
    "category": "apparel",
@@ -7465,24 +8491,41 @@
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/clutch-mode-on-hoodie/size-chart-uh24-v1.jpg"
    ],
    "updatedAt": "2026-12-17T18:36:23.000Z",
-   "colours": [
-    "White",
-    "Black",
-    "Navy Blue",
-    "Grey Melange",
-    "Bottle Green",
-    "Royal Blue",
-    "Red",
-    "Maroon",
-    "Olive Green",
-    "Mustard Yellow",
-    "Light Baby Pink",
-    "Lavender",
-    "Coral",
-    "Mint",
-    "Baby Blue"
-   ],
-   "defaultColour": "Black"
+   "options": [
+    {
+     "name": "Colour",
+     "values": [
+      "White",
+      "Black",
+      "Navy Blue",
+      "Grey Melange",
+      "Bottle Green",
+      "Royal Blue",
+      "Red",
+      "Maroon",
+      "Olive Green",
+      "Mustard Yellow",
+      "Light Baby Pink",
+      "Lavender",
+      "Coral",
+      "Mint",
+      "Baby Blue"
+     ],
+     "default": "Black"
+    },
+    {
+     "name": "Size",
+     "values": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+     ]
+    }
+   ]
   },
   {
    "category": "apparel",
@@ -7509,28 +8552,44 @@
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/ping-is-my-personality-tee/gz02-15-7-artwork.jpg"
    ],
    "updatedAt": "2026-12-17T18:36:23.000Z",
-   "colours": [
-    "White",
-    "Black",
-    "Navy Blue",
-    "Grey Melange",
-    "Bottle Green",
-    "Royal Blue",
-    "Red",
-    "Maroon",
-    "Purple",
-    "Golden Yellow",
-    "Petrol Blue",
-    "Olive Green",
-    "Mustard Yellow",
-    "Light Baby Pink",
-    "Lavender",
-    "Coral",
-    "Mint",
-    "Baby Blue",
-    "Off White"
-   ],
-   "defaultColour": "Black"
+   "options": [
+    {
+     "name": "Colour",
+     "values": [
+      "White",
+      "Black",
+      "Navy Blue",
+      "Grey Melange",
+      "Bottle Green",
+      "Royal Blue",
+      "Red",
+      "Maroon",
+      "Purple",
+      "Golden Yellow",
+      "Petrol Blue",
+      "Olive Green",
+      "Mustard Yellow",
+      "Light Baby Pink",
+      "Lavender",
+      "Coral",
+      "Mint",
+      "Baby Blue",
+      "Off White"
+     ],
+     "default": "Black"
+    },
+    {
+     "name": "Size",
+     "values": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+     ]
+    }
+   ]
   },
   {
    "category": "apparel",
@@ -7558,28 +8617,44 @@
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/last-over-nerves-tee/gz03-01-7-artwork.jpg"
    ],
    "updatedAt": "2026-12-17T18:36:23.000Z",
-   "colours": [
-    "White",
-    "Black",
-    "Navy Blue",
-    "Grey Melange",
-    "Bottle Green",
-    "Royal Blue",
-    "Red",
-    "Maroon",
-    "Purple",
-    "Golden Yellow",
-    "Petrol Blue",
-    "Olive Green",
-    "Mustard Yellow",
-    "Light Baby Pink",
-    "Lavender",
-    "Coral",
-    "Mint",
-    "Baby Blue",
-    "Off White"
-   ],
-   "defaultColour": "Black"
+   "options": [
+    {
+     "name": "Colour",
+     "values": [
+      "White",
+      "Black",
+      "Navy Blue",
+      "Grey Melange",
+      "Bottle Green",
+      "Royal Blue",
+      "Red",
+      "Maroon",
+      "Purple",
+      "Golden Yellow",
+      "Petrol Blue",
+      "Olive Green",
+      "Mustard Yellow",
+      "Light Baby Pink",
+      "Lavender",
+      "Coral",
+      "Mint",
+      "Baby Blue",
+      "Off White"
+     ],
+     "default": "Black"
+    },
+    {
+     "name": "Size",
+     "values": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+     ]
+    }
+   ]
   },
   {
    "category": "apparel",
@@ -7603,11 +8678,16 @@
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/six-cap/cap-spec-v1.jpg"
    ],
    "updatedAt": "2026-12-17T18:38:22.000Z",
-   "colours": [
-    "Black",
-    "Red"
-   ],
-   "defaultColour": "Black"
+   "options": [
+    {
+     "name": "Colour",
+     "values": [
+      "Black",
+      "Red"
+     ],
+     "default": "Black"
+    }
+   ]
   },
   {
    "category": "apparel",
@@ -7630,24 +8710,41 @@
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/floodlight-nights-hoodie/size-chart-uh24-v1.jpg"
    ],
    "updatedAt": "2026-12-17T18:38:22.000Z",
-   "colours": [
-    "White",
-    "Black",
-    "Navy Blue",
-    "Grey Melange",
-    "Bottle Green",
-    "Royal Blue",
-    "Red",
-    "Maroon",
-    "Olive Green",
-    "Mustard Yellow",
-    "Light Baby Pink",
-    "Lavender",
-    "Coral",
-    "Mint",
-    "Baby Blue"
-   ],
-   "defaultColour": "Black"
+   "options": [
+    {
+     "name": "Colour",
+     "values": [
+      "White",
+      "Black",
+      "Navy Blue",
+      "Grey Melange",
+      "Bottle Green",
+      "Royal Blue",
+      "Red",
+      "Maroon",
+      "Olive Green",
+      "Mustard Yellow",
+      "Light Baby Pink",
+      "Lavender",
+      "Coral",
+      "Mint",
+      "Baby Blue"
+     ],
+     "default": "Black"
+    },
+    {
+     "name": "Size",
+     "values": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+     ]
+    }
+   ]
   },
   {
    "category": "apparel",
@@ -7674,28 +8771,44 @@
     "the-line"
    ],
    "updatedAt": "2026-12-17T18:18:13.508Z",
-   "colours": [
-    "White",
-    "Black",
-    "Navy Blue",
-    "Grey Melange",
-    "Bottle Green",
-    "Royal Blue",
-    "Red",
-    "Maroon",
-    "Purple",
-    "Golden Yellow",
-    "Petrol Blue",
-    "Olive Green",
-    "Mustard Yellow",
-    "Light Baby Pink",
-    "Lavender",
-    "Coral",
-    "Mint",
-    "Baby Blue",
-    "Off White"
-   ],
-   "defaultColour": "Black"
+   "options": [
+    {
+     "name": "Colour",
+     "values": [
+      "White",
+      "Black",
+      "Navy Blue",
+      "Grey Melange",
+      "Bottle Green",
+      "Royal Blue",
+      "Red",
+      "Maroon",
+      "Purple",
+      "Golden Yellow",
+      "Petrol Blue",
+      "Olive Green",
+      "Mustard Yellow",
+      "Light Baby Pink",
+      "Lavender",
+      "Coral",
+      "Mint",
+      "Baby Blue",
+      "Off White"
+     ],
+     "default": "Black"
+    },
+    {
+     "name": "Size",
+     "values": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+     ]
+    }
+   ]
   },
   {
    "category": "apparel",
@@ -7722,28 +8835,44 @@
     "the-line"
    ],
    "updatedAt": "2026-12-17T18:18:14.036Z",
-   "colours": [
-    "White",
-    "Black",
-    "Navy Blue",
-    "Grey Melange",
-    "Bottle Green",
-    "Royal Blue",
-    "Red",
-    "Maroon",
-    "Purple",
-    "Golden Yellow",
-    "Petrol Blue",
-    "Olive Green",
-    "Mustard Yellow",
-    "Light Baby Pink",
-    "Lavender",
-    "Coral",
-    "Mint",
-    "Baby Blue",
-    "Off White"
-   ],
-   "defaultColour": "Black"
+   "options": [
+    {
+     "name": "Colour",
+     "values": [
+      "White",
+      "Black",
+      "Navy Blue",
+      "Grey Melange",
+      "Bottle Green",
+      "Royal Blue",
+      "Red",
+      "Maroon",
+      "Purple",
+      "Golden Yellow",
+      "Petrol Blue",
+      "Olive Green",
+      "Mustard Yellow",
+      "Light Baby Pink",
+      "Lavender",
+      "Coral",
+      "Mint",
+      "Baby Blue",
+      "Off White"
+     ],
+     "default": "Black"
+    },
+    {
+     "name": "Size",
+     "values": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+     ]
+    }
+   ]
   },
   {
    "category": "apparel",
@@ -7771,28 +8900,44 @@
     "theek"
    ],
    "updatedAt": "2026-12-17T18:18:14.488Z",
-   "colours": [
-    "White",
-    "Black",
-    "Navy Blue",
-    "Grey Melange",
-    "Bottle Green",
-    "Royal Blue",
-    "Red",
-    "Maroon",
-    "Purple",
-    "Golden Yellow",
-    "Petrol Blue",
-    "Olive Green",
-    "Mustard Yellow",
-    "Light Baby Pink",
-    "Lavender",
-    "Coral",
-    "Mint",
-    "Baby Blue",
-    "Off White"
-   ],
-   "defaultColour": "Black"
+   "options": [
+    {
+     "name": "Colour",
+     "values": [
+      "White",
+      "Black",
+      "Navy Blue",
+      "Grey Melange",
+      "Bottle Green",
+      "Royal Blue",
+      "Red",
+      "Maroon",
+      "Purple",
+      "Golden Yellow",
+      "Petrol Blue",
+      "Olive Green",
+      "Mustard Yellow",
+      "Light Baby Pink",
+      "Lavender",
+      "Coral",
+      "Mint",
+      "Baby Blue",
+      "Off White"
+     ],
+     "default": "Black"
+    },
+    {
+     "name": "Size",
+     "values": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+     ]
+    }
+   ]
   },
   {
    "category": "apparel",
@@ -7815,24 +8960,41 @@
     "the-line"
    ],
    "updatedAt": "2026-12-17T18:18:15.000Z",
-   "colours": [
-    "White",
-    "Black",
-    "Navy Blue",
-    "Grey Melange",
-    "Bottle Green",
-    "Royal Blue",
-    "Red",
-    "Maroon",
-    "Olive Green",
-    "Mustard Yellow",
-    "Light Baby Pink",
-    "Lavender",
-    "Coral",
-    "Mint",
-    "Baby Blue"
-   ],
-   "defaultColour": "Black"
+   "options": [
+    {
+     "name": "Colour",
+     "values": [
+      "White",
+      "Black",
+      "Navy Blue",
+      "Grey Melange",
+      "Bottle Green",
+      "Royal Blue",
+      "Red",
+      "Maroon",
+      "Olive Green",
+      "Mustard Yellow",
+      "Light Baby Pink",
+      "Lavender",
+      "Coral",
+      "Mint",
+      "Baby Blue"
+     ],
+     "default": "Black"
+    },
+    {
+     "name": "Size",
+     "values": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+     ]
+    }
+   ]
   },
   {
    "category": "apparel",
@@ -7857,11 +9019,16 @@
     "the-line"
    ],
    "updatedAt": "2026-12-17T18:18:15.425Z",
-   "colours": [
-    "Black",
-    "Red"
-   ],
-   "defaultColour": "Black"
+   "options": [
+    {
+     "name": "Colour",
+     "values": [
+      "Black",
+      "Red"
+     ],
+     "default": "Black"
+    }
+   ]
   },
   {
    "category": "apparel",
@@ -7888,21 +9055,38 @@
     "zelqio"
    ],
    "updatedAt": "2026-12-17T18:18:16.692Z",
-   "colours": [
-    "White",
-    "Black",
-    "Navy Blue",
-    "Grey Melange",
-    "Maroon",
-    "Olive Green",
-    "Mustard Yellow",
-    "Light Baby Pink",
-    "Lavender",
-    "Coral",
-    "Mint",
-    "Baby Blue"
-   ],
-   "defaultColour": "Black"
+   "options": [
+    {
+     "name": "Colour",
+     "values": [
+      "White",
+      "Black",
+      "Navy Blue",
+      "Grey Melange",
+      "Maroon",
+      "Olive Green",
+      "Mustard Yellow",
+      "Light Baby Pink",
+      "Lavender",
+      "Coral",
+      "Mint",
+      "Baby Blue"
+     ],
+     "default": "Black"
+    },
+    {
+     "name": "Size",
+     "values": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+     ]
+    }
+   ]
   },
   {
    "category": "apparel",
@@ -7931,28 +9115,44 @@
     "zelqio"
    ],
    "updatedAt": "2026-12-18T00:35:26.591Z",
-   "colours": [
-    "White",
-    "Black",
-    "Navy Blue",
-    "Grey Melange",
-    "Bottle Green",
-    "Royal Blue",
-    "Red",
-    "Maroon",
-    "Purple",
-    "Golden Yellow",
-    "Petrol Blue",
-    "Olive Green",
-    "Mustard Yellow",
-    "Light Baby Pink",
-    "Lavender",
-    "Coral",
-    "Mint",
-    "Baby Blue",
-    "Off White"
-   ],
-   "defaultColour": "White"
+   "options": [
+    {
+     "name": "Colour",
+     "values": [
+      "White",
+      "Black",
+      "Navy Blue",
+      "Grey Melange",
+      "Bottle Green",
+      "Royal Blue",
+      "Red",
+      "Maroon",
+      "Purple",
+      "Golden Yellow",
+      "Petrol Blue",
+      "Olive Green",
+      "Mustard Yellow",
+      "Light Baby Pink",
+      "Lavender",
+      "Coral",
+      "Mint",
+      "Baby Blue",
+      "Off White"
+     ],
+     "default": "White"
+    },
+    {
+     "name": "Size",
+     "values": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+     ]
+    }
+   ]
   },
   {
    "category": "apparel",
@@ -7979,24 +9179,41 @@
     "zelqio"
    ],
    "updatedAt": "2026-12-18T00:35:27.004Z",
-   "colours": [
-    "White",
-    "Black",
-    "Navy Blue",
-    "Grey Melange",
-    "Bottle Green",
-    "Royal Blue",
-    "Red",
-    "Maroon",
-    "Olive Green",
-    "Mustard Yellow",
-    "Light Baby Pink",
-    "Lavender",
-    "Coral",
-    "Mint",
-    "Baby Blue"
-   ],
-   "defaultColour": "Black"
+   "options": [
+    {
+     "name": "Colour",
+     "values": [
+      "White",
+      "Black",
+      "Navy Blue",
+      "Grey Melange",
+      "Bottle Green",
+      "Royal Blue",
+      "Red",
+      "Maroon",
+      "Olive Green",
+      "Mustard Yellow",
+      "Light Baby Pink",
+      "Lavender",
+      "Coral",
+      "Mint",
+      "Baby Blue"
+     ],
+     "default": "Black"
+    },
+    {
+     "name": "Size",
+     "values": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+     ]
+    }
+   ]
   },
   {
    "category": "apparel",
@@ -8024,28 +9241,44 @@
     "the-line"
    ],
    "updatedAt": "2026-12-18T00:43:27.132Z",
-   "colours": [
-    "White",
-    "Black",
-    "Navy Blue",
-    "Grey Melange",
-    "Bottle Green",
-    "Royal Blue",
-    "Red",
-    "Maroon",
-    "Purple",
-    "Golden Yellow",
-    "Petrol Blue",
-    "Olive Green",
-    "Mustard Yellow",
-    "Light Baby Pink",
-    "Lavender",
-    "Coral",
-    "Mint",
-    "Baby Blue",
-    "Off White"
-   ],
-   "defaultColour": "Black"
+   "options": [
+    {
+     "name": "Colour",
+     "values": [
+      "White",
+      "Black",
+      "Navy Blue",
+      "Grey Melange",
+      "Bottle Green",
+      "Royal Blue",
+      "Red",
+      "Maroon",
+      "Purple",
+      "Golden Yellow",
+      "Petrol Blue",
+      "Olive Green",
+      "Mustard Yellow",
+      "Light Baby Pink",
+      "Lavender",
+      "Coral",
+      "Mint",
+      "Baby Blue",
+      "Off White"
+     ],
+     "default": "Black"
+    },
+    {
+     "name": "Size",
+     "values": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+     ]
+    }
+   ]
   },
   {
    "category": "apparel",
@@ -8072,28 +9305,44 @@
     "the-line"
    ],
    "updatedAt": "2026-12-18T00:43:27.651Z",
-   "colours": [
-    "White",
-    "Black",
-    "Navy Blue",
-    "Grey Melange",
-    "Bottle Green",
-    "Royal Blue",
-    "Red",
-    "Maroon",
-    "Purple",
-    "Golden Yellow",
-    "Petrol Blue",
-    "Olive Green",
-    "Mustard Yellow",
-    "Light Baby Pink",
-    "Lavender",
-    "Coral",
-    "Mint",
-    "Baby Blue",
-    "Off White"
-   ],
-   "defaultColour": "Black"
+   "options": [
+    {
+     "name": "Colour",
+     "values": [
+      "White",
+      "Black",
+      "Navy Blue",
+      "Grey Melange",
+      "Bottle Green",
+      "Royal Blue",
+      "Red",
+      "Maroon",
+      "Purple",
+      "Golden Yellow",
+      "Petrol Blue",
+      "Olive Green",
+      "Mustard Yellow",
+      "Light Baby Pink",
+      "Lavender",
+      "Coral",
+      "Mint",
+      "Baby Blue",
+      "Off White"
+     ],
+     "default": "Black"
+    },
+    {
+     "name": "Size",
+     "values": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+     ]
+    }
+   ]
   },
   {
    "category": "apparel",
@@ -8116,24 +9365,41 @@
     "the-line"
    ],
    "updatedAt": "2026-12-18T00:43:28.153Z",
-   "colours": [
-    "White",
-    "Black",
-    "Navy Blue",
-    "Grey Melange",
-    "Bottle Green",
-    "Royal Blue",
-    "Red",
-    "Maroon",
-    "Olive Green",
-    "Mustard Yellow",
-    "Light Baby Pink",
-    "Lavender",
-    "Coral",
-    "Mint",
-    "Baby Blue"
-   ],
-   "defaultColour": "Black"
+   "options": [
+    {
+     "name": "Colour",
+     "values": [
+      "White",
+      "Black",
+      "Navy Blue",
+      "Grey Melange",
+      "Bottle Green",
+      "Royal Blue",
+      "Red",
+      "Maroon",
+      "Olive Green",
+      "Mustard Yellow",
+      "Light Baby Pink",
+      "Lavender",
+      "Coral",
+      "Mint",
+      "Baby Blue"
+     ],
+     "default": "Black"
+    },
+    {
+     "name": "Size",
+     "values": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+     ]
+    }
+   ]
   },
   {
    "category": "apparel",
@@ -8161,28 +9427,44 @@
     "today"
    ],
    "updatedAt": "2026-12-18T02:54:04.842Z",
-   "colours": [
-    "White",
-    "Black",
-    "Navy Blue",
-    "Grey Melange",
-    "Bottle Green",
-    "Royal Blue",
-    "Red",
-    "Maroon",
-    "Purple",
-    "Golden Yellow",
-    "Petrol Blue",
-    "Olive Green",
-    "Mustard Yellow",
-    "Light Baby Pink",
-    "Lavender",
-    "Coral",
-    "Mint",
-    "Baby Blue",
-    "Off White"
-   ],
-   "defaultColour": "Black"
+   "options": [
+    {
+     "name": "Colour",
+     "values": [
+      "White",
+      "Black",
+      "Navy Blue",
+      "Grey Melange",
+      "Bottle Green",
+      "Royal Blue",
+      "Red",
+      "Maroon",
+      "Purple",
+      "Golden Yellow",
+      "Petrol Blue",
+      "Olive Green",
+      "Mustard Yellow",
+      "Light Baby Pink",
+      "Lavender",
+      "Coral",
+      "Mint",
+      "Baby Blue",
+      "Off White"
+     ],
+     "default": "Black"
+    },
+    {
+     "name": "Size",
+     "values": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+     ]
+    }
+   ]
   },
   {
    "category": "apparel",
@@ -8209,21 +9491,38 @@
     "zelqio"
    ],
    "updatedAt": "2026-12-18T02:54:03.915Z",
-   "colours": [
-    "White",
-    "Black",
-    "Navy Blue",
-    "Grey Melange",
-    "Maroon",
-    "Olive Green",
-    "Mustard Yellow",
-    "Light Baby Pink",
-    "Lavender",
-    "Coral",
-    "Mint",
-    "Baby Blue"
-   ],
-   "defaultColour": "Maroon"
+   "options": [
+    {
+     "name": "Colour",
+     "values": [
+      "White",
+      "Black",
+      "Navy Blue",
+      "Grey Melange",
+      "Maroon",
+      "Olive Green",
+      "Mustard Yellow",
+      "Light Baby Pink",
+      "Lavender",
+      "Coral",
+      "Mint",
+      "Baby Blue"
+     ],
+     "default": "Maroon"
+    },
+    {
+     "name": "Size",
+     "values": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+     ]
+    }
+   ]
   },
   {
    "category": "apparel",
@@ -8253,28 +9552,44 @@
     "zelqio"
    ],
    "updatedAt": "2026-12-18T02:54:04.404Z",
-   "colours": [
-    "White",
-    "Black",
-    "Navy Blue",
-    "Grey Melange",
-    "Bottle Green",
-    "Royal Blue",
-    "Red",
-    "Maroon",
-    "Purple",
-    "Golden Yellow",
-    "Petrol Blue",
-    "Olive Green",
-    "Mustard Yellow",
-    "Light Baby Pink",
-    "Lavender",
-    "Coral",
-    "Mint",
-    "Baby Blue",
-    "Off White"
-   ],
-   "defaultColour": "White"
+   "options": [
+    {
+     "name": "Colour",
+     "values": [
+      "White",
+      "Black",
+      "Navy Blue",
+      "Grey Melange",
+      "Bottle Green",
+      "Royal Blue",
+      "Red",
+      "Maroon",
+      "Purple",
+      "Golden Yellow",
+      "Petrol Blue",
+      "Olive Green",
+      "Mustard Yellow",
+      "Light Baby Pink",
+      "Lavender",
+      "Coral",
+      "Mint",
+      "Baby Blue",
+      "Off White"
+     ],
+     "default": "White"
+    },
+    {
+     "name": "Size",
+     "values": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+     ]
+    }
+   ]
   },
   {
    "category": "apparel",
@@ -8300,11 +9615,16 @@
     "your"
    ],
    "updatedAt": "2026-12-18T02:54:05.318Z",
-   "colours": [
-    "Black",
-    "Red"
-   ],
-   "defaultColour": "Black"
+   "options": [
+    {
+     "name": "Colour",
+     "values": [
+      "Black",
+      "Red"
+     ],
+     "default": "Black"
+    }
+   ]
   },
   {
    "category": "apparel",
@@ -8332,28 +9652,44 @@
     "the-line"
    ],
    "updatedAt": "2026-12-18T02:54:05.795Z",
-   "colours": [
-    "White",
-    "Black",
-    "Navy Blue",
-    "Grey Melange",
-    "Bottle Green",
-    "Royal Blue",
-    "Red",
-    "Maroon",
-    "Purple",
-    "Golden Yellow",
-    "Petrol Blue",
-    "Olive Green",
-    "Mustard Yellow",
-    "Light Baby Pink",
-    "Lavender",
-    "Coral",
-    "Mint",
-    "Baby Blue",
-    "Off White"
-   ],
-   "defaultColour": "Black"
+   "options": [
+    {
+     "name": "Colour",
+     "values": [
+      "White",
+      "Black",
+      "Navy Blue",
+      "Grey Melange",
+      "Bottle Green",
+      "Royal Blue",
+      "Red",
+      "Maroon",
+      "Purple",
+      "Golden Yellow",
+      "Petrol Blue",
+      "Olive Green",
+      "Mustard Yellow",
+      "Light Baby Pink",
+      "Lavender",
+      "Coral",
+      "Mint",
+      "Baby Blue",
+      "Off White"
+     ],
+     "default": "Black"
+    },
+    {
+     "name": "Size",
+     "values": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+     ]
+    }
+   ]
   },
   {
    "category": "apparel",
@@ -8379,28 +9715,44 @@
     "the-line"
    ],
    "updatedAt": "2026-12-18T02:54:06.359Z",
-   "colours": [
-    "White",
-    "Black",
-    "Navy Blue",
-    "Grey Melange",
-    "Bottle Green",
-    "Royal Blue",
-    "Red",
-    "Maroon",
-    "Purple",
-    "Golden Yellow",
-    "Petrol Blue",
-    "Olive Green",
-    "Mustard Yellow",
-    "Light Baby Pink",
-    "Lavender",
-    "Coral",
-    "Mint",
-    "Baby Blue",
-    "Off White"
-   ],
-   "defaultColour": "Black"
+   "options": [
+    {
+     "name": "Colour",
+     "values": [
+      "White",
+      "Black",
+      "Navy Blue",
+      "Grey Melange",
+      "Bottle Green",
+      "Royal Blue",
+      "Red",
+      "Maroon",
+      "Purple",
+      "Golden Yellow",
+      "Petrol Blue",
+      "Olive Green",
+      "Mustard Yellow",
+      "Light Baby Pink",
+      "Lavender",
+      "Coral",
+      "Mint",
+      "Baby Blue",
+      "Off White"
+     ],
+     "default": "Black"
+    },
+    {
+     "name": "Size",
+     "values": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+     ]
+    }
+   ]
   },
   {
    "category": "apparel",
@@ -8423,24 +9775,41 @@
     "the-line"
    ],
    "updatedAt": "2026-12-18T02:54:06.872Z",
-   "colours": [
-    "White",
-    "Black",
-    "Navy Blue",
-    "Grey Melange",
-    "Bottle Green",
-    "Royal Blue",
-    "Red",
-    "Maroon",
-    "Olive Green",
-    "Mustard Yellow",
-    "Light Baby Pink",
-    "Lavender",
-    "Coral",
-    "Mint",
-    "Baby Blue"
-   ],
-   "defaultColour": "Black"
+   "options": [
+    {
+     "name": "Colour",
+     "values": [
+      "White",
+      "Black",
+      "Navy Blue",
+      "Grey Melange",
+      "Bottle Green",
+      "Royal Blue",
+      "Red",
+      "Maroon",
+      "Olive Green",
+      "Mustard Yellow",
+      "Light Baby Pink",
+      "Lavender",
+      "Coral",
+      "Mint",
+      "Baby Blue"
+     ],
+     "default": "Black"
+    },
+    {
+     "name": "Size",
+     "values": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+     ]
+    }
+   ]
   },
   {
    "category": "apparel",
@@ -8464,11 +9833,16 @@
     "the-line"
    ],
    "updatedAt": "2026-12-18T02:54:09.943Z",
-   "colours": [
-    "Black",
-    "Red"
-   ],
-   "defaultColour": "Black"
+   "options": [
+    {
+     "name": "Colour",
+     "values": [
+      "Black",
+      "Red"
+     ],
+     "default": "Black"
+    }
+   ]
   },
   {
    "category": "apparel",
@@ -8496,28 +9870,44 @@
     "training"
    ],
    "updatedAt": "2026-12-18T02:54:10.455Z",
-   "colours": [
-    "White",
-    "Black",
-    "Navy Blue",
-    "Grey Melange",
-    "Bottle Green",
-    "Royal Blue",
-    "Red",
-    "Maroon",
-    "Purple",
-    "Golden Yellow",
-    "Petrol Blue",
-    "Olive Green",
-    "Mustard Yellow",
-    "Light Baby Pink",
-    "Lavender",
-    "Coral",
-    "Mint",
-    "Baby Blue",
-    "Off White"
-   ],
-   "defaultColour": "Black"
+   "options": [
+    {
+     "name": "Colour",
+     "values": [
+      "White",
+      "Black",
+      "Navy Blue",
+      "Grey Melange",
+      "Bottle Green",
+      "Royal Blue",
+      "Red",
+      "Maroon",
+      "Purple",
+      "Golden Yellow",
+      "Petrol Blue",
+      "Olive Green",
+      "Mustard Yellow",
+      "Light Baby Pink",
+      "Lavender",
+      "Coral",
+      "Mint",
+      "Baby Blue",
+      "Off White"
+     ],
+     "default": "Black"
+    },
+    {
+     "name": "Size",
+     "values": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+     ]
+    }
+   ]
   },
   {
    "category": "apparel",
@@ -8544,28 +9934,44 @@
     "the-line"
    ],
    "updatedAt": "2026-12-18T02:54:10.914Z",
-   "colours": [
-    "White",
-    "Black",
-    "Navy Blue",
-    "Grey Melange",
-    "Bottle Green",
-    "Royal Blue",
-    "Red",
-    "Maroon",
-    "Purple",
-    "Golden Yellow",
-    "Petrol Blue",
-    "Olive Green",
-    "Mustard Yellow",
-    "Light Baby Pink",
-    "Lavender",
-    "Coral",
-    "Mint",
-    "Baby Blue",
-    "Off White"
-   ],
-   "defaultColour": "Black"
+   "options": [
+    {
+     "name": "Colour",
+     "values": [
+      "White",
+      "Black",
+      "Navy Blue",
+      "Grey Melange",
+      "Bottle Green",
+      "Royal Blue",
+      "Red",
+      "Maroon",
+      "Purple",
+      "Golden Yellow",
+      "Petrol Blue",
+      "Olive Green",
+      "Mustard Yellow",
+      "Light Baby Pink",
+      "Lavender",
+      "Coral",
+      "Mint",
+      "Baby Blue",
+      "Off White"
+     ],
+     "default": "Black"
+    },
+    {
+     "name": "Size",
+     "values": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+     ]
+    }
+   ]
   },
   {
    "category": "apparel",
@@ -8592,28 +9998,44 @@
     "the-line"
    ],
    "updatedAt": "2026-12-18T02:54:11.372Z",
-   "colours": [
-    "White",
-    "Black",
-    "Navy Blue",
-    "Grey Melange",
-    "Bottle Green",
-    "Royal Blue",
-    "Red",
-    "Maroon",
-    "Purple",
-    "Golden Yellow",
-    "Petrol Blue",
-    "Olive Green",
-    "Mustard Yellow",
-    "Light Baby Pink",
-    "Lavender",
-    "Coral",
-    "Mint",
-    "Baby Blue",
-    "Off White"
-   ],
-   "defaultColour": "Black"
+   "options": [
+    {
+     "name": "Colour",
+     "values": [
+      "White",
+      "Black",
+      "Navy Blue",
+      "Grey Melange",
+      "Bottle Green",
+      "Royal Blue",
+      "Red",
+      "Maroon",
+      "Purple",
+      "Golden Yellow",
+      "Petrol Blue",
+      "Olive Green",
+      "Mustard Yellow",
+      "Light Baby Pink",
+      "Lavender",
+      "Coral",
+      "Mint",
+      "Baby Blue",
+      "Off White"
+     ],
+     "default": "Black"
+    },
+    {
+     "name": "Size",
+     "values": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+     ]
+    }
+   ]
   },
   {
    "category": "apparel",
@@ -8638,28 +10060,44 @@
     "tee"
    ],
    "updatedAt": "2026-12-18T02:54:20.278Z",
-   "colours": [
-    "White",
-    "Black",
-    "Navy Blue",
-    "Grey Melange",
-    "Bottle Green",
-    "Royal Blue",
-    "Red",
-    "Maroon",
-    "Purple",
-    "Golden Yellow",
-    "Petrol Blue",
-    "Olive Green",
-    "Mustard Yellow",
-    "Light Baby Pink",
-    "Lavender",
-    "Coral",
-    "Mint",
-    "Baby Blue",
-    "Off White"
-   ],
-   "defaultColour": "Black"
+   "options": [
+    {
+     "name": "Colour",
+     "values": [
+      "White",
+      "Black",
+      "Navy Blue",
+      "Grey Melange",
+      "Bottle Green",
+      "Royal Blue",
+      "Red",
+      "Maroon",
+      "Purple",
+      "Golden Yellow",
+      "Petrol Blue",
+      "Olive Green",
+      "Mustard Yellow",
+      "Light Baby Pink",
+      "Lavender",
+      "Coral",
+      "Mint",
+      "Baby Blue",
+      "Off White"
+     ],
+     "default": "Black"
+    },
+    {
+     "name": "Size",
+     "values": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+     ]
+    }
+   ]
   },
   {
    "category": "apparel",
@@ -8683,21 +10121,38 @@
     "sweatshirt"
    ],
    "updatedAt": "2026-12-18T02:54:16.600Z",
-   "colours": [
-    "White",
-    "Black",
-    "Navy Blue",
-    "Grey Melange",
-    "Maroon",
-    "Olive Green",
-    "Mustard Yellow",
-    "Light Baby Pink",
-    "Lavender",
-    "Coral",
-    "Mint",
-    "Baby Blue"
-   ],
-   "defaultColour": "Black"
+   "options": [
+    {
+     "name": "Colour",
+     "values": [
+      "White",
+      "Black",
+      "Navy Blue",
+      "Grey Melange",
+      "Maroon",
+      "Olive Green",
+      "Mustard Yellow",
+      "Light Baby Pink",
+      "Lavender",
+      "Coral",
+      "Mint",
+      "Baby Blue"
+     ],
+     "default": "Black"
+    },
+    {
+     "name": "Size",
+     "values": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+     ]
+    }
+   ]
   },
   {
    "category": "apparel",
@@ -8724,28 +10179,44 @@
     "the-line"
    ],
    "updatedAt": "2026-12-18T02:54:11.749Z",
-   "colours": [
-    "White",
-    "Black",
-    "Navy Blue",
-    "Grey Melange",
-    "Bottle Green",
-    "Royal Blue",
-    "Red",
-    "Maroon",
-    "Purple",
-    "Golden Yellow",
-    "Petrol Blue",
-    "Olive Green",
-    "Mustard Yellow",
-    "Light Baby Pink",
-    "Lavender",
-    "Coral",
-    "Mint",
-    "Baby Blue",
-    "Off White"
-   ],
-   "defaultColour": "Black"
+   "options": [
+    {
+     "name": "Colour",
+     "values": [
+      "White",
+      "Black",
+      "Navy Blue",
+      "Grey Melange",
+      "Bottle Green",
+      "Royal Blue",
+      "Red",
+      "Maroon",
+      "Purple",
+      "Golden Yellow",
+      "Petrol Blue",
+      "Olive Green",
+      "Mustard Yellow",
+      "Light Baby Pink",
+      "Lavender",
+      "Coral",
+      "Mint",
+      "Baby Blue",
+      "Off White"
+     ],
+     "default": "Black"
+    },
+    {
+     "name": "Size",
+     "values": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+     ]
+    }
+   ]
   },
   {
    "category": "apparel",
@@ -8772,28 +10243,44 @@
     "the-line"
    ],
    "updatedAt": "2026-12-18T02:54:12.175Z",
-   "colours": [
-    "White",
-    "Black",
-    "Navy Blue",
-    "Grey Melange",
-    "Bottle Green",
-    "Royal Blue",
-    "Red",
-    "Maroon",
-    "Purple",
-    "Golden Yellow",
-    "Petrol Blue",
-    "Olive Green",
-    "Mustard Yellow",
-    "Light Baby Pink",
-    "Lavender",
-    "Coral",
-    "Mint",
-    "Baby Blue",
-    "Off White"
-   ],
-   "defaultColour": "Black"
+   "options": [
+    {
+     "name": "Colour",
+     "values": [
+      "White",
+      "Black",
+      "Navy Blue",
+      "Grey Melange",
+      "Bottle Green",
+      "Royal Blue",
+      "Red",
+      "Maroon",
+      "Purple",
+      "Golden Yellow",
+      "Petrol Blue",
+      "Olive Green",
+      "Mustard Yellow",
+      "Light Baby Pink",
+      "Lavender",
+      "Coral",
+      "Mint",
+      "Baby Blue",
+      "Off White"
+     ],
+     "default": "Black"
+    },
+    {
+     "name": "Size",
+     "values": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+     ]
+    }
+   ]
   },
   {
    "category": "apparel",
@@ -8819,28 +10306,44 @@
     "the-line"
    ],
    "updatedAt": "2026-12-18T02:54:12.621Z",
-   "colours": [
-    "White",
-    "Black",
-    "Navy Blue",
-    "Grey Melange",
-    "Bottle Green",
-    "Royal Blue",
-    "Red",
-    "Maroon",
-    "Purple",
-    "Golden Yellow",
-    "Petrol Blue",
-    "Olive Green",
-    "Mustard Yellow",
-    "Light Baby Pink",
-    "Lavender",
-    "Coral",
-    "Mint",
-    "Baby Blue",
-    "Off White"
-   ],
-   "defaultColour": "Black"
+   "options": [
+    {
+     "name": "Colour",
+     "values": [
+      "White",
+      "Black",
+      "Navy Blue",
+      "Grey Melange",
+      "Bottle Green",
+      "Royal Blue",
+      "Red",
+      "Maroon",
+      "Purple",
+      "Golden Yellow",
+      "Petrol Blue",
+      "Olive Green",
+      "Mustard Yellow",
+      "Light Baby Pink",
+      "Lavender",
+      "Coral",
+      "Mint",
+      "Baby Blue",
+      "Off White"
+     ],
+     "default": "Black"
+    },
+    {
+     "name": "Size",
+     "values": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+     ]
+    }
+   ]
   },
   {
    "category": "apparel",
@@ -8868,28 +10371,44 @@
     "the-line"
    ],
    "updatedAt": "2026-12-18T02:54:13.089Z",
-   "colours": [
-    "White",
-    "Black",
-    "Navy Blue",
-    "Grey Melange",
-    "Bottle Green",
-    "Royal Blue",
-    "Red",
-    "Maroon",
-    "Purple",
-    "Golden Yellow",
-    "Petrol Blue",
-    "Olive Green",
-    "Mustard Yellow",
-    "Light Baby Pink",
-    "Lavender",
-    "Coral",
-    "Mint",
-    "Baby Blue",
-    "Off White"
-   ],
-   "defaultColour": "Black"
+   "options": [
+    {
+     "name": "Colour",
+     "values": [
+      "White",
+      "Black",
+      "Navy Blue",
+      "Grey Melange",
+      "Bottle Green",
+      "Royal Blue",
+      "Red",
+      "Maroon",
+      "Purple",
+      "Golden Yellow",
+      "Petrol Blue",
+      "Olive Green",
+      "Mustard Yellow",
+      "Light Baby Pink",
+      "Lavender",
+      "Coral",
+      "Mint",
+      "Baby Blue",
+      "Off White"
+     ],
+     "default": "Black"
+    },
+    {
+     "name": "Size",
+     "values": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+     ]
+    }
+   ]
   },
   {
    "category": "apparel",
@@ -8916,28 +10435,44 @@
     "took"
    ],
    "updatedAt": "2026-12-18T10:09:51Z",
-   "colours": [
-    "White",
-    "Black",
-    "Navy Blue",
-    "Grey Melange",
-    "Bottle Green",
-    "Royal Blue",
-    "Red",
-    "Maroon",
-    "Purple",
-    "Golden Yellow",
-    "Petrol Blue",
-    "Olive Green",
-    "Mustard Yellow",
-    "Light Baby Pink",
-    "Lavender",
-    "Coral",
-    "Mint",
-    "Baby Blue",
-    "Off White"
-   ],
-   "defaultColour": "Black"
+   "options": [
+    {
+     "name": "Colour",
+     "values": [
+      "White",
+      "Black",
+      "Navy Blue",
+      "Grey Melange",
+      "Bottle Green",
+      "Royal Blue",
+      "Red",
+      "Maroon",
+      "Purple",
+      "Golden Yellow",
+      "Petrol Blue",
+      "Olive Green",
+      "Mustard Yellow",
+      "Light Baby Pink",
+      "Lavender",
+      "Coral",
+      "Mint",
+      "Baby Blue",
+      "Off White"
+     ],
+     "default": "Black"
+    },
+    {
+     "name": "Size",
+     "values": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+     ]
+    }
+   ]
   },
   {
    "category": "apparel",
@@ -8963,28 +10498,44 @@
     "the-line"
    ],
    "updatedAt": "2026-12-18T10:09:51Z",
-   "colours": [
-    "White",
-    "Black",
-    "Navy Blue",
-    "Grey Melange",
-    "Bottle Green",
-    "Royal Blue",
-    "Red",
-    "Maroon",
-    "Purple",
-    "Golden Yellow",
-    "Petrol Blue",
-    "Olive Green",
-    "Mustard Yellow",
-    "Light Baby Pink",
-    "Lavender",
-    "Coral",
-    "Mint",
-    "Baby Blue",
-    "Off White"
-   ],
-   "defaultColour": "Black"
+   "options": [
+    {
+     "name": "Colour",
+     "values": [
+      "White",
+      "Black",
+      "Navy Blue",
+      "Grey Melange",
+      "Bottle Green",
+      "Royal Blue",
+      "Red",
+      "Maroon",
+      "Purple",
+      "Golden Yellow",
+      "Petrol Blue",
+      "Olive Green",
+      "Mustard Yellow",
+      "Light Baby Pink",
+      "Lavender",
+      "Coral",
+      "Mint",
+      "Baby Blue",
+      "Off White"
+     ],
+     "default": "Black"
+    },
+    {
+     "name": "Size",
+     "values": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+     ]
+    }
+   ]
   },
   {
    "category": "apparel",
@@ -9009,11 +10560,16 @@
     "the-line"
    ],
    "updatedAt": "2026-12-18T10:09:51Z",
-   "colours": [
-    "Black",
-    "Red"
-   ],
-   "defaultColour": "Black"
+   "options": [
+    {
+     "name": "Colour",
+     "values": [
+      "Black",
+      "Red"
+     ],
+     "default": "Black"
+    }
+   ]
   },
   {
    "category": "apparel",
@@ -9041,28 +10597,44 @@
     "the-line"
    ],
    "updatedAt": "2026-12-18T10:09:51Z",
-   "colours": [
-    "White",
-    "Black",
-    "Navy Blue",
-    "Grey Melange",
-    "Bottle Green",
-    "Royal Blue",
-    "Red",
-    "Maroon",
-    "Purple",
-    "Golden Yellow",
-    "Petrol Blue",
-    "Olive Green",
-    "Mustard Yellow",
-    "Light Baby Pink",
-    "Lavender",
-    "Coral",
-    "Mint",
-    "Baby Blue",
-    "Off White"
-   ],
-   "defaultColour": "Black"
+   "options": [
+    {
+     "name": "Colour",
+     "values": [
+      "White",
+      "Black",
+      "Navy Blue",
+      "Grey Melange",
+      "Bottle Green",
+      "Royal Blue",
+      "Red",
+      "Maroon",
+      "Purple",
+      "Golden Yellow",
+      "Petrol Blue",
+      "Olive Green",
+      "Mustard Yellow",
+      "Light Baby Pink",
+      "Lavender",
+      "Coral",
+      "Mint",
+      "Baby Blue",
+      "Off White"
+     ],
+     "default": "Black"
+    },
+    {
+     "name": "Size",
+     "values": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+     ]
+    }
+   ]
   },
   {
    "category": "apparel",
@@ -9085,21 +10657,38 @@
     "the-line"
    ],
    "updatedAt": "2026-12-18T10:09:51Z",
-   "colours": [
-    "White",
-    "Black",
-    "Navy Blue",
-    "Grey Melange",
-    "Maroon",
-    "Olive Green",
-    "Mustard Yellow",
-    "Light Baby Pink",
-    "Lavender",
-    "Coral",
-    "Mint",
-    "Baby Blue"
-   ],
-   "defaultColour": "Black"
+   "options": [
+    {
+     "name": "Colour",
+     "values": [
+      "White",
+      "Black",
+      "Navy Blue",
+      "Grey Melange",
+      "Maroon",
+      "Olive Green",
+      "Mustard Yellow",
+      "Light Baby Pink",
+      "Lavender",
+      "Coral",
+      "Mint",
+      "Baby Blue"
+     ],
+     "default": "Black"
+    },
+    {
+     "name": "Size",
+     "values": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+     ]
+    }
+   ]
   },
   {
    "category": "apparel",
@@ -9126,28 +10715,44 @@
     "the-line"
    ],
    "updatedAt": "2026-12-18T10:09:51Z",
-   "colours": [
-    "White",
-    "Black",
-    "Navy Blue",
-    "Grey Melange",
-    "Bottle Green",
-    "Royal Blue",
-    "Red",
-    "Maroon",
-    "Purple",
-    "Golden Yellow",
-    "Petrol Blue",
-    "Olive Green",
-    "Mustard Yellow",
-    "Light Baby Pink",
-    "Lavender",
-    "Coral",
-    "Mint",
-    "Baby Blue",
-    "Off White"
-   ],
-   "defaultColour": "Black"
+   "options": [
+    {
+     "name": "Colour",
+     "values": [
+      "White",
+      "Black",
+      "Navy Blue",
+      "Grey Melange",
+      "Bottle Green",
+      "Royal Blue",
+      "Red",
+      "Maroon",
+      "Purple",
+      "Golden Yellow",
+      "Petrol Blue",
+      "Olive Green",
+      "Mustard Yellow",
+      "Light Baby Pink",
+      "Lavender",
+      "Coral",
+      "Mint",
+      "Baby Blue",
+      "Off White"
+     ],
+     "default": "Black"
+    },
+    {
+     "name": "Size",
+     "values": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+     ]
+    }
+   ]
   },
   {
    "category": "apparel",
@@ -9174,28 +10779,44 @@
     "the-line"
    ],
    "updatedAt": "2026-12-18T10:09:51Z",
-   "colours": [
-    "White",
-    "Black",
-    "Navy Blue",
-    "Grey Melange",
-    "Bottle Green",
-    "Royal Blue",
-    "Red",
-    "Maroon",
-    "Purple",
-    "Golden Yellow",
-    "Petrol Blue",
-    "Olive Green",
-    "Mustard Yellow",
-    "Light Baby Pink",
-    "Lavender",
-    "Coral",
-    "Mint",
-    "Baby Blue",
-    "Off White"
-   ],
-   "defaultColour": "Black"
+   "options": [
+    {
+     "name": "Colour",
+     "values": [
+      "White",
+      "Black",
+      "Navy Blue",
+      "Grey Melange",
+      "Bottle Green",
+      "Royal Blue",
+      "Red",
+      "Maroon",
+      "Purple",
+      "Golden Yellow",
+      "Petrol Blue",
+      "Olive Green",
+      "Mustard Yellow",
+      "Light Baby Pink",
+      "Lavender",
+      "Coral",
+      "Mint",
+      "Baby Blue",
+      "Off White"
+     ],
+     "default": "Black"
+    },
+    {
+     "name": "Size",
+     "values": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+     ]
+    }
+   ]
   },
   {
    "category": "apparel",
@@ -9218,24 +10839,41 @@
     "the-line"
    ],
    "updatedAt": "2026-12-18T10:09:51Z",
-   "colours": [
-    "White",
-    "Black",
-    "Navy Blue",
-    "Grey Melange",
-    "Bottle Green",
-    "Royal Blue",
-    "Red",
-    "Maroon",
-    "Olive Green",
-    "Mustard Yellow",
-    "Light Baby Pink",
-    "Lavender",
-    "Coral",
-    "Mint",
-    "Baby Blue"
-   ],
-   "defaultColour": "Black"
+   "options": [
+    {
+     "name": "Colour",
+     "values": [
+      "White",
+      "Black",
+      "Navy Blue",
+      "Grey Melange",
+      "Bottle Green",
+      "Royal Blue",
+      "Red",
+      "Maroon",
+      "Olive Green",
+      "Mustard Yellow",
+      "Light Baby Pink",
+      "Lavender",
+      "Coral",
+      "Mint",
+      "Baby Blue"
+     ],
+     "default": "Black"
+    },
+    {
+     "name": "Size",
+     "values": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+     ]
+    }
+   ]
   },
   {
    "category": "apparel",
@@ -9259,24 +10897,41 @@
     "the-line"
    ],
    "updatedAt": "2026-12-18T10:09:51Z",
-   "colours": [
-    "White",
-    "Black",
-    "Navy Blue",
-    "Grey Melange",
-    "Bottle Green",
-    "Royal Blue",
-    "Red",
-    "Maroon",
-    "Olive Green",
-    "Mustard Yellow",
-    "Light Baby Pink",
-    "Lavender",
-    "Coral",
-    "Mint",
-    "Baby Blue"
-   ],
-   "defaultColour": "Black"
+   "options": [
+    {
+     "name": "Colour",
+     "values": [
+      "White",
+      "Black",
+      "Navy Blue",
+      "Grey Melange",
+      "Bottle Green",
+      "Royal Blue",
+      "Red",
+      "Maroon",
+      "Olive Green",
+      "Mustard Yellow",
+      "Light Baby Pink",
+      "Lavender",
+      "Coral",
+      "Mint",
+      "Baby Blue"
+     ],
+     "default": "Black"
+    },
+    {
+     "name": "Size",
+     "values": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+     ]
+    }
+   ]
   },
   {
    "category": "apparel",
@@ -9300,11 +10955,16 @@
     "the-line"
    ],
    "updatedAt": "2026-12-18T10:09:51Z",
-   "colours": [
-    "Black",
-    "Red"
-   ],
-   "defaultColour": "Black"
+   "options": [
+    {
+     "name": "Colour",
+     "values": [
+      "Black",
+      "Red"
+     ],
+     "default": "Black"
+    }
+   ]
   },
   {
    "category": "apparel",
@@ -9331,28 +10991,44 @@
     "works"
    ],
    "updatedAt": "2026-12-18T10:09:51Z",
-   "colours": [
-    "White",
-    "Black",
-    "Navy Blue",
-    "Grey Melange",
-    "Bottle Green",
-    "Royal Blue",
-    "Red",
-    "Maroon",
-    "Purple",
-    "Golden Yellow",
-    "Petrol Blue",
-    "Olive Green",
-    "Mustard Yellow",
-    "Light Baby Pink",
-    "Lavender",
-    "Coral",
-    "Mint",
-    "Baby Blue",
-    "Off White"
-   ],
-   "defaultColour": "Black"
+   "options": [
+    {
+     "name": "Colour",
+     "values": [
+      "White",
+      "Black",
+      "Navy Blue",
+      "Grey Melange",
+      "Bottle Green",
+      "Royal Blue",
+      "Red",
+      "Maroon",
+      "Purple",
+      "Golden Yellow",
+      "Petrol Blue",
+      "Olive Green",
+      "Mustard Yellow",
+      "Light Baby Pink",
+      "Lavender",
+      "Coral",
+      "Mint",
+      "Baby Blue",
+      "Off White"
+     ],
+     "default": "Black"
+    },
+    {
+     "name": "Size",
+     "values": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+     ]
+    }
+   ]
   },
   {
    "category": "apparel",
@@ -9380,28 +11056,44 @@
     "the-line"
    ],
    "updatedAt": "2026-12-18T10:09:51Z",
-   "colours": [
-    "White",
-    "Black",
-    "Navy Blue",
-    "Grey Melange",
-    "Bottle Green",
-    "Royal Blue",
-    "Red",
-    "Maroon",
-    "Purple",
-    "Golden Yellow",
-    "Petrol Blue",
-    "Olive Green",
-    "Mustard Yellow",
-    "Light Baby Pink",
-    "Lavender",
-    "Coral",
-    "Mint",
-    "Baby Blue",
-    "Off White"
-   ],
-   "defaultColour": "Black"
+   "options": [
+    {
+     "name": "Colour",
+     "values": [
+      "White",
+      "Black",
+      "Navy Blue",
+      "Grey Melange",
+      "Bottle Green",
+      "Royal Blue",
+      "Red",
+      "Maroon",
+      "Purple",
+      "Golden Yellow",
+      "Petrol Blue",
+      "Olive Green",
+      "Mustard Yellow",
+      "Light Baby Pink",
+      "Lavender",
+      "Coral",
+      "Mint",
+      "Baby Blue",
+      "Off White"
+     ],
+     "default": "Black"
+    },
+    {
+     "name": "Size",
+     "values": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+     ]
+    }
+   ]
   },
   {
    "category": "apparel",
@@ -9428,28 +11120,44 @@
     "the-line"
    ],
    "updatedAt": "2026-12-18T10:09:51Z",
-   "colours": [
-    "White",
-    "Black",
-    "Navy Blue",
-    "Grey Melange",
-    "Bottle Green",
-    "Royal Blue",
-    "Red",
-    "Maroon",
-    "Purple",
-    "Golden Yellow",
-    "Petrol Blue",
-    "Olive Green",
-    "Mustard Yellow",
-    "Light Baby Pink",
-    "Lavender",
-    "Coral",
-    "Mint",
-    "Baby Blue",
-    "Off White"
-   ],
-   "defaultColour": "Black"
+   "options": [
+    {
+     "name": "Colour",
+     "values": [
+      "White",
+      "Black",
+      "Navy Blue",
+      "Grey Melange",
+      "Bottle Green",
+      "Royal Blue",
+      "Red",
+      "Maroon",
+      "Purple",
+      "Golden Yellow",
+      "Petrol Blue",
+      "Olive Green",
+      "Mustard Yellow",
+      "Light Baby Pink",
+      "Lavender",
+      "Coral",
+      "Mint",
+      "Baby Blue",
+      "Off White"
+     ],
+     "default": "Black"
+    },
+    {
+     "name": "Size",
+     "values": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+     ]
+    }
+   ]
   },
   {
    "category": "apparel",
@@ -9476,28 +11184,44 @@
     "the-line"
    ],
    "updatedAt": "2026-12-18T10:09:51Z",
-   "colours": [
-    "White",
-    "Black",
-    "Navy Blue",
-    "Grey Melange",
-    "Bottle Green",
-    "Royal Blue",
-    "Red",
-    "Maroon",
-    "Purple",
-    "Golden Yellow",
-    "Petrol Blue",
-    "Olive Green",
-    "Mustard Yellow",
-    "Light Baby Pink",
-    "Lavender",
-    "Coral",
-    "Mint",
-    "Baby Blue",
-    "Off White"
-   ],
-   "defaultColour": "Black"
+   "options": [
+    {
+     "name": "Colour",
+     "values": [
+      "White",
+      "Black",
+      "Navy Blue",
+      "Grey Melange",
+      "Bottle Green",
+      "Royal Blue",
+      "Red",
+      "Maroon",
+      "Purple",
+      "Golden Yellow",
+      "Petrol Blue",
+      "Olive Green",
+      "Mustard Yellow",
+      "Light Baby Pink",
+      "Lavender",
+      "Coral",
+      "Mint",
+      "Baby Blue",
+      "Off White"
+     ],
+     "default": "Black"
+    },
+    {
+     "name": "Size",
+     "values": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+     ]
+    }
+   ]
   },
   {
    "category": "apparel",
@@ -9520,24 +11244,41 @@
     "the-line"
    ],
    "updatedAt": "2026-12-18T10:09:51Z",
-   "colours": [
-    "White",
-    "Black",
-    "Navy Blue",
-    "Grey Melange",
-    "Bottle Green",
-    "Royal Blue",
-    "Red",
-    "Maroon",
-    "Olive Green",
-    "Mustard Yellow",
-    "Light Baby Pink",
-    "Lavender",
-    "Coral",
-    "Mint",
-    "Baby Blue"
-   ],
-   "defaultColour": "Black"
+   "options": [
+    {
+     "name": "Colour",
+     "values": [
+      "White",
+      "Black",
+      "Navy Blue",
+      "Grey Melange",
+      "Bottle Green",
+      "Royal Blue",
+      "Red",
+      "Maroon",
+      "Olive Green",
+      "Mustard Yellow",
+      "Light Baby Pink",
+      "Lavender",
+      "Coral",
+      "Mint",
+      "Baby Blue"
+     ],
+     "default": "Black"
+    },
+    {
+     "name": "Size",
+     "values": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+     ]
+    }
+   ]
   },
   {
    "category": "apparel",
@@ -9561,24 +11302,41 @@
     "the-line"
    ],
    "updatedAt": "2026-12-18T10:09:51Z",
-   "colours": [
-    "White",
-    "Black",
-    "Navy Blue",
-    "Grey Melange",
-    "Bottle Green",
-    "Royal Blue",
-    "Red",
-    "Maroon",
-    "Olive Green",
-    "Mustard Yellow",
-    "Light Baby Pink",
-    "Lavender",
-    "Coral",
-    "Mint",
-    "Baby Blue"
-   ],
-   "defaultColour": "Black"
+   "options": [
+    {
+     "name": "Colour",
+     "values": [
+      "White",
+      "Black",
+      "Navy Blue",
+      "Grey Melange",
+      "Bottle Green",
+      "Royal Blue",
+      "Red",
+      "Maroon",
+      "Olive Green",
+      "Mustard Yellow",
+      "Light Baby Pink",
+      "Lavender",
+      "Coral",
+      "Mint",
+      "Baby Blue"
+     ],
+     "default": "Black"
+    },
+    {
+     "name": "Size",
+     "values": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+     ]
+    }
+   ]
   },
   {
    "category": "apparel",
@@ -9603,11 +11361,16 @@
     "the-line"
    ],
    "updatedAt": "2026-12-18T10:09:51Z",
-   "colours": [
-    "Black",
-    "Red"
-   ],
-   "defaultColour": "Black"
+   "options": [
+    {
+     "name": "Colour",
+     "values": [
+      "Black",
+      "Red"
+     ],
+     "default": "Black"
+    }
+   ]
   },
   {
    "category": "apparel",
@@ -9630,24 +11393,41 @@
     "the-line"
    ],
    "updatedAt": "2026-12-18T10:09:51Z",
-   "colours": [
-    "White",
-    "Black",
-    "Navy Blue",
-    "Grey Melange",
-    "Bottle Green",
-    "Royal Blue",
-    "Red",
-    "Maroon",
-    "Olive Green",
-    "Mustard Yellow",
-    "Light Baby Pink",
-    "Lavender",
-    "Coral",
-    "Mint",
-    "Baby Blue"
-   ],
-   "defaultColour": "Black"
+   "options": [
+    {
+     "name": "Colour",
+     "values": [
+      "White",
+      "Black",
+      "Navy Blue",
+      "Grey Melange",
+      "Bottle Green",
+      "Royal Blue",
+      "Red",
+      "Maroon",
+      "Olive Green",
+      "Mustard Yellow",
+      "Light Baby Pink",
+      "Lavender",
+      "Coral",
+      "Mint",
+      "Baby Blue"
+     ],
+     "default": "Black"
+    },
+    {
+     "name": "Size",
+     "values": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+     ]
+    }
+   ]
   },
   {
    "category": "apparel",
@@ -9673,28 +11453,44 @@
     "the-line"
    ],
    "updatedAt": "2026-12-18T10:09:51Z",
-   "colours": [
-    "White",
-    "Black",
-    "Navy Blue",
-    "Grey Melange",
-    "Bottle Green",
-    "Royal Blue",
-    "Red",
-    "Maroon",
-    "Purple",
-    "Golden Yellow",
-    "Petrol Blue",
-    "Olive Green",
-    "Mustard Yellow",
-    "Light Baby Pink",
-    "Lavender",
-    "Coral",
-    "Mint",
-    "Baby Blue",
-    "Off White"
-   ],
-   "defaultColour": "Black"
+   "options": [
+    {
+     "name": "Colour",
+     "values": [
+      "White",
+      "Black",
+      "Navy Blue",
+      "Grey Melange",
+      "Bottle Green",
+      "Royal Blue",
+      "Red",
+      "Maroon",
+      "Purple",
+      "Golden Yellow",
+      "Petrol Blue",
+      "Olive Green",
+      "Mustard Yellow",
+      "Light Baby Pink",
+      "Lavender",
+      "Coral",
+      "Mint",
+      "Baby Blue",
+      "Off White"
+     ],
+     "default": "Black"
+    },
+    {
+     "name": "Size",
+     "values": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+     ]
+    }
+   ]
   },
   {
    "category": "apparel",
@@ -9718,11 +11514,16 @@
     "the-line"
    ],
    "updatedAt": "2026-12-18T10:09:51Z",
-   "colours": [
-    "Black",
-    "Red"
-   ],
-   "defaultColour": "Black"
+   "options": [
+    {
+     "name": "Colour",
+     "values": [
+      "Black",
+      "Red"
+     ],
+     "default": "Black"
+    }
+   ]
   },
   {
    "category": "apparel",
@@ -9748,28 +11549,44 @@
     "the-line"
    ],
    "updatedAt": "2026-12-18T10:09:51Z",
-   "colours": [
-    "White",
-    "Black",
-    "Navy Blue",
-    "Grey Melange",
-    "Bottle Green",
-    "Royal Blue",
-    "Red",
-    "Maroon",
-    "Purple",
-    "Golden Yellow",
-    "Petrol Blue",
-    "Olive Green",
-    "Mustard Yellow",
-    "Light Baby Pink",
-    "Lavender",
-    "Coral",
-    "Mint",
-    "Baby Blue",
-    "Off White"
-   ],
-   "defaultColour": "Black"
+   "options": [
+    {
+     "name": "Colour",
+     "values": [
+      "White",
+      "Black",
+      "Navy Blue",
+      "Grey Melange",
+      "Bottle Green",
+      "Royal Blue",
+      "Red",
+      "Maroon",
+      "Purple",
+      "Golden Yellow",
+      "Petrol Blue",
+      "Olive Green",
+      "Mustard Yellow",
+      "Light Baby Pink",
+      "Lavender",
+      "Coral",
+      "Mint",
+      "Baby Blue",
+      "Off White"
+     ],
+     "default": "Black"
+    },
+    {
+     "name": "Size",
+     "values": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+     ]
+    }
+   ]
   },
   {
    "category": "apparel",
@@ -9796,28 +11613,44 @@
     "topper"
    ],
    "updatedAt": "2026-12-18T10:09:51Z",
-   "colours": [
-    "White",
-    "Black",
-    "Navy Blue",
-    "Grey Melange",
-    "Bottle Green",
-    "Royal Blue",
-    "Red",
-    "Maroon",
-    "Purple",
-    "Golden Yellow",
-    "Petrol Blue",
-    "Olive Green",
-    "Mustard Yellow",
-    "Light Baby Pink",
-    "Lavender",
-    "Coral",
-    "Mint",
-    "Baby Blue",
-    "Off White"
-   ],
-   "defaultColour": "Black"
+   "options": [
+    {
+     "name": "Colour",
+     "values": [
+      "White",
+      "Black",
+      "Navy Blue",
+      "Grey Melange",
+      "Bottle Green",
+      "Royal Blue",
+      "Red",
+      "Maroon",
+      "Purple",
+      "Golden Yellow",
+      "Petrol Blue",
+      "Olive Green",
+      "Mustard Yellow",
+      "Light Baby Pink",
+      "Lavender",
+      "Coral",
+      "Mint",
+      "Baby Blue",
+      "Off White"
+     ],
+     "default": "Black"
+    },
+    {
+     "name": "Size",
+     "values": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+     ]
+    }
+   ]
   },
   {
    "category": "apparel",
@@ -9843,24 +11676,41 @@
     "zelqio"
    ],
    "updatedAt": "2026-12-18T10:09:51Z",
-   "colours": [
-    "White",
-    "Black",
-    "Navy Blue",
-    "Grey Melange",
-    "Bottle Green",
-    "Royal Blue",
-    "Red",
-    "Maroon",
-    "Olive Green",
-    "Mustard Yellow",
-    "Light Baby Pink",
-    "Lavender",
-    "Coral",
-    "Mint",
-    "Baby Blue"
-   ],
-   "defaultColour": "Black"
+   "options": [
+    {
+     "name": "Colour",
+     "values": [
+      "White",
+      "Black",
+      "Navy Blue",
+      "Grey Melange",
+      "Bottle Green",
+      "Royal Blue",
+      "Red",
+      "Maroon",
+      "Olive Green",
+      "Mustard Yellow",
+      "Light Baby Pink",
+      "Lavender",
+      "Coral",
+      "Mint",
+      "Baby Blue"
+     ],
+     "default": "Black"
+    },
+    {
+     "name": "Size",
+     "values": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+     ]
+    }
+   ]
   },
   {
    "category": "accessories",
@@ -9941,7 +11791,16 @@
     "planners",
     "strategy"
    ],
-   "updatedAt": "2026-12-18T12:21:19.491Z"
+   "updatedAt": "2026-12-18T12:21:19.491Z",
+   "options": [
+    {
+     "name": "Type",
+     "values": [
+      "Ruled",
+      "Unruled"
+     ]
+    }
+   ]
   },
   {
    "category": "cushions",
@@ -10117,21 +11976,38 @@
     "sweatshirt"
    ],
    "updatedAt": "2026-12-24T03:48:03.564Z",
-   "colours": [
-    "White",
-    "Black",
-    "Navy Blue",
-    "Grey Melange",
-    "Maroon",
-    "Olive Green",
-    "Mustard Yellow",
-    "Light Baby Pink",
-    "Lavender",
-    "Coral",
-    "Mint",
-    "Baby Blue"
-   ],
-   "defaultColour": "Black"
+   "options": [
+    {
+     "name": "Colour",
+     "values": [
+      "White",
+      "Black",
+      "Navy Blue",
+      "Grey Melange",
+      "Maroon",
+      "Olive Green",
+      "Mustard Yellow",
+      "Light Baby Pink",
+      "Lavender",
+      "Coral",
+      "Mint",
+      "Baby Blue"
+     ],
+     "default": "Black"
+    },
+    {
+     "name": "Size",
+     "values": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+     ]
+    }
+   ]
   },
   {
    "category": "apparel",
@@ -10156,21 +12032,38 @@
     "sweatshirt"
    ],
    "updatedAt": "2026-12-24T03:48:06.080Z",
-   "colours": [
-    "White",
-    "Black",
-    "Navy Blue",
-    "Grey Melange",
-    "Maroon",
-    "Olive Green",
-    "Mustard Yellow",
-    "Light Baby Pink",
-    "Lavender",
-    "Coral",
-    "Mint",
-    "Baby Blue"
-   ],
-   "defaultColour": "Black"
+   "options": [
+    {
+     "name": "Colour",
+     "values": [
+      "White",
+      "Black",
+      "Navy Blue",
+      "Grey Melange",
+      "Maroon",
+      "Olive Green",
+      "Mustard Yellow",
+      "Light Baby Pink",
+      "Lavender",
+      "Coral",
+      "Mint",
+      "Baby Blue"
+     ],
+     "default": "Black"
+    },
+    {
+     "name": "Size",
+     "values": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+     ]
+    }
+   ]
   },
   {
    "category": "apparel",
@@ -10198,21 +12091,38 @@
    ],
    "updatedAt": "2026-12-24T03:48:08.180Z",
    "hidden": true,
-   "colours": [
-    "White",
-    "Black",
-    "Navy Blue",
-    "Grey Melange",
-    "Maroon",
-    "Olive Green",
-    "Mustard Yellow",
-    "Light Baby Pink",
-    "Lavender",
-    "Coral",
-    "Mint",
-    "Baby Blue"
-   ],
-   "defaultColour": "Black"
+   "options": [
+    {
+     "name": "Colour",
+     "values": [
+      "White",
+      "Black",
+      "Navy Blue",
+      "Grey Melange",
+      "Maroon",
+      "Olive Green",
+      "Mustard Yellow",
+      "Light Baby Pink",
+      "Lavender",
+      "Coral",
+      "Mint",
+      "Baby Blue"
+     ],
+     "default": "Black"
+    },
+    {
+     "name": "Size",
+     "values": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+     ]
+    }
+   ]
   },
   {
    "category": "accessories",
@@ -10272,21 +12182,38 @@
    ],
    "updatedAt": "2026-12-24T04:04:09.184Z",
    "hidden": true,
-   "colours": [
-    "White",
-    "Black",
-    "Navy Blue",
-    "Grey Melange",
-    "Maroon",
-    "Olive Green",
-    "Mustard Yellow",
-    "Light Baby Pink",
-    "Lavender",
-    "Coral",
-    "Mint",
-    "Baby Blue"
-   ],
-   "defaultColour": "Black"
+   "options": [
+    {
+     "name": "Colour",
+     "values": [
+      "White",
+      "Black",
+      "Navy Blue",
+      "Grey Melange",
+      "Maroon",
+      "Olive Green",
+      "Mustard Yellow",
+      "Light Baby Pink",
+      "Lavender",
+      "Coral",
+      "Mint",
+      "Baby Blue"
+     ],
+     "default": "Black"
+    },
+    {
+     "name": "Size",
+     "values": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+     ]
+    }
+   ]
   },
   {
    "category": "apparel",
@@ -10317,28 +12244,44 @@
     "zelqio"
    ],
    "updatedAt": "2026-12-24T04:04:09.562Z",
-   "colours": [
-    "White",
-    "Black",
-    "Navy Blue",
-    "Grey Melange",
-    "Bottle Green",
-    "Royal Blue",
-    "Red",
-    "Maroon",
-    "Purple",
-    "Golden Yellow",
-    "Petrol Blue",
-    "Olive Green",
-    "Mustard Yellow",
-    "Light Baby Pink",
-    "Lavender",
-    "Coral",
-    "Mint",
-    "Baby Blue",
-    "Off White"
-   ],
-   "defaultColour": "White"
+   "options": [
+    {
+     "name": "Colour",
+     "values": [
+      "White",
+      "Black",
+      "Navy Blue",
+      "Grey Melange",
+      "Bottle Green",
+      "Royal Blue",
+      "Red",
+      "Maroon",
+      "Purple",
+      "Golden Yellow",
+      "Petrol Blue",
+      "Olive Green",
+      "Mustard Yellow",
+      "Light Baby Pink",
+      "Lavender",
+      "Coral",
+      "Mint",
+      "Baby Blue",
+      "Off White"
+     ],
+     "default": "White"
+    },
+    {
+     "name": "Size",
+     "values": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+     ]
+    }
+   ]
   },
   {
    "category": "apparel",
@@ -10367,21 +12310,38 @@
     "zelqio"
    ],
    "updatedAt": "2026-12-24T04:04:09.978Z",
-   "colours": [
-    "White",
-    "Black",
-    "Navy Blue",
-    "Grey Melange",
-    "Maroon",
-    "Olive Green",
-    "Mustard Yellow",
-    "Light Baby Pink",
-    "Lavender",
-    "Coral",
-    "Mint",
-    "Baby Blue"
-   ],
-   "defaultColour": "Black"
+   "options": [
+    {
+     "name": "Colour",
+     "values": [
+      "White",
+      "Black",
+      "Navy Blue",
+      "Grey Melange",
+      "Maroon",
+      "Olive Green",
+      "Mustard Yellow",
+      "Light Baby Pink",
+      "Lavender",
+      "Coral",
+      "Mint",
+      "Baby Blue"
+     ],
+     "default": "Black"
+    },
+    {
+     "name": "Size",
+     "values": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+     ]
+    }
+   ]
   },
   {
    "category": "cushions",
@@ -10430,16 +12390,21 @@
     "zipper"
    ],
    "updatedAt": "2026-12-24T04:03:38.007Z",
-   "colours": [
-    "White",
-    "Black",
-    "Navy Blue",
-    "Bottle Green",
-    "Red",
-    "Maroon",
-    "Khaki"
-   ],
-   "defaultColour": "White"
+   "options": [
+    {
+     "name": "Colour",
+     "values": [
+      "White",
+      "Black",
+      "Navy Blue",
+      "Bottle Green",
+      "Red",
+      "Maroon",
+      "Khaki"
+     ],
+     "default": "White"
+    }
+   ]
   }
  ]
 }
