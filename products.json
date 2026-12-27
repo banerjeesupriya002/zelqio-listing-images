@@ -209,7 +209,11 @@
      ],
      "pic": "White"
     }
-   ]
+   ],
+   "colourImages": {
+    "White": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/bengali-bazaar-bag-typography-tote/zq-col-white.jpg",
+    "Black": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/bengali-bazaar-bag-typography-tote/zq-col-black.jpg"
+   }
   },
   {
    "id": "kolam-pattern-cushion-covers-set-of-2-16-16-in",
@@ -430,7 +434,11 @@
      ],
      "pic": "White"
     }
-   ]
+   ],
+   "colourImages": {
+    "White": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/could-have-been-an-email-office-humour-tote/zq-col-white.jpg",
+    "Black": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/could-have-been-an-email-office-humour-tote/zq-col-black.jpg"
+   }
   },
   {
    "id": "madhubani-fish-peacock-lotus-cushion-covers-set-of-3-for-sofa-16-16-in",
@@ -1673,7 +1681,21 @@
       "3XL"
      ]
     }
-   ]
+   ],
+   "colourImages": {
+    "White": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/midnight-jam-sweatshirt/zq-col-white.jpg",
+    "Black": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/midnight-jam-sweatshirt/zq-col-black.jpg",
+    "Navy Blue": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/midnight-jam-sweatshirt/zq-col-navy-blue.jpg",
+    "Grey Melange": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/midnight-jam-sweatshirt/zq-col-grey-melange.jpg",
+    "Maroon": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/midnight-jam-sweatshirt/zq-col-maroon.jpg",
+    "Olive Green": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/midnight-jam-sweatshirt/zq-col-olive-green.jpg",
+    "Mustard Yellow": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/midnight-jam-sweatshirt/zq-col-mustard-yellow.jpg",
+    "Light Baby Pink": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/midnight-jam-sweatshirt/zq-col-light-baby-pink.jpg",
+    "Lavender": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/midnight-jam-sweatshirt/zq-col-lavender.jpg",
+    "Coral": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/midnight-jam-sweatshirt/zq-col-coral.jpg",
+    "Mint": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/midnight-jam-sweatshirt/zq-col-mint.jpg",
+    "Baby Blue": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/midnight-jam-sweatshirt/zq-col-baby-blue.jpg"
+   }
   },
   {
    "category": "apparel",
@@ -2732,7 +2754,7 @@
    "category": "apparel",
    "description": "Car on winding road at sunset.",
    "id": "road-trip-playlist-hoodie",
-   "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/road-trip-playlist-hoodie/mock-2-flat-lay.jpg",
+   "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/road-trip-playlist-hoodie/zq2-flat-lay.jpg",
    "images": [
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/road-trip-playlist-hoodie/04-closeup-art.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/road-trip-playlist-hoodie/05-benefits.jpg",
@@ -2784,7 +2806,24 @@
       "3XL"
      ]
     }
-   ]
+   ],
+   "colourImages": {
+    "White": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/road-trip-playlist-hoodie/zq-col-white.jpg",
+    "Black": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/road-trip-playlist-hoodie/zq-col-black.jpg",
+    "Navy Blue": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/road-trip-playlist-hoodie/zq-col-navy-blue.jpg",
+    "Grey Melange": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/road-trip-playlist-hoodie/zq-col-grey-melange.jpg",
+    "Bottle Green": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/road-trip-playlist-hoodie/zq-col-bottle-green.jpg",
+    "Royal Blue": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/road-trip-playlist-hoodie/zq-col-royal-blue.jpg",
+    "Red": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/road-trip-playlist-hoodie/zq-col-red.jpg",
+    "Maroon": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/road-trip-playlist-hoodie/zq-col-maroon.jpg",
+    "Olive Green": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/road-trip-playlist-hoodie/zq-col-olive-green.jpg",
+    "Mustard Yellow": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/road-trip-playlist-hoodie/zq-col-mustard-yellow.jpg",
+    "Light Baby Pink": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/road-trip-playlist-hoodie/zq-col-light-baby-pink.jpg",
+    "Lavender": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/road-trip-playlist-hoodie/zq-col-lavender.jpg",
+    "Coral": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/road-trip-playlist-hoodie/zq-col-coral.jpg",
+    "Mint": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/road-trip-playlist-hoodie/zq-col-mint.jpg",
+    "Baby Blue": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/road-trip-playlist-hoodie/zq-col-baby-blue.jpg"
+   }
   },
   {
    "category": "accessories",
@@ -2864,13 +2903,22 @@
      ],
      "pic": "White"
     }
-   ]
+   ],
+   "colourImages": {
+    "White": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/wanderlust-map-tote/zq-col-white.jpg",
+    "Black": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/wanderlust-map-tote/zq-col-black.jpg",
+    "Navy Blue": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/wanderlust-map-tote/zq-col-navy-blue.jpg",
+    "Bottle Green": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/wanderlust-map-tote/zq-col-bottle-green.jpg",
+    "Red": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/wanderlust-map-tote/zq-col-red.jpg",
+    "Maroon": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/wanderlust-map-tote/zq-col-maroon.jpg",
+    "Khaki": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/wanderlust-map-tote/zq-col-khaki.jpg"
+   }
   },
   {
    "category": "apparel",
    "description": "Vinyl disc sunrise.",
    "id": "vinyl-collector-hoodie",
-   "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/vinyl-collector-hoodie/mock-2-flat-lay.jpg",
+   "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/vinyl-collector-hoodie/zq2-flat-lay.jpg",
    "images": [
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/vinyl-collector-hoodie/04-closeup-art.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/vinyl-collector-hoodie/05-benefits.jpg",
@@ -2921,7 +2969,24 @@
       "3XL"
      ]
     }
-   ]
+   ],
+   "colourImages": {
+    "White": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/vinyl-collector-hoodie/zq-col-white.jpg",
+    "Black": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/vinyl-collector-hoodie/zq-col-black.jpg",
+    "Navy Blue": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/vinyl-collector-hoodie/zq-col-navy-blue.jpg",
+    "Grey Melange": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/vinyl-collector-hoodie/zq-col-grey-melange.jpg",
+    "Bottle Green": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/vinyl-collector-hoodie/zq-col-bottle-green.jpg",
+    "Royal Blue": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/vinyl-collector-hoodie/zq-col-royal-blue.jpg",
+    "Red": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/vinyl-collector-hoodie/zq-col-red.jpg",
+    "Maroon": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/vinyl-collector-hoodie/zq-col-maroon.jpg",
+    "Olive Green": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/vinyl-collector-hoodie/zq-col-olive-green.jpg",
+    "Mustard Yellow": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/vinyl-collector-hoodie/zq-col-mustard-yellow.jpg",
+    "Light Baby Pink": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/vinyl-collector-hoodie/zq-col-light-baby-pink.jpg",
+    "Lavender": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/vinyl-collector-hoodie/zq-col-lavender.jpg",
+    "Coral": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/vinyl-collector-hoodie/zq-col-coral.jpg",
+    "Mint": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/vinyl-collector-hoodie/zq-col-mint.jpg",
+    "Baby Blue": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/vinyl-collector-hoodie/zq-col-baby-blue.jpg"
+   }
   },
   {
    "category": "apparel",
@@ -3041,7 +3106,7 @@
    "category": "apparel",
    "description": "Tiny moon phases line, off-white.",
    "id": "minimal-moon-hoodie",
-   "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/minimal-moon-hoodie/mock-2-flat-lay.jpg",
+   "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/minimal-moon-hoodie/zq2-flat-lay.jpg",
    "images": [
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/minimal-moon-hoodie/04-closeup-art.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/minimal-moon-hoodie/05-benefits.jpg",
@@ -3092,7 +3157,24 @@
       "3XL"
      ]
     }
-   ]
+   ],
+   "colourImages": {
+    "White": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/minimal-moon-hoodie/zq-col-white.jpg",
+    "Black": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/minimal-moon-hoodie/zq-col-black.jpg",
+    "Navy Blue": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/minimal-moon-hoodie/zq-col-navy-blue.jpg",
+    "Grey Melange": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/minimal-moon-hoodie/zq-col-grey-melange.jpg",
+    "Bottle Green": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/minimal-moon-hoodie/zq-col-bottle-green.jpg",
+    "Royal Blue": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/minimal-moon-hoodie/zq-col-royal-blue.jpg",
+    "Red": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/minimal-moon-hoodie/zq-col-red.jpg",
+    "Maroon": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/minimal-moon-hoodie/zq-col-maroon.jpg",
+    "Olive Green": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/minimal-moon-hoodie/zq-col-olive-green.jpg",
+    "Mustard Yellow": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/minimal-moon-hoodie/zq-col-mustard-yellow.jpg",
+    "Light Baby Pink": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/minimal-moon-hoodie/zq-col-light-baby-pink.jpg",
+    "Lavender": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/minimal-moon-hoodie/zq-col-lavender.jpg",
+    "Coral": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/minimal-moon-hoodie/zq-col-coral.jpg",
+    "Mint": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/minimal-moon-hoodie/zq-col-mint.jpg",
+    "Baby Blue": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/minimal-moon-hoodie/zq-col-baby-blue.jpg"
+   }
   },
   {
    "category": "accessories",
@@ -3255,7 +3337,16 @@
      ],
      "pic": "White"
     }
-   ]
+   ],
+   "colourImages": {
+    "White": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/paw-print-tote/zq-col-white.jpg",
+    "Black": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/paw-print-tote/zq-col-black.jpg",
+    "Navy Blue": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/paw-print-tote/zq-col-navy-blue.jpg",
+    "Bottle Green": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/paw-print-tote/zq-col-bottle-green.jpg",
+    "Red": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/paw-print-tote/zq-col-red.jpg",
+    "Maroon": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/paw-print-tote/zq-col-maroon.jpg",
+    "Khaki": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/paw-print-tote/zq-col-khaki.jpg"
+   }
   },
   {
    "category": "drinkware",
@@ -3727,7 +3818,7 @@
    "id": "zelqio-new-year-hinglish-sweatshirt",
    "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-new-year-hinglish-sweatshirt/mock-3-styled.jpg",
    "images": [
-    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-new-year-hinglish-sweatshirt/mock-2-flat-lay.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-new-year-hinglish-sweatshirt/zq2-flat-lay.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-new-year-hinglish-sweatshirt/04-closeup-art.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-new-year-hinglish-sweatshirt/05-benefits.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-new-year-hinglish-sweatshirt/size-chart-uh26-v1.jpg"
@@ -3776,7 +3867,21 @@
       "3XL"
      ]
     }
-   ]
+   ],
+   "colourImages": {
+    "White": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-new-year-hinglish-sweatshirt/zq-col-white.jpg",
+    "Black": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-new-year-hinglish-sweatshirt/zq-col-black.jpg",
+    "Navy Blue": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-new-year-hinglish-sweatshirt/zq-col-navy-blue.jpg",
+    "Grey Melange": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-new-year-hinglish-sweatshirt/zq-col-grey-melange.jpg",
+    "Maroon": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-new-year-hinglish-sweatshirt/zq-col-maroon.jpg",
+    "Olive Green": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-new-year-hinglish-sweatshirt/zq-col-olive-green.jpg",
+    "Mustard Yellow": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-new-year-hinglish-sweatshirt/zq-col-mustard-yellow.jpg",
+    "Light Baby Pink": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-new-year-hinglish-sweatshirt/zq-col-light-baby-pink.jpg",
+    "Lavender": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-new-year-hinglish-sweatshirt/zq-col-lavender.jpg",
+    "Coral": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-new-year-hinglish-sweatshirt/zq-col-coral.jpg",
+    "Mint": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-new-year-hinglish-sweatshirt/zq-col-mint.jpg",
+    "Baby Blue": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-new-year-hinglish-sweatshirt/zq-col-baby-blue.jpg"
+   }
   },
   {
    "category": "accessories",
@@ -4040,7 +4145,7 @@
    "id": "woof-wednesday-sweatshirt",
    "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/woof-wednesday-sweatshirt/zq-mock-3-styled.jpg",
    "images": [
-    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/woof-wednesday-sweatshirt/zq-mock-2-flat-lay.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/woof-wednesday-sweatshirt/zq2-flat-lay.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/woof-wednesday-sweatshirt/04-closeup-art.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/woof-wednesday-sweatshirt/05-benefits.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/woof-wednesday-sweatshirt/size-chart-uh26-v1.jpg"
@@ -4088,7 +4193,21 @@
       "3XL"
      ]
     }
-   ]
+   ],
+   "colourImages": {
+    "White": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/woof-wednesday-sweatshirt/zq-col-white.jpg",
+    "Black": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/woof-wednesday-sweatshirt/zq-col-black.jpg",
+    "Navy Blue": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/woof-wednesday-sweatshirt/zq-col-navy-blue.jpg",
+    "Grey Melange": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/woof-wednesday-sweatshirt/zq-col-grey-melange.jpg",
+    "Maroon": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/woof-wednesday-sweatshirt/zq-col-maroon.jpg",
+    "Olive Green": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/woof-wednesday-sweatshirt/zq-col-olive-green.jpg",
+    "Mustard Yellow": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/woof-wednesday-sweatshirt/zq-col-mustard-yellow.jpg",
+    "Light Baby Pink": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/woof-wednesday-sweatshirt/zq-col-light-baby-pink.jpg",
+    "Lavender": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/woof-wednesday-sweatshirt/zq-col-lavender.jpg",
+    "Coral": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/woof-wednesday-sweatshirt/zq-col-coral.jpg",
+    "Mint": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/woof-wednesday-sweatshirt/zq-col-mint.jpg",
+    "Baby Blue": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/woof-wednesday-sweatshirt/zq-col-baby-blue.jpg"
+   }
   },
   {
    "category": "cushions",
@@ -7576,7 +7695,7 @@
    "category": "apparel",
    "description": "\"THAND RAKH\" with a snowflake and \"chill hai, sab theek hai\" – an original ZELQIO design for students and young professionals.",
    "id": "zelqio-thand-rakh-hinglish-winter-hoodie",
-   "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-thand-rakh-hinglish-winter-hoodie/zq-mock-2-flat-lay.jpg",
+   "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-thand-rakh-hinglish-winter-hoodie/zq2-flat-lay.jpg",
    "images": [
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-thand-rakh-hinglish-winter-hoodie/2026-12-04-1_03_closeup.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-thand-rakh-hinglish-winter-hoodie/2026-12-04-1_06_size.jpg",
@@ -7630,7 +7749,24 @@
       "3XL"
      ]
     }
-   ]
+   ],
+   "colourImages": {
+    "White": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-thand-rakh-hinglish-winter-hoodie/zq-col-white.jpg",
+    "Black": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-thand-rakh-hinglish-winter-hoodie/zq-col-black.jpg",
+    "Navy Blue": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-thand-rakh-hinglish-winter-hoodie/zq-col-navy-blue.jpg",
+    "Grey Melange": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-thand-rakh-hinglish-winter-hoodie/zq-col-grey-melange.jpg",
+    "Bottle Green": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-thand-rakh-hinglish-winter-hoodie/zq-col-bottle-green.jpg",
+    "Royal Blue": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-thand-rakh-hinglish-winter-hoodie/zq-col-royal-blue.jpg",
+    "Red": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-thand-rakh-hinglish-winter-hoodie/zq-col-red.jpg",
+    "Maroon": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-thand-rakh-hinglish-winter-hoodie/zq-col-maroon.jpg",
+    "Olive Green": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-thand-rakh-hinglish-winter-hoodie/zq-col-olive-green.jpg",
+    "Mustard Yellow": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-thand-rakh-hinglish-winter-hoodie/zq-col-mustard-yellow.jpg",
+    "Light Baby Pink": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-thand-rakh-hinglish-winter-hoodie/zq-col-light-baby-pink.jpg",
+    "Lavender": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-thand-rakh-hinglish-winter-hoodie/zq-col-lavender.jpg",
+    "Coral": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-thand-rakh-hinglish-winter-hoodie/zq-col-coral.jpg",
+    "Mint": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-thand-rakh-hinglish-winter-hoodie/zq-col-mint.jpg",
+    "Baby Blue": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-thand-rakh-hinglish-winter-hoodie/zq-col-baby-blue.jpg"
+   }
   },
   {
    "category": "apparel",
@@ -7825,7 +7961,7 @@
    "category": "apparel",
    "description": "\"THODA ADJUST KAR LO\" in bold cream and saffron with a \"since forever\" tag – an original ZELQIO design for every Indian who has heard it at home.",
    "id": "zelqio-thoda-adjust-kar-lo-hinglish-winter-hoodie",
-   "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-thoda-adjust-kar-lo-hinglish-winter-hoodie/zq-mock-2-flat-lay.jpg",
+   "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-thoda-adjust-kar-lo-hinglish-winter-hoodie/zq2-flat-lay.jpg",
    "images": [
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-thoda-adjust-kar-lo-hinglish-winter-hoodie/2026-12-05-3_03_closeup.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-thoda-adjust-kar-lo-hinglish-winter-hoodie/2026-12-05-3_06_size.jpg",
@@ -7880,7 +8016,24 @@
       "3XL"
      ]
     }
-   ]
+   ],
+   "colourImages": {
+    "White": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-thoda-adjust-kar-lo-hinglish-winter-hoodie/zq-col-white.jpg",
+    "Black": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-thoda-adjust-kar-lo-hinglish-winter-hoodie/zq-col-black.jpg",
+    "Navy Blue": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-thoda-adjust-kar-lo-hinglish-winter-hoodie/zq-col-navy-blue.jpg",
+    "Grey Melange": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-thoda-adjust-kar-lo-hinglish-winter-hoodie/zq-col-grey-melange.jpg",
+    "Bottle Green": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-thoda-adjust-kar-lo-hinglish-winter-hoodie/zq-col-bottle-green.jpg",
+    "Royal Blue": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-thoda-adjust-kar-lo-hinglish-winter-hoodie/zq-col-royal-blue.jpg",
+    "Red": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-thoda-adjust-kar-lo-hinglish-winter-hoodie/zq-col-red.jpg",
+    "Maroon": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-thoda-adjust-kar-lo-hinglish-winter-hoodie/zq-col-maroon.jpg",
+    "Olive Green": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-thoda-adjust-kar-lo-hinglish-winter-hoodie/zq-col-olive-green.jpg",
+    "Mustard Yellow": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-thoda-adjust-kar-lo-hinglish-winter-hoodie/zq-col-mustard-yellow.jpg",
+    "Light Baby Pink": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-thoda-adjust-kar-lo-hinglish-winter-hoodie/zq-col-light-baby-pink.jpg",
+    "Lavender": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-thoda-adjust-kar-lo-hinglish-winter-hoodie/zq-col-lavender.jpg",
+    "Coral": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-thoda-adjust-kar-lo-hinglish-winter-hoodie/zq-col-coral.jpg",
+    "Mint": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-thoda-adjust-kar-lo-hinglish-winter-hoodie/zq-col-mint.jpg",
+    "Baby Blue": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-thoda-adjust-kar-lo-hinglish-winter-hoodie/zq-col-baby-blue.jpg"
+   }
   },
   {
    "category": "apparel",
@@ -7956,7 +8109,7 @@
    "id": "zelqio-soft-life-hard-budget-winter-sweatshirt",
    "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-soft-life-hard-budget-winter-sweatshirt/mock-3-styled.jpg",
    "images": [
-    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-soft-life-hard-budget-winter-sweatshirt/mock-2-flat-lay.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-soft-life-hard-budget-winter-sweatshirt/zq2-flat-lay.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-soft-life-hard-budget-winter-sweatshirt/2026-12-07-3_04_closeup.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-soft-life-hard-budget-winter-sweatshirt/2026-12-07-3_07_size.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-soft-life-hard-budget-winter-sweatshirt/2026-12-07-3_08_benefits.jpg"
@@ -8007,7 +8160,21 @@
       "3XL"
      ]
     }
-   ]
+   ],
+   "colourImages": {
+    "White": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-soft-life-hard-budget-winter-sweatshirt/zq-col-white.jpg",
+    "Black": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-soft-life-hard-budget-winter-sweatshirt/zq-col-black.jpg",
+    "Navy Blue": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-soft-life-hard-budget-winter-sweatshirt/zq-col-navy-blue.jpg",
+    "Grey Melange": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-soft-life-hard-budget-winter-sweatshirt/zq-col-grey-melange.jpg",
+    "Maroon": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-soft-life-hard-budget-winter-sweatshirt/zq-col-maroon.jpg",
+    "Olive Green": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-soft-life-hard-budget-winter-sweatshirt/zq-col-olive-green.jpg",
+    "Mustard Yellow": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-soft-life-hard-budget-winter-sweatshirt/zq-col-mustard-yellow.jpg",
+    "Light Baby Pink": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-soft-life-hard-budget-winter-sweatshirt/zq-col-light-baby-pink.jpg",
+    "Lavender": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-soft-life-hard-budget-winter-sweatshirt/zq-col-lavender.jpg",
+    "Coral": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-soft-life-hard-budget-winter-sweatshirt/zq-col-coral.jpg",
+    "Mint": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-soft-life-hard-budget-winter-sweatshirt/zq-col-mint.jpg",
+    "Baby Blue": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-soft-life-hard-budget-winter-sweatshirt/zq-col-baby-blue.jpg"
+   }
   },
   {
    "category": "apparel",
@@ -8015,7 +8182,7 @@
    "id": "zelqio-attendance-short-hai-vibes-full-hai-hinglish-campus-sweatshirt",
    "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-attendance-short-hai-vibes-full-hai-hinglish-campus-sweatshirt/mock-3-styled.jpg",
    "images": [
-    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-attendance-short-hai-vibes-full-hai-hinglish-campus-sweatshirt/mock-2-flat-lay.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-attendance-short-hai-vibes-full-hai-hinglish-campus-sweatshirt/zq2-flat-lay.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-attendance-short-hai-vibes-full-hai-hinglish-campus-sweatshirt/2026-12-08-2_04_closeup.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-attendance-short-hai-vibes-full-hai-hinglish-campus-sweatshirt/2026-12-08-2_07_size.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-attendance-short-hai-vibes-full-hai-hinglish-campus-sweatshirt/2026-12-08-2_08_benefits.jpg"
@@ -8068,7 +8235,21 @@
       "3XL"
      ]
     }
-   ]
+   ],
+   "colourImages": {
+    "White": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-attendance-short-hai-vibes-full-hai-hinglish-campus-sweatshirt/zq-col-white.jpg",
+    "Black": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-attendance-short-hai-vibes-full-hai-hinglish-campus-sweatshirt/zq-col-black.jpg",
+    "Navy Blue": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-attendance-short-hai-vibes-full-hai-hinglish-campus-sweatshirt/zq-col-navy-blue.jpg",
+    "Grey Melange": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-attendance-short-hai-vibes-full-hai-hinglish-campus-sweatshirt/zq-col-grey-melange.jpg",
+    "Maroon": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-attendance-short-hai-vibes-full-hai-hinglish-campus-sweatshirt/zq-col-maroon.jpg",
+    "Olive Green": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-attendance-short-hai-vibes-full-hai-hinglish-campus-sweatshirt/zq-col-olive-green.jpg",
+    "Mustard Yellow": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-attendance-short-hai-vibes-full-hai-hinglish-campus-sweatshirt/zq-col-mustard-yellow.jpg",
+    "Light Baby Pink": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-attendance-short-hai-vibes-full-hai-hinglish-campus-sweatshirt/zq-col-light-baby-pink.jpg",
+    "Lavender": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-attendance-short-hai-vibes-full-hai-hinglish-campus-sweatshirt/zq-col-lavender.jpg",
+    "Coral": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-attendance-short-hai-vibes-full-hai-hinglish-campus-sweatshirt/zq-col-coral.jpg",
+    "Mint": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-attendance-short-hai-vibes-full-hai-hinglish-campus-sweatshirt/zq-col-mint.jpg",
+    "Baby Blue": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-attendance-short-hai-vibes-full-hai-hinglish-campus-sweatshirt/zq-col-baby-blue.jpg"
+   }
   },
   {
    "category": "apparel",
@@ -8481,7 +8662,7 @@
     "mode",
     "the-line"
    ],
-   "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/clutch-mode-on-hoodie/mock-2-flat-lay.jpg",
+   "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/clutch-mode-on-hoodie/zq2-flat-lay.jpg",
    "images": [
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/clutch-mode-on-hoodie/gz02-11-3-closeup.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/clutch-mode-on-hoodie/size-chart-uh24-v1.jpg"
@@ -8521,7 +8702,24 @@
       "3XL"
      ]
     }
-   ]
+   ],
+   "colourImages": {
+    "White": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/clutch-mode-on-hoodie/zq-col-white.jpg",
+    "Black": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/clutch-mode-on-hoodie/zq-col-black.jpg",
+    "Navy Blue": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/clutch-mode-on-hoodie/zq-col-navy-blue.jpg",
+    "Grey Melange": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/clutch-mode-on-hoodie/zq-col-grey-melange.jpg",
+    "Bottle Green": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/clutch-mode-on-hoodie/zq-col-bottle-green.jpg",
+    "Royal Blue": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/clutch-mode-on-hoodie/zq-col-royal-blue.jpg",
+    "Red": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/clutch-mode-on-hoodie/zq-col-red.jpg",
+    "Maroon": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/clutch-mode-on-hoodie/zq-col-maroon.jpg",
+    "Olive Green": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/clutch-mode-on-hoodie/zq-col-olive-green.jpg",
+    "Mustard Yellow": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/clutch-mode-on-hoodie/zq-col-mustard-yellow.jpg",
+    "Light Baby Pink": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/clutch-mode-on-hoodie/zq-col-light-baby-pink.jpg",
+    "Lavender": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/clutch-mode-on-hoodie/zq-col-lavender.jpg",
+    "Coral": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/clutch-mode-on-hoodie/zq-col-coral.jpg",
+    "Mint": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/clutch-mode-on-hoodie/zq-col-mint.jpg",
+    "Baby Blue": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/clutch-mode-on-hoodie/zq-col-baby-blue.jpg"
+   }
   },
   {
    "category": "apparel",
@@ -8700,7 +8898,7 @@
     "nights",
     "the-line"
    ],
-   "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/floodlight-nights-hoodie/mock-2-flat-lay.jpg",
+   "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/floodlight-nights-hoodie/zq2-flat-lay.jpg",
    "images": [
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/floodlight-nights-hoodie/gz03-05-3-closeup.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/floodlight-nights-hoodie/size-chart-uh24-v1.jpg"
@@ -8740,7 +8938,24 @@
       "3XL"
      ]
     }
-   ]
+   ],
+   "colourImages": {
+    "White": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/floodlight-nights-hoodie/zq-col-white.jpg",
+    "Black": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/floodlight-nights-hoodie/zq-col-black.jpg",
+    "Navy Blue": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/floodlight-nights-hoodie/zq-col-navy-blue.jpg",
+    "Grey Melange": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/floodlight-nights-hoodie/zq-col-grey-melange.jpg",
+    "Bottle Green": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/floodlight-nights-hoodie/zq-col-bottle-green.jpg",
+    "Royal Blue": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/floodlight-nights-hoodie/zq-col-royal-blue.jpg",
+    "Red": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/floodlight-nights-hoodie/zq-col-red.jpg",
+    "Maroon": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/floodlight-nights-hoodie/zq-col-maroon.jpg",
+    "Olive Green": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/floodlight-nights-hoodie/zq-col-olive-green.jpg",
+    "Mustard Yellow": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/floodlight-nights-hoodie/zq-col-mustard-yellow.jpg",
+    "Light Baby Pink": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/floodlight-nights-hoodie/zq-col-light-baby-pink.jpg",
+    "Lavender": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/floodlight-nights-hoodie/zq-col-lavender.jpg",
+    "Coral": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/floodlight-nights-hoodie/zq-col-coral.jpg",
+    "Mint": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/floodlight-nights-hoodie/zq-col-mint.jpg",
+    "Baby Blue": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/floodlight-nights-hoodie/zq-col-baby-blue.jpg"
+   }
   },
   {
    "category": "apparel",
@@ -8939,7 +9154,7 @@
    "category": "apparel",
    "description": "A printed design that says “Overthinking ka PhD”, made for the desi memes & hinglish humour crowd. Specifications: Colour: Black. Size: XS-3XL. Material: 90% cotton 10% polyester, 300 GSM.",
    "id": "overthinking-ka-degree-hoodie",
-   "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/overthinking-ka-degree-hoodie/mock-2-flat-lay.jpg",
+   "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/overthinking-ka-degree-hoodie/zq2-flat-lay.jpg",
    "images": [
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/overthinking-ka-degree-hoodie/gz04-04-3-closeup.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/overthinking-ka-degree-hoodie/size-chart-uh24-v1.jpg"
@@ -8990,7 +9205,24 @@
       "3XL"
      ]
     }
-   ]
+   ],
+   "colourImages": {
+    "White": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/overthinking-ka-degree-hoodie/zq-col-white.jpg",
+    "Black": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/overthinking-ka-degree-hoodie/zq-col-black.jpg",
+    "Navy Blue": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/overthinking-ka-degree-hoodie/zq-col-navy-blue.jpg",
+    "Grey Melange": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/overthinking-ka-degree-hoodie/zq-col-grey-melange.jpg",
+    "Bottle Green": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/overthinking-ka-degree-hoodie/zq-col-bottle-green.jpg",
+    "Royal Blue": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/overthinking-ka-degree-hoodie/zq-col-royal-blue.jpg",
+    "Red": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/overthinking-ka-degree-hoodie/zq-col-red.jpg",
+    "Maroon": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/overthinking-ka-degree-hoodie/zq-col-maroon.jpg",
+    "Olive Green": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/overthinking-ka-degree-hoodie/zq-col-olive-green.jpg",
+    "Mustard Yellow": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/overthinking-ka-degree-hoodie/zq-col-mustard-yellow.jpg",
+    "Light Baby Pink": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/overthinking-ka-degree-hoodie/zq-col-light-baby-pink.jpg",
+    "Lavender": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/overthinking-ka-degree-hoodie/zq-col-lavender.jpg",
+    "Coral": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/overthinking-ka-degree-hoodie/zq-col-coral.jpg",
+    "Mint": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/overthinking-ka-degree-hoodie/zq-col-mint.jpg",
+    "Baby Blue": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/overthinking-ka-degree-hoodie/zq-col-baby-blue.jpg"
+   }
   },
   {
    "category": "apparel",
@@ -9032,7 +9264,7 @@
    "id": "zelqio-winter-arc-on-habit-checklist-sweatshirt",
    "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-winter-arc-on-habit-checklist-sweatshirt/mock-3-styled.jpg",
    "images": [
-    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-winter-arc-on-habit-checklist-sweatshirt/mock-2-flat-lay.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-winter-arc-on-habit-checklist-sweatshirt/zq2-flat-lay.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-winter-arc-on-habit-checklist-sweatshirt/2026-11-28-4_03_closeup.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-winter-arc-on-habit-checklist-sweatshirt/2026-11-28-4_06_size.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-winter-arc-on-habit-checklist-sweatshirt/2026-11-28-4_07_benefits.jpg"
@@ -9082,7 +9314,21 @@
       "3XL"
      ]
     }
-   ]
+   ],
+   "colourImages": {
+    "White": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-winter-arc-on-habit-checklist-sweatshirt/zq-col-white.jpg",
+    "Black": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-winter-arc-on-habit-checklist-sweatshirt/zq-col-black.jpg",
+    "Navy Blue": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-winter-arc-on-habit-checklist-sweatshirt/zq-col-navy-blue.jpg",
+    "Grey Melange": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-winter-arc-on-habit-checklist-sweatshirt/zq-col-grey-melange.jpg",
+    "Maroon": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-winter-arc-on-habit-checklist-sweatshirt/zq-col-maroon.jpg",
+    "Olive Green": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-winter-arc-on-habit-checklist-sweatshirt/zq-col-olive-green.jpg",
+    "Mustard Yellow": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-winter-arc-on-habit-checklist-sweatshirt/zq-col-mustard-yellow.jpg",
+    "Light Baby Pink": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-winter-arc-on-habit-checklist-sweatshirt/zq-col-light-baby-pink.jpg",
+    "Lavender": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-winter-arc-on-habit-checklist-sweatshirt/zq-col-lavender.jpg",
+    "Coral": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-winter-arc-on-habit-checklist-sweatshirt/zq-col-coral.jpg",
+    "Mint": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-winter-arc-on-habit-checklist-sweatshirt/zq-col-mint.jpg",
+    "Baby Blue": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-winter-arc-on-habit-checklist-sweatshirt/zq-col-baby-blue.jpg"
+   }
   },
   {
    "category": "apparel",
@@ -9154,7 +9400,7 @@
    "category": "apparel",
    "description": "A \"Rajai Club\" badge on the chest and a large back print with the club rules, starting \"1.",
    "id": "zelqio-rajai-club-member-hinglish-winter-hoodie",
-   "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-rajai-club-member-hinglish-winter-hoodie/mock-2-flat-lay.jpg",
+   "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-rajai-club-member-hinglish-winter-hoodie/zq2-flat-lay.jpg",
    "images": [
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-rajai-club-member-hinglish-winter-hoodie/2026-12-06-4_04_closeup.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-rajai-club-member-hinglish-winter-hoodie/2026-12-06-4_07_size.jpg",
@@ -9209,7 +9455,24 @@
       "3XL"
      ]
     }
-   ]
+   ],
+   "colourImages": {
+    "White": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-rajai-club-member-hinglish-winter-hoodie/zq-col-white.jpg",
+    "Black": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-rajai-club-member-hinglish-winter-hoodie/zq-col-black.jpg",
+    "Navy Blue": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-rajai-club-member-hinglish-winter-hoodie/zq-col-navy-blue.jpg",
+    "Grey Melange": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-rajai-club-member-hinglish-winter-hoodie/zq-col-grey-melange.jpg",
+    "Bottle Green": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-rajai-club-member-hinglish-winter-hoodie/zq-col-bottle-green.jpg",
+    "Royal Blue": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-rajai-club-member-hinglish-winter-hoodie/zq-col-royal-blue.jpg",
+    "Red": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-rajai-club-member-hinglish-winter-hoodie/zq-col-red.jpg",
+    "Maroon": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-rajai-club-member-hinglish-winter-hoodie/zq-col-maroon.jpg",
+    "Olive Green": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-rajai-club-member-hinglish-winter-hoodie/zq-col-olive-green.jpg",
+    "Mustard Yellow": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-rajai-club-member-hinglish-winter-hoodie/zq-col-mustard-yellow.jpg",
+    "Light Baby Pink": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-rajai-club-member-hinglish-winter-hoodie/zq-col-light-baby-pink.jpg",
+    "Lavender": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-rajai-club-member-hinglish-winter-hoodie/zq-col-lavender.jpg",
+    "Coral": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-rajai-club-member-hinglish-winter-hoodie/zq-col-coral.jpg",
+    "Mint": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-rajai-club-member-hinglish-winter-hoodie/zq-col-mint.jpg",
+    "Baby Blue": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-rajai-club-member-hinglish-winter-hoodie/zq-col-baby-blue.jpg"
+   }
   },
   {
    "category": "apparel",
@@ -9344,7 +9607,7 @@
    "category": "apparel",
    "description": "A printed design that says “In my healing era”, made for the mental health & self-care crowd. Specifications: Colour: Black. Size: XS-3XL. Material: 90% cotton 10% polyester, 300 GSM.",
    "id": "healing-era-hoodie",
-   "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/healing-era-hoodie/mock-2-flat-lay.jpg",
+   "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/healing-era-hoodie/zq2-flat-lay.jpg",
    "images": [
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/healing-era-hoodie/gz05-02-3-closeup.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/healing-era-hoodie/size-chart-uh24-v1.jpg"
@@ -9395,7 +9658,24 @@
       "3XL"
      ]
     }
-   ]
+   ],
+   "colourImages": {
+    "White": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/healing-era-hoodie/zq-col-white.jpg",
+    "Black": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/healing-era-hoodie/zq-col-black.jpg",
+    "Navy Blue": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/healing-era-hoodie/zq-col-navy-blue.jpg",
+    "Grey Melange": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/healing-era-hoodie/zq-col-grey-melange.jpg",
+    "Bottle Green": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/healing-era-hoodie/zq-col-bottle-green.jpg",
+    "Royal Blue": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/healing-era-hoodie/zq-col-royal-blue.jpg",
+    "Red": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/healing-era-hoodie/zq-col-red.jpg",
+    "Maroon": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/healing-era-hoodie/zq-col-maroon.jpg",
+    "Olive Green": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/healing-era-hoodie/zq-col-olive-green.jpg",
+    "Mustard Yellow": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/healing-era-hoodie/zq-col-mustard-yellow.jpg",
+    "Light Baby Pink": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/healing-era-hoodie/zq-col-light-baby-pink.jpg",
+    "Lavender": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/healing-era-hoodie/zq-col-lavender.jpg",
+    "Coral": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/healing-era-hoodie/zq-col-coral.jpg",
+    "Mint": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/healing-era-hoodie/zq-col-mint.jpg",
+    "Baby Blue": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/healing-era-hoodie/zq-col-baby-blue.jpg"
+   }
   },
   {
    "category": "apparel",
@@ -9468,7 +9748,7 @@
    "id": "zelqio-razai-mode-on-hindi-winter-sweatshirt",
    "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-razai-mode-on-hindi-winter-sweatshirt/zq-mock-3-styled.jpg",
    "images": [
-    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-razai-mode-on-hindi-winter-sweatshirt/zq-mock-2-flat-lay.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-razai-mode-on-hindi-winter-sweatshirt/zq2-flat-lay.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-razai-mode-on-hindi-winter-sweatshirt/size-chart-qikink-uh26.jpg"
    ],
    "mrp": 1169,
@@ -9517,7 +9797,21 @@
       "3XL"
      ]
     }
-   ]
+   ],
+   "colourImages": {
+    "White": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-razai-mode-on-hindi-winter-sweatshirt/zq-col-white.jpg",
+    "Black": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-razai-mode-on-hindi-winter-sweatshirt/zq-col-black.jpg",
+    "Navy Blue": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-razai-mode-on-hindi-winter-sweatshirt/zq-col-navy-blue.jpg",
+    "Grey Melange": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-razai-mode-on-hindi-winter-sweatshirt/zq-col-grey-melange.jpg",
+    "Maroon": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-razai-mode-on-hindi-winter-sweatshirt/zq-col-maroon.jpg",
+    "Olive Green": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-razai-mode-on-hindi-winter-sweatshirt/zq-col-olive-green.jpg",
+    "Mustard Yellow": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-razai-mode-on-hindi-winter-sweatshirt/zq-col-mustard-yellow.jpg",
+    "Light Baby Pink": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-razai-mode-on-hindi-winter-sweatshirt/zq-col-light-baby-pink.jpg",
+    "Lavender": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-razai-mode-on-hindi-winter-sweatshirt/zq-col-lavender.jpg",
+    "Coral": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-razai-mode-on-hindi-winter-sweatshirt/zq-col-coral.jpg",
+    "Mint": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-razai-mode-on-hindi-winter-sweatshirt/zq-col-mint.jpg",
+    "Baby Blue": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-razai-mode-on-hindi-winter-sweatshirt/zq-col-baby-blue.jpg"
+   }
   },
   {
    "category": "apparel",
@@ -9753,7 +10047,7 @@
    "category": "apparel",
    "description": "A printed design that says “Backbench legacy”, made for the college & exam life crowd. Specifications: Colour: Black. Size: XS-3XL. Material: 90% cotton 10% polyester, 300 GSM.",
    "id": "backbencher-club-hoodie",
-   "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/backbencher-club-hoodie/mock-2-flat-lay.jpg",
+   "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/backbencher-club-hoodie/zq2-flat-lay.jpg",
    "images": [
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/backbencher-club-hoodie/gz06-02-3-closeup.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/backbencher-club-hoodie/size-chart-uh24-v1.jpg"
@@ -9804,7 +10098,24 @@
       "3XL"
      ]
     }
-   ]
+   ],
+   "colourImages": {
+    "White": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/backbencher-club-hoodie/zq-col-white.jpg",
+    "Black": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/backbencher-club-hoodie/zq-col-black.jpg",
+    "Navy Blue": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/backbencher-club-hoodie/zq-col-navy-blue.jpg",
+    "Grey Melange": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/backbencher-club-hoodie/zq-col-grey-melange.jpg",
+    "Bottle Green": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/backbencher-club-hoodie/zq-col-bottle-green.jpg",
+    "Royal Blue": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/backbencher-club-hoodie/zq-col-royal-blue.jpg",
+    "Red": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/backbencher-club-hoodie/zq-col-red.jpg",
+    "Maroon": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/backbencher-club-hoodie/zq-col-maroon.jpg",
+    "Olive Green": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/backbencher-club-hoodie/zq-col-olive-green.jpg",
+    "Mustard Yellow": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/backbencher-club-hoodie/zq-col-mustard-yellow.jpg",
+    "Light Baby Pink": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/backbencher-club-hoodie/zq-col-light-baby-pink.jpg",
+    "Lavender": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/backbencher-club-hoodie/zq-col-lavender.jpg",
+    "Coral": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/backbencher-club-hoodie/zq-col-coral.jpg",
+    "Mint": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/backbencher-club-hoodie/zq-col-mint.jpg",
+    "Baby Blue": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/backbencher-club-hoodie/zq-col-baby-blue.jpg"
+   }
   },
   {
    "category": "apparel",
@@ -10100,7 +10411,7 @@
    "id": "kannada-kali-sweatshirt",
    "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/kannada-kali-sweatshirt/mock-3-styled.jpg",
    "images": [
-    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/kannada-kali-sweatshirt/mock-2-flat-lay.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/kannada-kali-sweatshirt/zq2-flat-lay.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/kannada-kali-sweatshirt/2026-11-27-gz12-13_03_closeup.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/kannada-kali-sweatshirt/2026-11-27-gz12-13_06_size.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/kannada-kali-sweatshirt/2026-11-27-gz12-13_07_benefits.jpg"
@@ -10147,7 +10458,21 @@
       "3XL"
      ]
     }
-   ]
+   ],
+   "colourImages": {
+    "White": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/kannada-kali-sweatshirt/zq-col-white.jpg",
+    "Black": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/kannada-kali-sweatshirt/zq-col-black.jpg",
+    "Navy Blue": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/kannada-kali-sweatshirt/zq-col-navy-blue.jpg",
+    "Grey Melange": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/kannada-kali-sweatshirt/zq-col-grey-melange.jpg",
+    "Maroon": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/kannada-kali-sweatshirt/zq-col-maroon.jpg",
+    "Olive Green": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/kannada-kali-sweatshirt/zq-col-olive-green.jpg",
+    "Mustard Yellow": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/kannada-kali-sweatshirt/zq-col-mustard-yellow.jpg",
+    "Light Baby Pink": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/kannada-kali-sweatshirt/zq-col-light-baby-pink.jpg",
+    "Lavender": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/kannada-kali-sweatshirt/zq-col-lavender.jpg",
+    "Coral": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/kannada-kali-sweatshirt/zq-col-coral.jpg",
+    "Mint": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/kannada-kali-sweatshirt/zq-col-mint.jpg",
+    "Baby Blue": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/kannada-kali-sweatshirt/zq-col-baby-blue.jpg"
+   }
   },
   {
    "category": "apparel",
@@ -10637,7 +10962,7 @@
    "id": "dark-mode-sweatshirt",
    "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/dark-mode-sweatshirt/mock-3-styled.jpg",
    "images": [
-    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/dark-mode-sweatshirt/mock-2-flat-lay.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/dark-mode-sweatshirt/zq2-flat-lay.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/dark-mode-sweatshirt/gz13-14-3-closeup.jpg"
    ],
    "mrp": 1089,
@@ -10683,7 +11008,21 @@
       "3XL"
      ]
     }
-   ]
+   ],
+   "colourImages": {
+    "White": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/dark-mode-sweatshirt/zq-col-white.jpg",
+    "Black": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/dark-mode-sweatshirt/zq-col-black.jpg",
+    "Navy Blue": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/dark-mode-sweatshirt/zq-col-navy-blue.jpg",
+    "Grey Melange": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/dark-mode-sweatshirt/zq-col-grey-melange.jpg",
+    "Maroon": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/dark-mode-sweatshirt/zq-col-maroon.jpg",
+    "Olive Green": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/dark-mode-sweatshirt/zq-col-olive-green.jpg",
+    "Mustard Yellow": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/dark-mode-sweatshirt/zq-col-mustard-yellow.jpg",
+    "Light Baby Pink": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/dark-mode-sweatshirt/zq-col-light-baby-pink.jpg",
+    "Lavender": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/dark-mode-sweatshirt/zq-col-lavender.jpg",
+    "Coral": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/dark-mode-sweatshirt/zq-col-coral.jpg",
+    "Mint": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/dark-mode-sweatshirt/zq-col-mint.jpg",
+    "Baby Blue": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/dark-mode-sweatshirt/zq-col-baby-blue.jpg"
+   }
   },
   {
    "category": "apparel",
@@ -10817,7 +11156,7 @@
    "category": "apparel",
    "description": "A printed design that says “Squad goals”, made for the festive, friends & gifting crowd. Specifications: Colour: Black. Size: XS-3XL. Material: 90% cotton 10% polyester, 300 GSM.",
    "id": "friendship-squad-hoodie",
-   "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/friendship-squad-hoodie/mock-2-flat-lay.jpg",
+   "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/friendship-squad-hoodie/zq2-flat-lay.jpg",
    "images": [
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/friendship-squad-hoodie/gz15-02-3-closeup.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/friendship-squad-hoodie/size-chart-uh24-v1.jpg"
@@ -10868,13 +11207,30 @@
       "3XL"
      ]
     }
-   ]
+   ],
+   "colourImages": {
+    "White": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/friendship-squad-hoodie/zq-col-white.jpg",
+    "Black": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/friendship-squad-hoodie/zq-col-black.jpg",
+    "Navy Blue": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/friendship-squad-hoodie/zq-col-navy-blue.jpg",
+    "Grey Melange": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/friendship-squad-hoodie/zq-col-grey-melange.jpg",
+    "Bottle Green": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/friendship-squad-hoodie/zq-col-bottle-green.jpg",
+    "Royal Blue": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/friendship-squad-hoodie/zq-col-royal-blue.jpg",
+    "Red": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/friendship-squad-hoodie/zq-col-red.jpg",
+    "Maroon": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/friendship-squad-hoodie/zq-col-maroon.jpg",
+    "Olive Green": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/friendship-squad-hoodie/zq-col-olive-green.jpg",
+    "Mustard Yellow": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/friendship-squad-hoodie/zq-col-mustard-yellow.jpg",
+    "Light Baby Pink": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/friendship-squad-hoodie/zq-col-light-baby-pink.jpg",
+    "Lavender": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/friendship-squad-hoodie/zq-col-lavender.jpg",
+    "Coral": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/friendship-squad-hoodie/zq-col-coral.jpg",
+    "Mint": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/friendship-squad-hoodie/zq-col-mint.jpg",
+    "Baby Blue": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/friendship-squad-hoodie/zq-col-baby-blue.jpg"
+   }
   },
   {
    "category": "apparel",
    "description": "A printed design that says “git push && pray”, made for the coding, tech & startup crowd. Specifications: Colour: Black. Size: XS-3XL. Material: 90% cotton 10% polyester, 300 GSM.",
    "id": "git-push-pray-hoodie",
-   "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/git-push-pray-hoodie/mock-2-flat-lay.jpg",
+   "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/git-push-pray-hoodie/zq2-flat-lay.jpg",
    "images": [
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/git-push-pray-hoodie/gz13-02-3-closeup.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/git-push-pray-hoodie/size-chart-uh24-v1.jpg"
@@ -10926,7 +11282,24 @@
       "3XL"
      ]
     }
-   ]
+   ],
+   "colourImages": {
+    "White": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/git-push-pray-hoodie/zq-col-white.jpg",
+    "Black": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/git-push-pray-hoodie/zq-col-black.jpg",
+    "Navy Blue": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/git-push-pray-hoodie/zq-col-navy-blue.jpg",
+    "Grey Melange": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/git-push-pray-hoodie/zq-col-grey-melange.jpg",
+    "Bottle Green": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/git-push-pray-hoodie/zq-col-bottle-green.jpg",
+    "Royal Blue": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/git-push-pray-hoodie/zq-col-royal-blue.jpg",
+    "Red": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/git-push-pray-hoodie/zq-col-red.jpg",
+    "Maroon": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/git-push-pray-hoodie/zq-col-maroon.jpg",
+    "Olive Green": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/git-push-pray-hoodie/zq-col-olive-green.jpg",
+    "Mustard Yellow": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/git-push-pray-hoodie/zq-col-mustard-yellow.jpg",
+    "Light Baby Pink": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/git-push-pray-hoodie/zq-col-light-baby-pink.jpg",
+    "Lavender": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/git-push-pray-hoodie/zq-col-lavender.jpg",
+    "Coral": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/git-push-pray-hoodie/zq-col-coral.jpg",
+    "Mint": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/git-push-pray-hoodie/zq-col-mint.jpg",
+    "Baby Blue": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/git-push-pray-hoodie/zq-col-baby-blue.jpg"
+   }
   },
   {
    "category": "apparel",
@@ -11222,7 +11595,7 @@
    "category": "apparel",
    "description": "A printed design that says “Moon child”, made for the zodiac, astrology & manifestation crowd. Specifications: Colour: Black. Size: XS-3XL. Material: 90% cotton 10% polyester, 300 GSM.",
    "id": "moon-child-hoodie",
-   "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/moon-child-hoodie/mock-2-flat-lay.jpg",
+   "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/moon-child-hoodie/zq2-flat-lay.jpg",
    "images": [
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/moon-child-hoodie/gz14-02-3-closeup.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/moon-child-hoodie/size-chart-uh24-v1.jpg"
@@ -11273,13 +11646,30 @@
       "3XL"
      ]
     }
-   ]
+   ],
+   "colourImages": {
+    "White": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/moon-child-hoodie/zq-col-white.jpg",
+    "Black": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/moon-child-hoodie/zq-col-black.jpg",
+    "Navy Blue": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/moon-child-hoodie/zq-col-navy-blue.jpg",
+    "Grey Melange": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/moon-child-hoodie/zq-col-grey-melange.jpg",
+    "Bottle Green": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/moon-child-hoodie/zq-col-bottle-green.jpg",
+    "Royal Blue": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/moon-child-hoodie/zq-col-royal-blue.jpg",
+    "Red": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/moon-child-hoodie/zq-col-red.jpg",
+    "Maroon": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/moon-child-hoodie/zq-col-maroon.jpg",
+    "Olive Green": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/moon-child-hoodie/zq-col-olive-green.jpg",
+    "Mustard Yellow": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/moon-child-hoodie/zq-col-mustard-yellow.jpg",
+    "Light Baby Pink": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/moon-child-hoodie/zq-col-light-baby-pink.jpg",
+    "Lavender": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/moon-child-hoodie/zq-col-lavender.jpg",
+    "Coral": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/moon-child-hoodie/zq-col-coral.jpg",
+    "Mint": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/moon-child-hoodie/zq-col-mint.jpg",
+    "Baby Blue": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/moon-child-hoodie/zq-col-baby-blue.jpg"
+   }
   },
   {
    "category": "apparel",
    "description": "A printed design that says “Pet hair is my glitter”, made for the pets & animal lovers crowd. Specifications: Colour: Black. Size: XS-3XL. Material: 90% cotton 10% polyester, 300 GSM.",
    "id": "pet-hair-is-glitter-hoodie",
-   "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/pet-hair-is-glitter-hoodie/mock-2-flat-lay.jpg",
+   "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/pet-hair-is-glitter-hoodie/zq2-flat-lay.jpg",
    "images": [
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/pet-hair-is-glitter-hoodie/gz11-07-3-closeup.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/pet-hair-is-glitter-hoodie/size-chart-uh24-v1.jpg"
@@ -11331,7 +11721,24 @@
       "3XL"
      ]
     }
-   ]
+   ],
+   "colourImages": {
+    "White": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/pet-hair-is-glitter-hoodie/zq-col-white.jpg",
+    "Black": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/pet-hair-is-glitter-hoodie/zq-col-black.jpg",
+    "Navy Blue": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/pet-hair-is-glitter-hoodie/zq-col-navy-blue.jpg",
+    "Grey Melange": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/pet-hair-is-glitter-hoodie/zq-col-grey-melange.jpg",
+    "Bottle Green": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/pet-hair-is-glitter-hoodie/zq-col-bottle-green.jpg",
+    "Royal Blue": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/pet-hair-is-glitter-hoodie/zq-col-royal-blue.jpg",
+    "Red": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/pet-hair-is-glitter-hoodie/zq-col-red.jpg",
+    "Maroon": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/pet-hair-is-glitter-hoodie/zq-col-maroon.jpg",
+    "Olive Green": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/pet-hair-is-glitter-hoodie/zq-col-olive-green.jpg",
+    "Mustard Yellow": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/pet-hair-is-glitter-hoodie/zq-col-mustard-yellow.jpg",
+    "Light Baby Pink": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/pet-hair-is-glitter-hoodie/zq-col-light-baby-pink.jpg",
+    "Lavender": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/pet-hair-is-glitter-hoodie/zq-col-lavender.jpg",
+    "Coral": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/pet-hair-is-glitter-hoodie/zq-col-coral.jpg",
+    "Mint": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/pet-hair-is-glitter-hoodie/zq-col-mint.jpg",
+    "Baby Blue": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/pet-hair-is-glitter-hoodie/zq-col-baby-blue.jpg"
+   }
   },
   {
    "category": "apparel",
@@ -11371,7 +11778,7 @@
    "category": "apparel",
    "description": "A printed design that says “Pump cover”, made for the gym & fitness crowd. Specifications: Colour: Black. Size: XS-3XL. Material: 90% cotton 10% polyester, 300 GSM.",
    "id": "pump-cover-hoodie",
-   "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/pump-cover-hoodie/mock-2-flat-lay.jpg",
+   "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/pump-cover-hoodie/zq2-flat-lay.jpg",
    "images": [
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/pump-cover-hoodie/gz07-02-3-closeup.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/pump-cover-hoodie/size-chart-uh24-v1.jpg"
@@ -11422,7 +11829,24 @@
       "3XL"
      ]
     }
-   ]
+   ],
+   "colourImages": {
+    "White": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/pump-cover-hoodie/zq-col-white.jpg",
+    "Black": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/pump-cover-hoodie/zq-col-black.jpg",
+    "Navy Blue": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/pump-cover-hoodie/zq-col-navy-blue.jpg",
+    "Grey Melange": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/pump-cover-hoodie/zq-col-grey-melange.jpg",
+    "Bottle Green": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/pump-cover-hoodie/zq-col-bottle-green.jpg",
+    "Royal Blue": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/pump-cover-hoodie/zq-col-royal-blue.jpg",
+    "Red": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/pump-cover-hoodie/zq-col-red.jpg",
+    "Maroon": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/pump-cover-hoodie/zq-col-maroon.jpg",
+    "Olive Green": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/pump-cover-hoodie/zq-col-olive-green.jpg",
+    "Mustard Yellow": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/pump-cover-hoodie/zq-col-mustard-yellow.jpg",
+    "Light Baby Pink": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/pump-cover-hoodie/zq-col-light-baby-pink.jpg",
+    "Lavender": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/pump-cover-hoodie/zq-col-lavender.jpg",
+    "Coral": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/pump-cover-hoodie/zq-col-coral.jpg",
+    "Mint": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/pump-cover-hoodie/zq-col-mint.jpg",
+    "Baby Blue": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/pump-cover-hoodie/zq-col-baby-blue.jpg"
+   }
   },
   {
    "category": "apparel",
@@ -11651,7 +12075,7 @@
    "category": "apparel",
    "description": "Marathi Baana - Marathi pride, worn every day.",
    "id": "zelqio-marathi-baana-pride-hoodie",
-   "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-marathi-baana-pride-hoodie/zq-mock-2-flat-lay.jpg",
+   "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-marathi-baana-pride-hoodie/zq2-flat-lay.jpg",
    "images": [
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-marathi-baana-pride-hoodie/closeup-print.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-marathi-baana-pride-hoodie/benefits.jpg",
@@ -11705,7 +12129,24 @@
       "3XL"
      ]
     }
-   ]
+   ],
+   "colourImages": {
+    "White": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-marathi-baana-pride-hoodie/zq-col-white.jpg",
+    "Black": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-marathi-baana-pride-hoodie/zq-col-black.jpg",
+    "Navy Blue": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-marathi-baana-pride-hoodie/zq-col-navy-blue.jpg",
+    "Grey Melange": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-marathi-baana-pride-hoodie/zq-col-grey-melange.jpg",
+    "Bottle Green": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-marathi-baana-pride-hoodie/zq-col-bottle-green.jpg",
+    "Royal Blue": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-marathi-baana-pride-hoodie/zq-col-royal-blue.jpg",
+    "Red": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-marathi-baana-pride-hoodie/zq-col-red.jpg",
+    "Maroon": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-marathi-baana-pride-hoodie/zq-col-maroon.jpg",
+    "Olive Green": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-marathi-baana-pride-hoodie/zq-col-olive-green.jpg",
+    "Mustard Yellow": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-marathi-baana-pride-hoodie/zq-col-mustard-yellow.jpg",
+    "Light Baby Pink": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-marathi-baana-pride-hoodie/zq-col-light-baby-pink.jpg",
+    "Lavender": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-marathi-baana-pride-hoodie/zq-col-lavender.jpg",
+    "Coral": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-marathi-baana-pride-hoodie/zq-col-coral.jpg",
+    "Mint": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-marathi-baana-pride-hoodie/zq-col-mint.jpg",
+    "Baby Blue": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-marathi-baana-pride-hoodie/zq-col-baby-blue.jpg"
+   }
   },
   {
    "category": "accessories",
@@ -12002,7 +12443,21 @@
       "3XL"
      ]
     }
-   ]
+   ],
+   "colourImages": {
+    "White": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/slow-down-sweatshirt/zq-col-white.jpg",
+    "Black": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/slow-down-sweatshirt/zq-col-black.jpg",
+    "Navy Blue": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/slow-down-sweatshirt/zq-col-navy-blue.jpg",
+    "Grey Melange": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/slow-down-sweatshirt/zq-col-grey-melange.jpg",
+    "Maroon": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/slow-down-sweatshirt/zq-col-maroon.jpg",
+    "Olive Green": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/slow-down-sweatshirt/zq-col-olive-green.jpg",
+    "Mustard Yellow": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/slow-down-sweatshirt/zq-col-mustard-yellow.jpg",
+    "Light Baby Pink": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/slow-down-sweatshirt/zq-col-light-baby-pink.jpg",
+    "Lavender": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/slow-down-sweatshirt/zq-col-lavender.jpg",
+    "Coral": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/slow-down-sweatshirt/zq-col-coral.jpg",
+    "Mint": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/slow-down-sweatshirt/zq-col-mint.jpg",
+    "Baby Blue": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/slow-down-sweatshirt/zq-col-baby-blue.jpg"
+   }
   },
   {
    "category": "apparel",
@@ -12058,7 +12513,21 @@
       "3XL"
      ]
     }
-   ]
+   ],
+   "colourImages": {
+    "White": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/batch-of-2026-sweatshirt/zq-col-white.jpg",
+    "Black": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/batch-of-2026-sweatshirt/zq-col-black.jpg",
+    "Navy Blue": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/batch-of-2026-sweatshirt/zq-col-navy-blue.jpg",
+    "Grey Melange": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/batch-of-2026-sweatshirt/zq-col-grey-melange.jpg",
+    "Maroon": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/batch-of-2026-sweatshirt/zq-col-maroon.jpg",
+    "Olive Green": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/batch-of-2026-sweatshirt/zq-col-olive-green.jpg",
+    "Mustard Yellow": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/batch-of-2026-sweatshirt/zq-col-mustard-yellow.jpg",
+    "Light Baby Pink": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/batch-of-2026-sweatshirt/zq-col-light-baby-pink.jpg",
+    "Lavender": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/batch-of-2026-sweatshirt/zq-col-lavender.jpg",
+    "Coral": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/batch-of-2026-sweatshirt/zq-col-coral.jpg",
+    "Mint": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/batch-of-2026-sweatshirt/zq-col-mint.jpg",
+    "Baby Blue": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/batch-of-2026-sweatshirt/zq-col-baby-blue.jpg"
+   }
   },
   {
    "category": "apparel",
@@ -12284,7 +12753,7 @@
    "id": "zelqio-think-3-moves-ahead-chess-winter-sweatshirt",
    "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-think-3-moves-ahead-chess-winter-sweatshirt/zq-mock-3-styled.jpg",
    "images": [
-    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-think-3-moves-ahead-chess-winter-sweatshirt/zq-mock-2-flat-lay.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-think-3-moves-ahead-chess-winter-sweatshirt/zq2-flat-lay.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-think-3-moves-ahead-chess-winter-sweatshirt/04_closeup_print.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-think-3-moves-ahead-chess-winter-sweatshirt/size-chart-uh26-v1.jpg"
    ],
@@ -12335,7 +12804,21 @@
       "3XL"
      ]
     }
-   ]
+   ],
+   "colourImages": {
+    "White": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-think-3-moves-ahead-chess-winter-sweatshirt/zq-col-white.jpg",
+    "Black": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-think-3-moves-ahead-chess-winter-sweatshirt/zq-col-black.jpg",
+    "Navy Blue": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-think-3-moves-ahead-chess-winter-sweatshirt/zq-col-navy-blue.jpg",
+    "Grey Melange": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-think-3-moves-ahead-chess-winter-sweatshirt/zq-col-grey-melange.jpg",
+    "Maroon": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-think-3-moves-ahead-chess-winter-sweatshirt/zq-col-maroon.jpg",
+    "Olive Green": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-think-3-moves-ahead-chess-winter-sweatshirt/zq-col-olive-green.jpg",
+    "Mustard Yellow": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-think-3-moves-ahead-chess-winter-sweatshirt/zq-col-mustard-yellow.jpg",
+    "Light Baby Pink": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-think-3-moves-ahead-chess-winter-sweatshirt/zq-col-light-baby-pink.jpg",
+    "Lavender": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-think-3-moves-ahead-chess-winter-sweatshirt/zq-col-lavender.jpg",
+    "Coral": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-think-3-moves-ahead-chess-winter-sweatshirt/zq-col-coral.jpg",
+    "Mint": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-think-3-moves-ahead-chess-winter-sweatshirt/zq-col-mint.jpg",
+    "Baby Blue": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-think-3-moves-ahead-chess-winter-sweatshirt/zq-col-baby-blue.jpg"
+   }
   },
   {
    "category": "cushions",
@@ -12398,7 +12881,16 @@
      ],
      "pic": "White"
     }
-   ]
+   ],
+   "colourImages": {
+    "White": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-work-from-caf-wi-fi-required-canvas-zipper-tote/zq-col-white.jpg",
+    "Black": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-work-from-caf-wi-fi-required-canvas-zipper-tote/zq-col-black.jpg",
+    "Navy Blue": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-work-from-caf-wi-fi-required-canvas-zipper-tote/zq-col-navy-blue.jpg",
+    "Bottle Green": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-work-from-caf-wi-fi-required-canvas-zipper-tote/zq-col-bottle-green.jpg",
+    "Red": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-work-from-caf-wi-fi-required-canvas-zipper-tote/zq-col-red.jpg",
+    "Maroon": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-work-from-caf-wi-fi-required-canvas-zipper-tote/zq-col-maroon.jpg",
+    "Khaki": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-work-from-caf-wi-fi-required-canvas-zipper-tote/zq-col-khaki.jpg"
+   }
   }
  ]
 }
