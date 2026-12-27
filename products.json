@@ -199,7 +199,12 @@
    ],
    "updated": "2026-11-27",
    "mrp": 609,
-   "offerPrice": 518
+   "offerPrice": 518,
+   "colours": [
+    "White",
+    "Black"
+   ],
+   "defaultColour": "White"
   },
   {
    "id": "kolam-pattern-cushion-covers-set-of-2-16-16-in",
@@ -410,7 +415,12 @@
    ],
    "offerPrice": 569,
    "mrp": 669,
-   "updated": "2026-11-27"
+   "updated": "2026-11-27",
+   "colours": [
+    "White",
+    "Black"
+   ],
+   "defaultColour": "White"
   },
   {
    "id": "madhubani-fish-peacock-lotus-cushion-covers-set-of-3-for-sofa-16-16-in",
@@ -959,7 +969,22 @@
    ],
    "offerPrice": 951,
    "mrp": 1119,
-   "updatedAt": "2026-11-27T18:08:33.945Z"
+   "updatedAt": "2026-11-27T18:08:33.945Z",
+   "colours": [
+    "White",
+    "Black",
+    "Navy Blue",
+    "Grey Melange",
+    "Maroon",
+    "Olive Green",
+    "Mustard Yellow",
+    "Light Baby Pink",
+    "Lavender",
+    "Coral",
+    "Mint",
+    "Baby Blue"
+   ],
+   "defaultColour": "Black"
   },
   {
    "category": "drinkware",
@@ -1019,7 +1044,29 @@
     "typography",
     "zelqio"
    ],
-   "updatedAt": "2026-11-28T07:14:33.907Z"
+   "updatedAt": "2026-11-28T07:14:33.907Z",
+   "colours": [
+    "White",
+    "Black",
+    "Navy Blue",
+    "Grey Melange",
+    "Bottle Green",
+    "Royal Blue",
+    "Red",
+    "Maroon",
+    "Purple",
+    "Golden Yellow",
+    "Petrol Blue",
+    "Olive Green",
+    "Mustard Yellow",
+    "Light Baby Pink",
+    "Lavender",
+    "Coral",
+    "Mint",
+    "Baby Blue",
+    "Off White"
+   ],
+   "defaultColour": "White"
   },
   {
    "category": "apparel",
@@ -1049,7 +1096,12 @@
     "yrs",
     "zelqio"
    ],
-   "updatedAt": "2026-11-29T07:10:34.684Z"
+   "updatedAt": "2026-11-29T07:10:34.684Z",
+   "colours": [
+    "White",
+    "Black"
+   ],
+   "defaultColour": "White"
   },
   {
    "category": "wall-art",
@@ -1110,7 +1162,29 @@
     "typography",
     "zelqio"
    ],
-   "updatedAt": "2026-12-03T03:47:58.691Z"
+   "updatedAt": "2026-12-03T03:47:58.691Z",
+   "colours": [
+    "White",
+    "Black",
+    "Navy Blue",
+    "Grey Melange",
+    "Bottle Green",
+    "Royal Blue",
+    "Red",
+    "Maroon",
+    "Purple",
+    "Golden Yellow",
+    "Petrol Blue",
+    "Olive Green",
+    "Mustard Yellow",
+    "Light Baby Pink",
+    "Lavender",
+    "Coral",
+    "Mint",
+    "Baby Blue",
+    "Off White"
+   ],
+   "defaultColour": "White"
   },
   {
    "category": "apparel",
@@ -1140,7 +1214,14 @@
     "oversized",
     "zelqio"
    ],
-   "updatedAt": "2026-12-03T03:48:01.082Z"
+   "updatedAt": "2026-12-03T03:48:01.082Z",
+   "colours": [
+    "White",
+    "Black",
+    "Navy Blue",
+    "Off White"
+   ],
+   "defaultColour": "White"
   },
   {
    "category": "apparel",
@@ -1164,7 +1245,29 @@
     "typography",
     "zelqio"
    ],
-   "updatedAt": "2026-12-04T04:03:05.429Z"
+   "updatedAt": "2026-12-04T04:03:05.429Z",
+   "colours": [
+    "White",
+    "Black",
+    "Navy Blue",
+    "Grey Melange",
+    "Bottle Green",
+    "Royal Blue",
+    "Red",
+    "Maroon",
+    "Purple",
+    "Golden Yellow",
+    "Petrol Blue",
+    "Olive Green",
+    "Mustard Yellow",
+    "Light Baby Pink",
+    "Lavender",
+    "Coral",
+    "Mint",
+    "Baby Blue",
+    "Off White"
+   ],
+   "defaultColour": "Black"
   },
   {
    "category": "apparel",
@@ -1188,7 +1291,22 @@
     "gains",
     "sweatshirt"
    ],
-   "updatedAt": "2026-12-04T07:16:58.804Z"
+   "updatedAt": "2026-12-04T07:16:58.804Z",
+   "colours": [
+    "White",
+    "Black",
+    "Navy Blue",
+    "Grey Melange",
+    "Maroon",
+    "Olive Green",
+    "Mustard Yellow",
+    "Light Baby Pink",
+    "Lavender",
+    "Coral",
+    "Mint",
+    "Baby Blue"
+   ],
+   "defaultColour": "White"
   },
   {
    "category": "drinkware",
@@ -1231,7 +1349,12 @@
     "cap",
     "explorer"
    ],
-   "updatedAt": "2026-12-04T07:17:57.142Z"
+   "updatedAt": "2026-12-04T07:17:57.142Z",
+   "colours": [
+    "Black",
+    "Red"
+   ],
+   "defaultColour": "Black"
   },
   {
    "category": "wall-art",
@@ -1277,7 +1400,22 @@
     "sweatshirt",
     "under"
    ],
-   "updatedAt": "2026-12-04T07:18:36.735Z"
+   "updatedAt": "2026-12-04T07:18:36.735Z",
+   "colours": [
+    "White",
+    "Black",
+    "Navy Blue",
+    "Grey Melange",
+    "Maroon",
+    "Olive Green",
+    "Mustard Yellow",
+    "Light Baby Pink",
+    "Lavender",
+    "Coral",
+    "Mint",
+    "Baby Blue"
+   ],
+   "defaultColour": "Black"
   },
   {
    "category": "accessories",
@@ -1367,7 +1505,22 @@
     "midnight",
     "sweatshirt"
    ],
-   "updatedAt": "2026-12-04T07:19:04.891Z"
+   "updatedAt": "2026-12-04T07:19:04.891Z",
+   "colours": [
+    "White",
+    "Black",
+    "Navy Blue",
+    "Grey Melange",
+    "Maroon",
+    "Olive Green",
+    "Mustard Yellow",
+    "Light Baby Pink",
+    "Lavender",
+    "Coral",
+    "Mint",
+    "Baby Blue"
+   ],
+   "defaultColour": "Black"
   },
   {
    "category": "apparel",
@@ -1389,7 +1542,29 @@
     "playlist",
     "tee"
    ],
-   "updatedAt": "2026-12-04T07:19:01.006Z"
+   "updatedAt": "2026-12-04T07:19:01.006Z",
+   "colours": [
+    "White",
+    "Black",
+    "Navy Blue",
+    "Grey Melange",
+    "Bottle Green",
+    "Royal Blue",
+    "Red",
+    "Maroon",
+    "Purple",
+    "Golden Yellow",
+    "Petrol Blue",
+    "Olive Green",
+    "Mustard Yellow",
+    "Light Baby Pink",
+    "Lavender",
+    "Coral",
+    "Mint",
+    "Baby Blue",
+    "Off White"
+   ],
+   "defaultColour": "White"
   },
   {
    "category": "accessories",
@@ -1439,7 +1614,29 @@
     "reimagined",
     "tee"
    ],
-   "updatedAt": "2026-12-04T07:25:05.063Z"
+   "updatedAt": "2026-12-04T07:25:05.063Z",
+   "colours": [
+    "White",
+    "Black",
+    "Navy Blue",
+    "Grey Melange",
+    "Bottle Green",
+    "Royal Blue",
+    "Red",
+    "Maroon",
+    "Purple",
+    "Golden Yellow",
+    "Petrol Blue",
+    "Olive Green",
+    "Mustard Yellow",
+    "Light Baby Pink",
+    "Lavender",
+    "Coral",
+    "Mint",
+    "Baby Blue",
+    "Off White"
+   ],
+   "defaultColour": "Black"
   },
   {
    "category": "apparel",
@@ -1461,7 +1658,29 @@
     "chrome",
     "tee"
    ],
-   "updatedAt": "2026-12-04T07:25:22.972Z"
+   "updatedAt": "2026-12-04T07:25:22.972Z",
+   "colours": [
+    "White",
+    "Black",
+    "Navy Blue",
+    "Grey Melange",
+    "Bottle Green",
+    "Royal Blue",
+    "Red",
+    "Maroon",
+    "Purple",
+    "Golden Yellow",
+    "Petrol Blue",
+    "Olive Green",
+    "Mustard Yellow",
+    "Light Baby Pink",
+    "Lavender",
+    "Coral",
+    "Mint",
+    "Baby Blue",
+    "Off White"
+   ],
+   "defaultColour": "Black"
   },
   {
    "category": "wall-art",
@@ -1553,7 +1772,29 @@
     "tee",
     "zodiac"
    ],
-   "updatedAt": "2026-12-04T07:26:17.990Z"
+   "updatedAt": "2026-12-04T07:26:17.990Z",
+   "colours": [
+    "White",
+    "Black",
+    "Navy Blue",
+    "Grey Melange",
+    "Bottle Green",
+    "Royal Blue",
+    "Red",
+    "Maroon",
+    "Purple",
+    "Golden Yellow",
+    "Petrol Blue",
+    "Olive Green",
+    "Mustard Yellow",
+    "Light Baby Pink",
+    "Lavender",
+    "Coral",
+    "Mint",
+    "Baby Blue",
+    "Off White"
+   ],
+   "defaultColour": "Black"
   },
   {
    "category": "accessories",
@@ -1596,7 +1837,29 @@
     "tee",
     "wings"
    ],
-   "updatedAt": "2026-12-04T07:25:55.943Z"
+   "updatedAt": "2026-12-04T07:25:55.943Z",
+   "colours": [
+    "White",
+    "Black",
+    "Navy Blue",
+    "Grey Melange",
+    "Bottle Green",
+    "Royal Blue",
+    "Red",
+    "Maroon",
+    "Purple",
+    "Golden Yellow",
+    "Petrol Blue",
+    "Olive Green",
+    "Mustard Yellow",
+    "Light Baby Pink",
+    "Lavender",
+    "Coral",
+    "Mint",
+    "Baby Blue",
+    "Off White"
+   ],
+   "defaultColour": "White"
   },
   {
    "category": "accessories",
@@ -1641,7 +1904,22 @@
     "lucky",
     "sweatshirt"
    ],
-   "updatedAt": "2026-12-04T07:26:51.492Z"
+   "updatedAt": "2026-12-04T07:26:51.492Z",
+   "colours": [
+    "White",
+    "Black",
+    "Navy Blue",
+    "Grey Melange",
+    "Maroon",
+    "Olive Green",
+    "Mustard Yellow",
+    "Light Baby Pink",
+    "Lavender",
+    "Coral",
+    "Mint",
+    "Baby Blue"
+   ],
+   "defaultColour": "Black"
   },
   {
    "category": "apparel",
@@ -1663,7 +1941,29 @@
     "cherry",
     "tee"
    ],
-   "updatedAt": "2026-12-04T07:25:43.524Z"
+   "updatedAt": "2026-12-04T07:25:43.524Z",
+   "colours": [
+    "White",
+    "Black",
+    "Navy Blue",
+    "Grey Melange",
+    "Bottle Green",
+    "Royal Blue",
+    "Red",
+    "Maroon",
+    "Purple",
+    "Golden Yellow",
+    "Petrol Blue",
+    "Olive Green",
+    "Mustard Yellow",
+    "Light Baby Pink",
+    "Lavender",
+    "Coral",
+    "Mint",
+    "Baby Blue",
+    "Off White"
+   ],
+   "defaultColour": "White"
   },
   {
    "category": "totes",
@@ -1688,7 +1988,17 @@
     "zelqio",
     "zipper"
    ],
-   "updatedAt": "2026-12-04T07:27:05.148Z"
+   "updatedAt": "2026-12-04T07:27:05.148Z",
+   "colours": [
+    "White",
+    "Black",
+    "Navy Blue",
+    "Bottle Green",
+    "Red",
+    "Maroon",
+    "Khaki"
+   ],
+   "defaultColour": "White"
   },
   {
    "category": "apparel",
@@ -1714,7 +2024,29 @@
     "tee",
     "zelqio"
    ],
-   "updatedAt": "2026-12-04T07:26:56.940Z"
+   "updatedAt": "2026-12-04T07:26:56.940Z",
+   "colours": [
+    "White",
+    "Black",
+    "Navy Blue",
+    "Grey Melange",
+    "Bottle Green",
+    "Royal Blue",
+    "Red",
+    "Maroon",
+    "Purple",
+    "Golden Yellow",
+    "Petrol Blue",
+    "Olive Green",
+    "Mustard Yellow",
+    "Light Baby Pink",
+    "Lavender",
+    "Coral",
+    "Mint",
+    "Baby Blue",
+    "Off White"
+   ],
+   "defaultColour": "Black"
   },
   {
    "category": "cushions",
@@ -1808,7 +2140,25 @@
     "typography",
     "zelqio"
    ],
-   "updatedAt": "2026-12-04T07:27:08.148Z"
+   "updatedAt": "2026-12-04T07:27:08.148Z",
+   "colours": [
+    "White",
+    "Black",
+    "Navy Blue",
+    "Grey Melange",
+    "Bottle Green",
+    "Royal Blue",
+    "Red",
+    "Maroon",
+    "Olive Green",
+    "Mustard Yellow",
+    "Light Baby Pink",
+    "Lavender",
+    "Coral",
+    "Mint",
+    "Baby Blue"
+   ],
+   "defaultColour": "Black"
   },
   {
    "category": "apparel",
@@ -1833,7 +2183,22 @@
     "winter",
     "zelqio"
    ],
-   "updatedAt": "2026-12-04T07:54:19.653Z"
+   "updatedAt": "2026-12-04T07:54:19.653Z",
+   "colours": [
+    "White",
+    "Black",
+    "Navy Blue",
+    "Grey Melange",
+    "Maroon",
+    "Olive Green",
+    "Mustard Yellow",
+    "Light Baby Pink",
+    "Lavender",
+    "Coral",
+    "Mint",
+    "Baby Blue"
+   ],
+   "defaultColour": "Black"
   },
   {
    "category": "wall-art",
@@ -1993,7 +2358,29 @@
    ],
    "offerPrice": 705,
    "mrp": 829,
-   "updatedAt": "2026-12-04T12:59:14.515Z"
+   "updatedAt": "2026-12-04T12:59:14.515Z",
+   "colours": [
+    "White",
+    "Black",
+    "Navy Blue",
+    "Grey Melange",
+    "Bottle Green",
+    "Royal Blue",
+    "Red",
+    "Maroon",
+    "Purple",
+    "Golden Yellow",
+    "Petrol Blue",
+    "Olive Green",
+    "Mustard Yellow",
+    "Light Baby Pink",
+    "Lavender",
+    "Coral",
+    "Mint",
+    "Baby Blue",
+    "Off White"
+   ],
+   "defaultColour": "White"
   },
   {
    "category": "apparel",
@@ -2016,7 +2403,25 @@
     "road",
     "trip"
    ],
-   "updatedAt": "2026-12-04T13:07:32.272Z"
+   "updatedAt": "2026-12-04T13:07:32.272Z",
+   "colours": [
+    "White",
+    "Black",
+    "Navy Blue",
+    "Grey Melange",
+    "Bottle Green",
+    "Royal Blue",
+    "Red",
+    "Maroon",
+    "Olive Green",
+    "Mustard Yellow",
+    "Light Baby Pink",
+    "Lavender",
+    "Coral",
+    "Mint",
+    "Baby Blue"
+   ],
+   "defaultColour": "White"
   },
   {
    "category": "accessories",
@@ -2081,7 +2486,17 @@
     "totes",
     "wanderlust"
    ],
-   "updatedAt": "2026-12-04T12:26:24.402Z"
+   "updatedAt": "2026-12-04T12:26:24.402Z",
+   "colours": [
+    "White",
+    "Black",
+    "Navy Blue",
+    "Bottle Green",
+    "Red",
+    "Maroon",
+    "Khaki"
+   ],
+   "defaultColour": "White"
   },
   {
    "category": "apparel",
@@ -2103,7 +2518,25 @@
     "hoodie",
     "vinyl"
    ],
-   "updatedAt": "2026-12-04T13:07:32.837Z"
+   "updatedAt": "2026-12-04T13:07:32.837Z",
+   "colours": [
+    "White",
+    "Black",
+    "Navy Blue",
+    "Grey Melange",
+    "Bottle Green",
+    "Royal Blue",
+    "Red",
+    "Maroon",
+    "Olive Green",
+    "Mustard Yellow",
+    "Light Baby Pink",
+    "Lavender",
+    "Coral",
+    "Mint",
+    "Baby Blue"
+   ],
+   "defaultColour": "White"
   },
   {
    "category": "apparel",
@@ -2125,7 +2558,12 @@
     "check",
     "sound"
    ],
-   "updatedAt": "2026-12-04T13:07:33.390Z"
+   "updatedAt": "2026-12-04T13:07:33.390Z",
+   "colours": [
+    "Black",
+    "Red"
+   ],
+   "defaultColour": "Black"
   },
   {
    "category": "cushions",
@@ -2197,7 +2635,12 @@
     "clean",
     "girl"
    ],
-   "updatedAt": "2026-12-04T13:13:21.211Z"
+   "updatedAt": "2026-12-04T13:13:21.211Z",
+   "colours": [
+    "Black",
+    "Red"
+   ],
+   "defaultColour": "Black"
   },
   {
    "category": "apparel",
@@ -2219,7 +2662,25 @@
     "minimal",
     "moon"
    ],
-   "updatedAt": "2026-12-04T13:07:33.928Z"
+   "updatedAt": "2026-12-04T13:07:33.928Z",
+   "colours": [
+    "White",
+    "Black",
+    "Navy Blue",
+    "Grey Melange",
+    "Bottle Green",
+    "Royal Blue",
+    "Red",
+    "Maroon",
+    "Olive Green",
+    "Mustard Yellow",
+    "Light Baby Pink",
+    "Lavender",
+    "Coral",
+    "Mint",
+    "Baby Blue"
+   ],
+   "defaultColour": "White"
   },
   {
    "category": "accessories",
@@ -2358,7 +2819,17 @@
     "tote",
     "totes"
    ],
-   "updatedAt": "2026-12-04T12:28:27.185Z"
+   "updatedAt": "2026-12-04T12:28:27.185Z",
+   "colours": [
+    "White",
+    "Black",
+    "Navy Blue",
+    "Bottle Green",
+    "Red",
+    "Maroon",
+    "Khaki"
+   ],
+   "defaultColour": "White"
   },
   {
    "category": "drinkware",
@@ -2688,7 +3159,17 @@
     "station",
     "tee"
    ],
-   "updatedAt": "2026-12-04T13:13:16.395Z"
+   "updatedAt": "2026-12-04T13:13:16.395Z",
+   "colours": [
+    "White",
+    "Black",
+    "Navy Blue",
+    "Grey Melange",
+    "Light Baby Pink",
+    "Lavender",
+    "Beige"
+   ],
+   "defaultColour": "White"
   },
   {
    "category": "cushions",
@@ -2743,7 +3224,29 @@
     "tee",
     "zelqio"
    ],
-   "updatedAt": "2026-12-04T13:13:17.302Z"
+   "updatedAt": "2026-12-04T13:13:17.302Z",
+   "colours": [
+    "White",
+    "Black",
+    "Navy Blue",
+    "Grey Melange",
+    "Bottle Green",
+    "Royal Blue",
+    "Red",
+    "Maroon",
+    "Purple",
+    "Golden Yellow",
+    "Petrol Blue",
+    "Olive Green",
+    "Mustard Yellow",
+    "Light Baby Pink",
+    "Lavender",
+    "Coral",
+    "Mint",
+    "Baby Blue",
+    "Off White"
+   ],
+   "defaultColour": "White"
   },
   {
    "category": "apparel",
@@ -2768,7 +3271,22 @@
     "year",
     "zelqio"
    ],
-   "updatedAt": "2026-12-04T13:13:17.749Z"
+   "updatedAt": "2026-12-04T13:13:17.749Z",
+   "colours": [
+    "White",
+    "Black",
+    "Navy Blue",
+    "Grey Melange",
+    "Maroon",
+    "Olive Green",
+    "Mustard Yellow",
+    "Light Baby Pink",
+    "Lavender",
+    "Coral",
+    "Mint",
+    "Baby Blue"
+   ],
+   "defaultColour": "Black"
   },
   {
    "category": "accessories",
@@ -2900,7 +3418,25 @@
     "winter",
     "zelqio"
    ],
-   "updatedAt": "2026-12-04T13:13:20.184Z"
+   "updatedAt": "2026-12-04T13:13:20.184Z",
+   "colours": [
+    "White",
+    "Black",
+    "Navy Blue",
+    "Grey Melange",
+    "Bottle Green",
+    "Royal Blue",
+    "Red",
+    "Maroon",
+    "Olive Green",
+    "Mustard Yellow",
+    "Light Baby Pink",
+    "Lavender",
+    "Coral",
+    "Mint",
+    "Baby Blue"
+   ],
+   "defaultColour": "Black"
   },
   {
    "category": "accessories",
@@ -2970,7 +3506,12 @@
     "mom",
     "rescue"
    ],
-   "updatedAt": "2026-12-04T13:13:22.374Z"
+   "updatedAt": "2026-12-04T13:13:22.374Z",
+   "colours": [
+    "Black",
+    "Red"
+   ],
+   "defaultColour": "Black"
   },
   {
    "category": "apparel",
@@ -2994,7 +3535,22 @@
     "wednesday",
     "woof"
    ],
-   "updatedAt": "2026-12-04T13:13:22.817Z"
+   "updatedAt": "2026-12-04T13:13:22.817Z",
+   "colours": [
+    "White",
+    "Black",
+    "Navy Blue",
+    "Grey Melange",
+    "Maroon",
+    "Olive Green",
+    "Mustard Yellow",
+    "Light Baby Pink",
+    "Lavender",
+    "Coral",
+    "Mint",
+    "Baby Blue"
+   ],
+   "defaultColour": "Black"
   },
   {
    "category": "cushions",
@@ -3042,7 +3598,29 @@
     "someone",
     "tee"
    ],
-   "updatedAt": "2026-12-04T13:13:23.877Z"
+   "updatedAt": "2026-12-04T13:13:23.877Z",
+   "colours": [
+    "White",
+    "Black",
+    "Navy Blue",
+    "Grey Melange",
+    "Bottle Green",
+    "Royal Blue",
+    "Red",
+    "Maroon",
+    "Purple",
+    "Golden Yellow",
+    "Petrol Blue",
+    "Olive Green",
+    "Mustard Yellow",
+    "Light Baby Pink",
+    "Lavender",
+    "Coral",
+    "Mint",
+    "Baby Blue",
+    "Off White"
+   ],
+   "defaultColour": "Black"
   },
   {
    "category": "drinkware",
@@ -3117,7 +3695,12 @@
     "cap",
     "celestial"
    ],
-   "updatedAt": "2026-12-04T13:13:25.730Z"
+   "updatedAt": "2026-12-04T13:13:25.730Z",
+   "colours": [
+    "Black",
+    "Red"
+   ],
+   "defaultColour": "Black"
   },
   {
    "category": "desk-mats",
@@ -3220,7 +3803,29 @@
     "typography",
     "zelqio"
    ],
-   "updatedAt": "2026-12-05T11:06:14.359Z"
+   "updatedAt": "2026-12-05T11:06:14.359Z",
+   "colours": [
+    "White",
+    "Black",
+    "Navy Blue",
+    "Grey Melange",
+    "Bottle Green",
+    "Royal Blue",
+    "Red",
+    "Maroon",
+    "Purple",
+    "Golden Yellow",
+    "Petrol Blue",
+    "Olive Green",
+    "Mustard Yellow",
+    "Light Baby Pink",
+    "Lavender",
+    "Coral",
+    "Mint",
+    "Baby Blue",
+    "Off White"
+   ],
+   "defaultColour": "White"
   },
   {
    "category": "accessories",
@@ -3280,7 +3885,29 @@
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-bengali-proverb-oversized-tee/whats-on-the-back.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-bengali-proverb-oversized-tee/size-chart-qikink-v2.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-bengali-proverb-oversized-tee/benefits.jpg"
-   ]
+   ],
+   "colours": [
+    "White",
+    "Black",
+    "Navy Blue",
+    "Grey Melange",
+    "Bottle Green",
+    "Royal Blue",
+    "Red",
+    "Maroon",
+    "Purple",
+    "Golden Yellow",
+    "Petrol Blue",
+    "Olive Green",
+    "Mustard Yellow",
+    "Light Baby Pink",
+    "Lavender",
+    "Coral",
+    "Mint",
+    "Baby Blue",
+    "Off White"
+   ],
+   "defaultColour": "White"
   },
   {
    "category": "apparel",
@@ -3308,7 +3935,22 @@
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-chai-club-trilingual-sweatshirt-chai/whats-on-the-front.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-chai-club-trilingual-sweatshirt-chai/size-chart-qikink-uh26.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-chai-club-trilingual-sweatshirt-chai/benefits.jpg"
-   ]
+   ],
+   "colours": [
+    "White",
+    "Black",
+    "Navy Blue",
+    "Grey Melange",
+    "Maroon",
+    "Olive Green",
+    "Mustard Yellow",
+    "Light Baby Pink",
+    "Lavender",
+    "Coral",
+    "Mint",
+    "Baby Blue"
+   ],
+   "defaultColour": "White"
   },
   {
    "category": "drinkware",
@@ -3362,7 +4004,12 @@
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/kitsune-cap/whats-on-it.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/kitsune-cap/benefits.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/kitsune-cap/cap-spec-v1.jpg"
-   ]
+   ],
+   "colours": [
+    "Black",
+    "Red"
+   ],
+   "defaultColour": "Black"
   },
   {
    "category": "cushions",
@@ -3570,7 +4217,17 @@
    ],
    "mrp": 769,
    "offerPrice": 654,
-   "updatedAt": "2026-12-12T13:29:19.000Z"
+   "updatedAt": "2026-12-12T13:29:19.000Z",
+   "colours": [
+    "White",
+    "Black",
+    "Navy Blue",
+    "Bottle Green",
+    "Red",
+    "Maroon",
+    "Khaki"
+   ],
+   "defaultColour": "White"
   },
   {
    "id": "zelqio-class-11-12-accountancy-formulas-ratios-study-desk-mat-80-33-cm",
@@ -4515,7 +5172,18 @@
    ],
    "mrp": 539,
    "offerPrice": 458,
-   "updatedAt": "2026-12-17T16:25:00.000Z"
+   "updatedAt": "2026-12-17T16:25:00.000Z",
+   "colours": [
+    "White",
+    "Black",
+    "Grey Melange",
+    "SkyBlue",
+    "Yellow",
+    "Royal Blue",
+    "Red",
+    "Orchid Blue"
+   ],
+   "defaultColour": "White"
   },
   {
    "category": "accessories",
@@ -5935,7 +6603,12 @@
     "white",
     "zelqio"
    ],
-   "updatedAt": "2026-12-17T18:12:40.369Z"
+   "updatedAt": "2026-12-17T18:12:40.369Z",
+   "colours": [
+    "White",
+    "Black"
+   ],
+   "defaultColour": "White"
   },
   {
    "category": "apparel",
@@ -5964,7 +6637,12 @@
     "valentine",
     "zelqio"
    ],
-   "updatedAt": "2026-12-17T18:12:41.099Z"
+   "updatedAt": "2026-12-17T18:12:41.099Z",
+   "colours": [
+    "White",
+    "Black"
+   ],
+   "defaultColour": "White"
   },
   {
    "category": "apparel",
@@ -5996,7 +6674,15 @@
     "wash",
     "zelqio"
    ],
-   "updatedAt": "2026-12-17T18:12:41.725Z"
+   "updatedAt": "2026-12-17T18:12:41.725Z",
+   "colours": [
+    "Black",
+    "Navy Blue",
+    "Bottle Green",
+    "Maroon",
+    "Olive Green"
+   ],
+   "defaultColour": "Black"
   },
   {
    "category": "apparel",
@@ -6023,7 +6709,29 @@
     "tee",
     "zelqio"
    ],
-   "updatedAt": "2026-12-17T18:12:42.311Z"
+   "updatedAt": "2026-12-17T18:12:42.311Z",
+   "colours": [
+    "White",
+    "Black",
+    "Navy Blue",
+    "Grey Melange",
+    "Bottle Green",
+    "Royal Blue",
+    "Red",
+    "Maroon",
+    "Purple",
+    "Golden Yellow",
+    "Petrol Blue",
+    "Olive Green",
+    "Mustard Yellow",
+    "Light Baby Pink",
+    "Lavender",
+    "Coral",
+    "Mint",
+    "Baby Blue",
+    "Off White"
+   ],
+   "defaultColour": "Black"
   },
   {
    "category": "apparel",
@@ -6052,7 +6760,29 @@
     "tee",
     "zelqio"
    ],
-   "updatedAt": "2026-12-17T18:12:42.853Z"
+   "updatedAt": "2026-12-17T18:12:42.853Z",
+   "colours": [
+    "White",
+    "Black",
+    "Navy Blue",
+    "Grey Melange",
+    "Bottle Green",
+    "Royal Blue",
+    "Red",
+    "Maroon",
+    "Purple",
+    "Golden Yellow",
+    "Petrol Blue",
+    "Olive Green",
+    "Mustard Yellow",
+    "Light Baby Pink",
+    "Lavender",
+    "Coral",
+    "Mint",
+    "Baby Blue",
+    "Off White"
+   ],
+   "defaultColour": "Black"
   },
   {
    "category": "apparel",
@@ -6077,7 +6807,25 @@
     "winter",
     "zelqio"
    ],
-   "updatedAt": "2026-12-17T18:12:43.372Z"
+   "updatedAt": "2026-12-17T18:12:43.372Z",
+   "colours": [
+    "White",
+    "Black",
+    "Navy Blue",
+    "Grey Melange",
+    "Bottle Green",
+    "Royal Blue",
+    "Red",
+    "Maroon",
+    "Olive Green",
+    "Mustard Yellow",
+    "Light Baby Pink",
+    "Lavender",
+    "Coral",
+    "Mint",
+    "Baby Blue"
+   ],
+   "defaultColour": "Black"
   },
   {
    "category": "apparel",
@@ -6107,7 +6855,29 @@
     "tee",
     "zelqio"
    ],
-   "updatedAt": "2026-12-17T18:12:43.890Z"
+   "updatedAt": "2026-12-17T18:12:43.890Z",
+   "colours": [
+    "White",
+    "Black",
+    "Navy Blue",
+    "Grey Melange",
+    "Bottle Green",
+    "Royal Blue",
+    "Red",
+    "Maroon",
+    "Purple",
+    "Golden Yellow",
+    "Petrol Blue",
+    "Olive Green",
+    "Mustard Yellow",
+    "Light Baby Pink",
+    "Lavender",
+    "Coral",
+    "Mint",
+    "Baby Blue",
+    "Off White"
+   ],
+   "defaultColour": "Black"
   },
   {
    "category": "apparel",
@@ -6134,7 +6904,13 @@
     "tee",
     "zelqio"
    ],
-   "updatedAt": "2026-12-17T18:12:44.336Z"
+   "updatedAt": "2026-12-17T18:12:44.336Z",
+   "colours": [
+    "White",
+    "Black",
+    "Off White"
+   ],
+   "defaultColour": "White"
   },
   {
    "category": "apparel",
@@ -6166,7 +6942,29 @@
     "tee",
     "zelqio"
    ],
-   "updatedAt": "2026-12-17T18:12:44.859Z"
+   "updatedAt": "2026-12-17T18:12:44.859Z",
+   "colours": [
+    "White",
+    "Black",
+    "Navy Blue",
+    "Grey Melange",
+    "Bottle Green",
+    "Royal Blue",
+    "Red",
+    "Maroon",
+    "Purple",
+    "Golden Yellow",
+    "Petrol Blue",
+    "Olive Green",
+    "Mustard Yellow",
+    "Light Baby Pink",
+    "Lavender",
+    "Coral",
+    "Mint",
+    "Baby Blue",
+    "Off White"
+   ],
+   "defaultColour": "White"
   },
   {
    "category": "apparel",
@@ -6192,7 +6990,25 @@
     "winter",
     "zelqio"
    ],
-   "updatedAt": "2026-12-17T18:12:45.396Z"
+   "updatedAt": "2026-12-17T18:12:45.396Z",
+   "colours": [
+    "White",
+    "Black",
+    "Navy Blue",
+    "Grey Melange",
+    "Bottle Green",
+    "Royal Blue",
+    "Red",
+    "Maroon",
+    "Olive Green",
+    "Mustard Yellow",
+    "Light Baby Pink",
+    "Lavender",
+    "Coral",
+    "Mint",
+    "Baby Blue"
+   ],
+   "defaultColour": "Black"
   },
   {
    "category": "apparel",
@@ -6222,7 +7038,29 @@
     "vibes",
     "zelqio"
    ],
-   "updatedAt": "2026-12-17T18:12:45.813Z"
+   "updatedAt": "2026-12-17T18:12:45.813Z",
+   "colours": [
+    "White",
+    "Black",
+    "Navy Blue",
+    "Grey Melange",
+    "Bottle Green",
+    "Royal Blue",
+    "Red",
+    "Maroon",
+    "Purple",
+    "Golden Yellow",
+    "Petrol Blue",
+    "Olive Green",
+    "Mustard Yellow",
+    "Light Baby Pink",
+    "Lavender",
+    "Coral",
+    "Mint",
+    "Baby Blue",
+    "Off White"
+   ],
+   "defaultColour": "Black"
   },
   {
    "category": "apparel",
@@ -6249,7 +7087,22 @@
     "winter",
     "zelqio"
    ],
-   "updatedAt": "2026-12-17T18:12:46.377Z"
+   "updatedAt": "2026-12-17T18:12:46.377Z",
+   "colours": [
+    "White",
+    "Black",
+    "Navy Blue",
+    "Grey Melange",
+    "Maroon",
+    "Olive Green",
+    "Mustard Yellow",
+    "Light Baby Pink",
+    "Lavender",
+    "Coral",
+    "Mint",
+    "Baby Blue"
+   ],
+   "defaultColour": "Black"
   },
   {
    "category": "apparel",
@@ -6278,7 +7131,22 @@
     "vibes",
     "zelqio"
    ],
-   "updatedAt": "2026-12-17T18:12:46.801Z"
+   "updatedAt": "2026-12-17T18:12:46.801Z",
+   "colours": [
+    "White",
+    "Black",
+    "Navy Blue",
+    "Grey Melange",
+    "Maroon",
+    "Olive Green",
+    "Mustard Yellow",
+    "Light Baby Pink",
+    "Lavender",
+    "Coral",
+    "Mint",
+    "Baby Blue"
+   ],
+   "defaultColour": "Black"
   },
   {
    "category": "apparel",
@@ -6338,7 +7206,13 @@
     "valentine",
     "zelqio"
    ],
-   "updatedAt": "2026-12-17T18:12:47.756Z"
+   "updatedAt": "2026-12-17T18:12:47.756Z",
+   "colours": [
+    "White",
+    "Black",
+    "Off White"
+   ],
+   "defaultColour": "White"
   },
   {
    "category": "apparel",
@@ -6369,7 +7243,29 @@
     "traffic",
     "zelqio"
    ],
-   "updatedAt": "2026-12-17T18:12:48.194Z"
+   "updatedAt": "2026-12-17T18:12:48.194Z",
+   "colours": [
+    "White",
+    "Black",
+    "Navy Blue",
+    "Grey Melange",
+    "Bottle Green",
+    "Royal Blue",
+    "Red",
+    "Maroon",
+    "Purple",
+    "Golden Yellow",
+    "Petrol Blue",
+    "Olive Green",
+    "Mustard Yellow",
+    "Light Baby Pink",
+    "Lavender",
+    "Coral",
+    "Mint",
+    "Baby Blue",
+    "Off White"
+   ],
+   "defaultColour": "Black"
   },
   {
    "category": "apparel",
@@ -6399,7 +7295,29 @@
     "tee",
     "zelqio"
    ],
-   "updatedAt": "2026-12-17T18:12:48.623Z"
+   "updatedAt": "2026-12-17T18:12:48.623Z",
+   "colours": [
+    "White",
+    "Black",
+    "Navy Blue",
+    "Grey Melange",
+    "Bottle Green",
+    "Royal Blue",
+    "Red",
+    "Maroon",
+    "Purple",
+    "Golden Yellow",
+    "Petrol Blue",
+    "Olive Green",
+    "Mustard Yellow",
+    "Light Baby Pink",
+    "Lavender",
+    "Coral",
+    "Mint",
+    "Baby Blue",
+    "Off White"
+   ],
+   "defaultColour": "White"
   },
   {
    "category": "apparel",
@@ -6425,7 +7343,29 @@
     "tee",
     "the-line"
    ],
-   "updatedAt": "2026-12-17T18:18:09.854Z"
+   "updatedAt": "2026-12-17T18:18:09.854Z",
+   "colours": [
+    "White",
+    "Black",
+    "Navy Blue",
+    "Grey Melange",
+    "Bottle Green",
+    "Royal Blue",
+    "Red",
+    "Maroon",
+    "Purple",
+    "Golden Yellow",
+    "Petrol Blue",
+    "Olive Green",
+    "Mustard Yellow",
+    "Light Baby Pink",
+    "Lavender",
+    "Coral",
+    "Mint",
+    "Baby Blue",
+    "Off White"
+   ],
+   "defaultColour": "Black"
   },
   {
    "category": "apparel",
@@ -6452,7 +7392,29 @@
     "tee",
     "the-design"
    ],
-   "updatedAt": "2026-12-17T18:18:10.309Z"
+   "updatedAt": "2026-12-17T18:18:10.309Z",
+   "colours": [
+    "White",
+    "Black",
+    "Navy Blue",
+    "Grey Melange",
+    "Bottle Green",
+    "Royal Blue",
+    "Red",
+    "Maroon",
+    "Purple",
+    "Golden Yellow",
+    "Petrol Blue",
+    "Olive Green",
+    "Mustard Yellow",
+    "Light Baby Pink",
+    "Lavender",
+    "Coral",
+    "Mint",
+    "Baby Blue",
+    "Off White"
+   ],
+   "defaultColour": "Black"
   },
   {
    "category": "apparel",
@@ -6475,7 +7437,12 @@
     "cap",
     "the-line"
    ],
-   "updatedAt": "2026-12-17T18:18:10.751Z"
+   "updatedAt": "2026-12-17T18:18:10.751Z",
+   "colours": [
+    "Black",
+    "Red"
+   ],
+   "defaultColour": "Black"
   },
   {
    "category": "apparel",
@@ -6497,7 +7464,25 @@
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/clutch-mode-on-hoodie/gz02-11-3-closeup.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/clutch-mode-on-hoodie/size-chart-uh24-v1.jpg"
    ],
-   "updatedAt": "2026-12-17T18:36:23.000Z"
+   "updatedAt": "2026-12-17T18:36:23.000Z",
+   "colours": [
+    "White",
+    "Black",
+    "Navy Blue",
+    "Grey Melange",
+    "Bottle Green",
+    "Royal Blue",
+    "Red",
+    "Maroon",
+    "Olive Green",
+    "Mustard Yellow",
+    "Light Baby Pink",
+    "Lavender",
+    "Coral",
+    "Mint",
+    "Baby Blue"
+   ],
+   "defaultColour": "Black"
   },
   {
    "category": "apparel",
@@ -6523,7 +7508,29 @@
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/ping-is-my-personality-tee/gz02-15-6-benefits.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/ping-is-my-personality-tee/gz02-15-7-artwork.jpg"
    ],
-   "updatedAt": "2026-12-17T18:36:23.000Z"
+   "updatedAt": "2026-12-17T18:36:23.000Z",
+   "colours": [
+    "White",
+    "Black",
+    "Navy Blue",
+    "Grey Melange",
+    "Bottle Green",
+    "Royal Blue",
+    "Red",
+    "Maroon",
+    "Purple",
+    "Golden Yellow",
+    "Petrol Blue",
+    "Olive Green",
+    "Mustard Yellow",
+    "Light Baby Pink",
+    "Lavender",
+    "Coral",
+    "Mint",
+    "Baby Blue",
+    "Off White"
+   ],
+   "defaultColour": "Black"
   },
   {
    "category": "apparel",
@@ -6550,7 +7557,29 @@
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/last-over-nerves-tee/gz03-01-6-benefits.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/last-over-nerves-tee/gz03-01-7-artwork.jpg"
    ],
-   "updatedAt": "2026-12-17T18:36:23.000Z"
+   "updatedAt": "2026-12-17T18:36:23.000Z",
+   "colours": [
+    "White",
+    "Black",
+    "Navy Blue",
+    "Grey Melange",
+    "Bottle Green",
+    "Royal Blue",
+    "Red",
+    "Maroon",
+    "Purple",
+    "Golden Yellow",
+    "Petrol Blue",
+    "Olive Green",
+    "Mustard Yellow",
+    "Light Baby Pink",
+    "Lavender",
+    "Coral",
+    "Mint",
+    "Baby Blue",
+    "Off White"
+   ],
+   "defaultColour": "Black"
   },
   {
    "category": "apparel",
@@ -6573,7 +7602,12 @@
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/six-cap/gz03-04-7-artwork.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/six-cap/cap-spec-v1.jpg"
    ],
-   "updatedAt": "2026-12-17T18:38:22.000Z"
+   "updatedAt": "2026-12-17T18:38:22.000Z",
+   "colours": [
+    "Black",
+    "Red"
+   ],
+   "defaultColour": "Black"
   },
   {
    "category": "apparel",
@@ -6595,7 +7629,25 @@
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/floodlight-nights-hoodie/gz03-05-3-closeup.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/floodlight-nights-hoodie/size-chart-uh24-v1.jpg"
    ],
-   "updatedAt": "2026-12-17T18:38:22.000Z"
+   "updatedAt": "2026-12-17T18:38:22.000Z",
+   "colours": [
+    "White",
+    "Black",
+    "Navy Blue",
+    "Grey Melange",
+    "Bottle Green",
+    "Royal Blue",
+    "Red",
+    "Maroon",
+    "Olive Green",
+    "Mustard Yellow",
+    "Light Baby Pink",
+    "Lavender",
+    "Coral",
+    "Mint",
+    "Baby Blue"
+   ],
+   "defaultColour": "Black"
   },
   {
    "category": "apparel",
@@ -6621,7 +7673,29 @@
     "tee",
     "the-line"
    ],
-   "updatedAt": "2026-12-17T18:18:13.508Z"
+   "updatedAt": "2026-12-17T18:18:13.508Z",
+   "colours": [
+    "White",
+    "Black",
+    "Navy Blue",
+    "Grey Melange",
+    "Bottle Green",
+    "Royal Blue",
+    "Red",
+    "Maroon",
+    "Purple",
+    "Golden Yellow",
+    "Petrol Blue",
+    "Olive Green",
+    "Mustard Yellow",
+    "Light Baby Pink",
+    "Lavender",
+    "Coral",
+    "Mint",
+    "Baby Blue",
+    "Off White"
+   ],
+   "defaultColour": "Black"
   },
   {
    "category": "apparel",
@@ -6647,7 +7721,29 @@
     "tee",
     "the-line"
    ],
-   "updatedAt": "2026-12-17T18:18:14.036Z"
+   "updatedAt": "2026-12-17T18:18:14.036Z",
+   "colours": [
+    "White",
+    "Black",
+    "Navy Blue",
+    "Grey Melange",
+    "Bottle Green",
+    "Royal Blue",
+    "Red",
+    "Maroon",
+    "Purple",
+    "Golden Yellow",
+    "Petrol Blue",
+    "Olive Green",
+    "Mustard Yellow",
+    "Light Baby Pink",
+    "Lavender",
+    "Coral",
+    "Mint",
+    "Baby Blue",
+    "Off White"
+   ],
+   "defaultColour": "Black"
   },
   {
    "category": "apparel",
@@ -6674,7 +7770,29 @@
     "the-line",
     "theek"
    ],
-   "updatedAt": "2026-12-17T18:18:14.488Z"
+   "updatedAt": "2026-12-17T18:18:14.488Z",
+   "colours": [
+    "White",
+    "Black",
+    "Navy Blue",
+    "Grey Melange",
+    "Bottle Green",
+    "Royal Blue",
+    "Red",
+    "Maroon",
+    "Purple",
+    "Golden Yellow",
+    "Petrol Blue",
+    "Olive Green",
+    "Mustard Yellow",
+    "Light Baby Pink",
+    "Lavender",
+    "Coral",
+    "Mint",
+    "Baby Blue",
+    "Off White"
+   ],
+   "defaultColour": "Black"
   },
   {
    "category": "apparel",
@@ -6696,7 +7814,25 @@
     "overthinking",
     "the-line"
    ],
-   "updatedAt": "2026-12-17T18:18:15.000Z"
+   "updatedAt": "2026-12-17T18:18:15.000Z",
+   "colours": [
+    "White",
+    "Black",
+    "Navy Blue",
+    "Grey Melange",
+    "Bottle Green",
+    "Royal Blue",
+    "Red",
+    "Maroon",
+    "Olive Green",
+    "Mustard Yellow",
+    "Light Baby Pink",
+    "Lavender",
+    "Coral",
+    "Mint",
+    "Baby Blue"
+   ],
+   "defaultColour": "Black"
   },
   {
    "category": "apparel",
@@ -6720,7 +7856,12 @@
     "pakka",
     "the-line"
    ],
-   "updatedAt": "2026-12-17T18:18:15.425Z"
+   "updatedAt": "2026-12-17T18:18:15.425Z",
+   "colours": [
+    "Black",
+    "Red"
+   ],
+   "defaultColour": "Black"
   },
   {
    "category": "apparel",
@@ -6746,7 +7887,22 @@
     "winter",
     "zelqio"
    ],
-   "updatedAt": "2026-12-17T18:18:16.692Z"
+   "updatedAt": "2026-12-17T18:18:16.692Z",
+   "colours": [
+    "White",
+    "Black",
+    "Navy Blue",
+    "Grey Melange",
+    "Maroon",
+    "Olive Green",
+    "Mustard Yellow",
+    "Light Baby Pink",
+    "Lavender",
+    "Coral",
+    "Mint",
+    "Baby Blue"
+   ],
+   "defaultColour": "Black"
   },
   {
    "category": "apparel",
@@ -6774,7 +7930,29 @@
     "tee",
     "zelqio"
    ],
-   "updatedAt": "2026-12-18T00:35:26.591Z"
+   "updatedAt": "2026-12-18T00:35:26.591Z",
+   "colours": [
+    "White",
+    "Black",
+    "Navy Blue",
+    "Grey Melange",
+    "Bottle Green",
+    "Royal Blue",
+    "Red",
+    "Maroon",
+    "Purple",
+    "Golden Yellow",
+    "Petrol Blue",
+    "Olive Green",
+    "Mustard Yellow",
+    "Light Baby Pink",
+    "Lavender",
+    "Coral",
+    "Mint",
+    "Baby Blue",
+    "Off White"
+   ],
+   "defaultColour": "White"
   },
   {
    "category": "apparel",
@@ -6800,7 +7978,25 @@
     "winter",
     "zelqio"
    ],
-   "updatedAt": "2026-12-18T00:35:27.004Z"
+   "updatedAt": "2026-12-18T00:35:27.004Z",
+   "colours": [
+    "White",
+    "Black",
+    "Navy Blue",
+    "Grey Melange",
+    "Bottle Green",
+    "Royal Blue",
+    "Red",
+    "Maroon",
+    "Olive Green",
+    "Mustard Yellow",
+    "Light Baby Pink",
+    "Lavender",
+    "Coral",
+    "Mint",
+    "Baby Blue"
+   ],
+   "defaultColour": "Black"
   },
   {
    "category": "apparel",
@@ -6827,7 +8023,29 @@
     "tee",
     "the-line"
    ],
-   "updatedAt": "2026-12-18T00:43:27.132Z"
+   "updatedAt": "2026-12-18T00:43:27.132Z",
+   "colours": [
+    "White",
+    "Black",
+    "Navy Blue",
+    "Grey Melange",
+    "Bottle Green",
+    "Royal Blue",
+    "Red",
+    "Maroon",
+    "Purple",
+    "Golden Yellow",
+    "Petrol Blue",
+    "Olive Green",
+    "Mustard Yellow",
+    "Light Baby Pink",
+    "Lavender",
+    "Coral",
+    "Mint",
+    "Baby Blue",
+    "Off White"
+   ],
+   "defaultColour": "Black"
   },
   {
    "category": "apparel",
@@ -6853,7 +8071,29 @@
     "tee",
     "the-line"
    ],
-   "updatedAt": "2026-12-18T00:43:27.651Z"
+   "updatedAt": "2026-12-18T00:43:27.651Z",
+   "colours": [
+    "White",
+    "Black",
+    "Navy Blue",
+    "Grey Melange",
+    "Bottle Green",
+    "Royal Blue",
+    "Red",
+    "Maroon",
+    "Purple",
+    "Golden Yellow",
+    "Petrol Blue",
+    "Olive Green",
+    "Mustard Yellow",
+    "Light Baby Pink",
+    "Lavender",
+    "Coral",
+    "Mint",
+    "Baby Blue",
+    "Off White"
+   ],
+   "defaultColour": "Black"
   },
   {
    "category": "apparel",
@@ -6875,7 +8115,25 @@
     "hoodie",
     "the-line"
    ],
-   "updatedAt": "2026-12-18T00:43:28.153Z"
+   "updatedAt": "2026-12-18T00:43:28.153Z",
+   "colours": [
+    "White",
+    "Black",
+    "Navy Blue",
+    "Grey Melange",
+    "Bottle Green",
+    "Royal Blue",
+    "Red",
+    "Maroon",
+    "Olive Green",
+    "Mustard Yellow",
+    "Light Baby Pink",
+    "Lavender",
+    "Coral",
+    "Mint",
+    "Baby Blue"
+   ],
+   "defaultColour": "Black"
   },
   {
    "category": "apparel",
@@ -6902,7 +8160,29 @@
     "the-design",
     "today"
    ],
-   "updatedAt": "2026-12-18T02:54:04.842Z"
+   "updatedAt": "2026-12-18T02:54:04.842Z",
+   "colours": [
+    "White",
+    "Black",
+    "Navy Blue",
+    "Grey Melange",
+    "Bottle Green",
+    "Royal Blue",
+    "Red",
+    "Maroon",
+    "Purple",
+    "Golden Yellow",
+    "Petrol Blue",
+    "Olive Green",
+    "Mustard Yellow",
+    "Light Baby Pink",
+    "Lavender",
+    "Coral",
+    "Mint",
+    "Baby Blue",
+    "Off White"
+   ],
+   "defaultColour": "Black"
   },
   {
    "category": "apparel",
@@ -6928,7 +8208,22 @@
     "winter",
     "zelqio"
    ],
-   "updatedAt": "2026-12-18T02:54:03.915Z"
+   "updatedAt": "2026-12-18T02:54:03.915Z",
+   "colours": [
+    "White",
+    "Black",
+    "Navy Blue",
+    "Grey Melange",
+    "Maroon",
+    "Olive Green",
+    "Mustard Yellow",
+    "Light Baby Pink",
+    "Lavender",
+    "Coral",
+    "Mint",
+    "Baby Blue"
+   ],
+   "defaultColour": "Maroon"
   },
   {
    "category": "apparel",
@@ -6957,7 +8252,29 @@
     "tee",
     "zelqio"
    ],
-   "updatedAt": "2026-12-18T02:54:04.404Z"
+   "updatedAt": "2026-12-18T02:54:04.404Z",
+   "colours": [
+    "White",
+    "Black",
+    "Navy Blue",
+    "Grey Melange",
+    "Bottle Green",
+    "Royal Blue",
+    "Red",
+    "Maroon",
+    "Purple",
+    "Golden Yellow",
+    "Petrol Blue",
+    "Olive Green",
+    "Mustard Yellow",
+    "Light Baby Pink",
+    "Lavender",
+    "Coral",
+    "Mint",
+    "Baby Blue",
+    "Off White"
+   ],
+   "defaultColour": "White"
   },
   {
    "category": "apparel",
@@ -6982,7 +8299,12 @@
     "the-design",
     "your"
    ],
-   "updatedAt": "2026-12-18T02:54:05.318Z"
+   "updatedAt": "2026-12-18T02:54:05.318Z",
+   "colours": [
+    "Black",
+    "Red"
+   ],
+   "defaultColour": "Black"
   },
   {
    "category": "apparel",
@@ -7009,7 +8331,29 @@
     "tee",
     "the-line"
    ],
-   "updatedAt": "2026-12-18T02:54:05.795Z"
+   "updatedAt": "2026-12-18T02:54:05.795Z",
+   "colours": [
+    "White",
+    "Black",
+    "Navy Blue",
+    "Grey Melange",
+    "Bottle Green",
+    "Royal Blue",
+    "Red",
+    "Maroon",
+    "Purple",
+    "Golden Yellow",
+    "Petrol Blue",
+    "Olive Green",
+    "Mustard Yellow",
+    "Light Baby Pink",
+    "Lavender",
+    "Coral",
+    "Mint",
+    "Baby Blue",
+    "Off White"
+   ],
+   "defaultColour": "Black"
   },
   {
    "category": "apparel",
@@ -7034,7 +8378,29 @@
     "tee",
     "the-line"
    ],
-   "updatedAt": "2026-12-18T02:54:06.359Z"
+   "updatedAt": "2026-12-18T02:54:06.359Z",
+   "colours": [
+    "White",
+    "Black",
+    "Navy Blue",
+    "Grey Melange",
+    "Bottle Green",
+    "Royal Blue",
+    "Red",
+    "Maroon",
+    "Purple",
+    "Golden Yellow",
+    "Petrol Blue",
+    "Olive Green",
+    "Mustard Yellow",
+    "Light Baby Pink",
+    "Lavender",
+    "Coral",
+    "Mint",
+    "Baby Blue",
+    "Off White"
+   ],
+   "defaultColour": "Black"
   },
   {
    "category": "apparel",
@@ -7056,7 +8422,25 @@
     "hoodie",
     "the-line"
    ],
-   "updatedAt": "2026-12-18T02:54:06.872Z"
+   "updatedAt": "2026-12-18T02:54:06.872Z",
+   "colours": [
+    "White",
+    "Black",
+    "Navy Blue",
+    "Grey Melange",
+    "Bottle Green",
+    "Royal Blue",
+    "Red",
+    "Maroon",
+    "Olive Green",
+    "Mustard Yellow",
+    "Light Baby Pink",
+    "Lavender",
+    "Coral",
+    "Mint",
+    "Baby Blue"
+   ],
+   "defaultColour": "Black"
   },
   {
    "category": "apparel",
@@ -7079,7 +8463,12 @@
     "excuses",
     "the-line"
    ],
-   "updatedAt": "2026-12-18T02:54:09.943Z"
+   "updatedAt": "2026-12-18T02:54:09.943Z",
+   "colours": [
+    "Black",
+    "Red"
+   ],
+   "defaultColour": "Black"
   },
   {
    "category": "apparel",
@@ -7106,7 +8495,29 @@
     "the-line",
     "training"
    ],
-   "updatedAt": "2026-12-18T02:54:10.455Z"
+   "updatedAt": "2026-12-18T02:54:10.455Z",
+   "colours": [
+    "White",
+    "Black",
+    "Navy Blue",
+    "Grey Melange",
+    "Bottle Green",
+    "Royal Blue",
+    "Red",
+    "Maroon",
+    "Purple",
+    "Golden Yellow",
+    "Petrol Blue",
+    "Olive Green",
+    "Mustard Yellow",
+    "Light Baby Pink",
+    "Lavender",
+    "Coral",
+    "Mint",
+    "Baby Blue",
+    "Off White"
+   ],
+   "defaultColour": "Black"
   },
   {
    "category": "apparel",
@@ -7132,7 +8543,29 @@
     "tee",
     "the-line"
    ],
-   "updatedAt": "2026-12-18T02:54:10.914Z"
+   "updatedAt": "2026-12-18T02:54:10.914Z",
+   "colours": [
+    "White",
+    "Black",
+    "Navy Blue",
+    "Grey Melange",
+    "Bottle Green",
+    "Royal Blue",
+    "Red",
+    "Maroon",
+    "Purple",
+    "Golden Yellow",
+    "Petrol Blue",
+    "Olive Green",
+    "Mustard Yellow",
+    "Light Baby Pink",
+    "Lavender",
+    "Coral",
+    "Mint",
+    "Baby Blue",
+    "Off White"
+   ],
+   "defaultColour": "Black"
   },
   {
    "category": "apparel",
@@ -7158,7 +8591,29 @@
     "tee",
     "the-line"
    ],
-   "updatedAt": "2026-12-18T02:54:11.372Z"
+   "updatedAt": "2026-12-18T02:54:11.372Z",
+   "colours": [
+    "White",
+    "Black",
+    "Navy Blue",
+    "Grey Melange",
+    "Bottle Green",
+    "Royal Blue",
+    "Red",
+    "Maroon",
+    "Purple",
+    "Golden Yellow",
+    "Petrol Blue",
+    "Olive Green",
+    "Mustard Yellow",
+    "Light Baby Pink",
+    "Lavender",
+    "Coral",
+    "Mint",
+    "Baby Blue",
+    "Off White"
+   ],
+   "defaultColour": "Black"
   },
   {
    "category": "apparel",
@@ -7182,7 +8637,29 @@
     "tarot",
     "tee"
    ],
-   "updatedAt": "2026-12-18T02:54:20.278Z"
+   "updatedAt": "2026-12-18T02:54:20.278Z",
+   "colours": [
+    "White",
+    "Black",
+    "Navy Blue",
+    "Grey Melange",
+    "Bottle Green",
+    "Royal Blue",
+    "Red",
+    "Maroon",
+    "Purple",
+    "Golden Yellow",
+    "Petrol Blue",
+    "Olive Green",
+    "Mustard Yellow",
+    "Light Baby Pink",
+    "Lavender",
+    "Coral",
+    "Mint",
+    "Baby Blue",
+    "Off White"
+   ],
+   "defaultColour": "Black"
   },
   {
    "category": "apparel",
@@ -7205,7 +8682,22 @@
     "kannada",
     "sweatshirt"
    ],
-   "updatedAt": "2026-12-18T02:54:16.600Z"
+   "updatedAt": "2026-12-18T02:54:16.600Z",
+   "colours": [
+    "White",
+    "Black",
+    "Navy Blue",
+    "Grey Melange",
+    "Maroon",
+    "Olive Green",
+    "Mustard Yellow",
+    "Light Baby Pink",
+    "Lavender",
+    "Coral",
+    "Mint",
+    "Baby Blue"
+   ],
+   "defaultColour": "Black"
   },
   {
    "category": "apparel",
@@ -7231,7 +8723,29 @@
     "tee",
     "the-line"
    ],
-   "updatedAt": "2026-12-18T02:54:11.749Z"
+   "updatedAt": "2026-12-18T02:54:11.749Z",
+   "colours": [
+    "White",
+    "Black",
+    "Navy Blue",
+    "Grey Melange",
+    "Bottle Green",
+    "Royal Blue",
+    "Red",
+    "Maroon",
+    "Purple",
+    "Golden Yellow",
+    "Petrol Blue",
+    "Olive Green",
+    "Mustard Yellow",
+    "Light Baby Pink",
+    "Lavender",
+    "Coral",
+    "Mint",
+    "Baby Blue",
+    "Off White"
+   ],
+   "defaultColour": "Black"
   },
   {
    "category": "apparel",
@@ -7257,7 +8771,29 @@
     "tee",
     "the-line"
    ],
-   "updatedAt": "2026-12-18T02:54:12.175Z"
+   "updatedAt": "2026-12-18T02:54:12.175Z",
+   "colours": [
+    "White",
+    "Black",
+    "Navy Blue",
+    "Grey Melange",
+    "Bottle Green",
+    "Royal Blue",
+    "Red",
+    "Maroon",
+    "Purple",
+    "Golden Yellow",
+    "Petrol Blue",
+    "Olive Green",
+    "Mustard Yellow",
+    "Light Baby Pink",
+    "Lavender",
+    "Coral",
+    "Mint",
+    "Baby Blue",
+    "Off White"
+   ],
+   "defaultColour": "Black"
   },
   {
    "category": "apparel",
@@ -7282,7 +8818,29 @@
     "tee",
     "the-line"
    ],
-   "updatedAt": "2026-12-18T02:54:12.621Z"
+   "updatedAt": "2026-12-18T02:54:12.621Z",
+   "colours": [
+    "White",
+    "Black",
+    "Navy Blue",
+    "Grey Melange",
+    "Bottle Green",
+    "Royal Blue",
+    "Red",
+    "Maroon",
+    "Purple",
+    "Golden Yellow",
+    "Petrol Blue",
+    "Olive Green",
+    "Mustard Yellow",
+    "Light Baby Pink",
+    "Lavender",
+    "Coral",
+    "Mint",
+    "Baby Blue",
+    "Off White"
+   ],
+   "defaultColour": "Black"
   },
   {
    "category": "apparel",
@@ -7309,7 +8867,29 @@
     "tee",
     "the-line"
    ],
-   "updatedAt": "2026-12-18T02:54:13.089Z"
+   "updatedAt": "2026-12-18T02:54:13.089Z",
+   "colours": [
+    "White",
+    "Black",
+    "Navy Blue",
+    "Grey Melange",
+    "Bottle Green",
+    "Royal Blue",
+    "Red",
+    "Maroon",
+    "Purple",
+    "Golden Yellow",
+    "Petrol Blue",
+    "Olive Green",
+    "Mustard Yellow",
+    "Light Baby Pink",
+    "Lavender",
+    "Coral",
+    "Mint",
+    "Baby Blue",
+    "Off White"
+   ],
+   "defaultColour": "Black"
   },
   {
    "category": "apparel",
@@ -7335,7 +8915,29 @@
     "the-line",
     "took"
    ],
-   "updatedAt": "2026-12-18T10:09:51Z"
+   "updatedAt": "2026-12-18T10:09:51Z",
+   "colours": [
+    "White",
+    "Black",
+    "Navy Blue",
+    "Grey Melange",
+    "Bottle Green",
+    "Royal Blue",
+    "Red",
+    "Maroon",
+    "Purple",
+    "Golden Yellow",
+    "Petrol Blue",
+    "Olive Green",
+    "Mustard Yellow",
+    "Light Baby Pink",
+    "Lavender",
+    "Coral",
+    "Mint",
+    "Baby Blue",
+    "Off White"
+   ],
+   "defaultColour": "Black"
   },
   {
    "category": "apparel",
@@ -7360,7 +8962,29 @@
     "tee",
     "the-line"
    ],
-   "updatedAt": "2026-12-18T10:09:51Z"
+   "updatedAt": "2026-12-18T10:09:51Z",
+   "colours": [
+    "White",
+    "Black",
+    "Navy Blue",
+    "Grey Melange",
+    "Bottle Green",
+    "Royal Blue",
+    "Red",
+    "Maroon",
+    "Purple",
+    "Golden Yellow",
+    "Petrol Blue",
+    "Olive Green",
+    "Mustard Yellow",
+    "Light Baby Pink",
+    "Lavender",
+    "Coral",
+    "Mint",
+    "Baby Blue",
+    "Off White"
+   ],
+   "defaultColour": "Black"
   },
   {
    "category": "apparel",
@@ -7384,7 +9008,12 @@
     "squad",
     "the-line"
    ],
-   "updatedAt": "2026-12-18T10:09:51Z"
+   "updatedAt": "2026-12-18T10:09:51Z",
+   "colours": [
+    "Black",
+    "Red"
+   ],
+   "defaultColour": "Black"
   },
   {
    "category": "apparel",
@@ -7411,7 +9040,29 @@
     "tee",
     "the-line"
    ],
-   "updatedAt": "2026-12-18T10:09:51Z"
+   "updatedAt": "2026-12-18T10:09:51Z",
+   "colours": [
+    "White",
+    "Black",
+    "Navy Blue",
+    "Grey Melange",
+    "Bottle Green",
+    "Royal Blue",
+    "Red",
+    "Maroon",
+    "Purple",
+    "Golden Yellow",
+    "Petrol Blue",
+    "Olive Green",
+    "Mustard Yellow",
+    "Light Baby Pink",
+    "Lavender",
+    "Coral",
+    "Mint",
+    "Baby Blue",
+    "Off White"
+   ],
+   "defaultColour": "Black"
   },
   {
    "category": "apparel",
@@ -7433,7 +9084,22 @@
     "sweatshirt",
     "the-line"
    ],
-   "updatedAt": "2026-12-18T10:09:51Z"
+   "updatedAt": "2026-12-18T10:09:51Z",
+   "colours": [
+    "White",
+    "Black",
+    "Navy Blue",
+    "Grey Melange",
+    "Maroon",
+    "Olive Green",
+    "Mustard Yellow",
+    "Light Baby Pink",
+    "Lavender",
+    "Coral",
+    "Mint",
+    "Baby Blue"
+   ],
+   "defaultColour": "Black"
   },
   {
    "category": "apparel",
@@ -7459,7 +9125,29 @@
     "tee",
     "the-line"
    ],
-   "updatedAt": "2026-12-18T10:09:51Z"
+   "updatedAt": "2026-12-18T10:09:51Z",
+   "colours": [
+    "White",
+    "Black",
+    "Navy Blue",
+    "Grey Melange",
+    "Bottle Green",
+    "Royal Blue",
+    "Red",
+    "Maroon",
+    "Purple",
+    "Golden Yellow",
+    "Petrol Blue",
+    "Olive Green",
+    "Mustard Yellow",
+    "Light Baby Pink",
+    "Lavender",
+    "Coral",
+    "Mint",
+    "Baby Blue",
+    "Off White"
+   ],
+   "defaultColour": "Black"
   },
   {
    "category": "apparel",
@@ -7485,7 +9173,29 @@
     "tee",
     "the-line"
    ],
-   "updatedAt": "2026-12-18T10:09:51Z"
+   "updatedAt": "2026-12-18T10:09:51Z",
+   "colours": [
+    "White",
+    "Black",
+    "Navy Blue",
+    "Grey Melange",
+    "Bottle Green",
+    "Royal Blue",
+    "Red",
+    "Maroon",
+    "Purple",
+    "Golden Yellow",
+    "Petrol Blue",
+    "Olive Green",
+    "Mustard Yellow",
+    "Light Baby Pink",
+    "Lavender",
+    "Coral",
+    "Mint",
+    "Baby Blue",
+    "Off White"
+   ],
+   "defaultColour": "Black"
   },
   {
    "category": "apparel",
@@ -7507,7 +9217,25 @@
     "squad",
     "the-line"
    ],
-   "updatedAt": "2026-12-18T10:09:51Z"
+   "updatedAt": "2026-12-18T10:09:51Z",
+   "colours": [
+    "White",
+    "Black",
+    "Navy Blue",
+    "Grey Melange",
+    "Bottle Green",
+    "Royal Blue",
+    "Red",
+    "Maroon",
+    "Olive Green",
+    "Mustard Yellow",
+    "Light Baby Pink",
+    "Lavender",
+    "Coral",
+    "Mint",
+    "Baby Blue"
+   ],
+   "defaultColour": "Black"
   },
   {
    "category": "apparel",
@@ -7530,7 +9258,25 @@
     "push",
     "the-line"
    ],
-   "updatedAt": "2026-12-18T10:09:51Z"
+   "updatedAt": "2026-12-18T10:09:51Z",
+   "colours": [
+    "White",
+    "Black",
+    "Navy Blue",
+    "Grey Melange",
+    "Bottle Green",
+    "Royal Blue",
+    "Red",
+    "Maroon",
+    "Olive Green",
+    "Mustard Yellow",
+    "Light Baby Pink",
+    "Lavender",
+    "Coral",
+    "Mint",
+    "Baby Blue"
+   ],
+   "defaultColour": "Black"
   },
   {
    "category": "apparel",
@@ -7553,7 +9299,12 @@
     "hyderabadi",
     "the-line"
    ],
-   "updatedAt": "2026-12-18T10:09:51Z"
+   "updatedAt": "2026-12-18T10:09:51Z",
+   "colours": [
+    "Black",
+    "Red"
+   ],
+   "defaultColour": "Black"
   },
   {
    "category": "apparel",
@@ -7579,7 +9330,29 @@
     "the-line",
     "works"
    ],
-   "updatedAt": "2026-12-18T10:09:51Z"
+   "updatedAt": "2026-12-18T10:09:51Z",
+   "colours": [
+    "White",
+    "Black",
+    "Navy Blue",
+    "Grey Melange",
+    "Bottle Green",
+    "Royal Blue",
+    "Red",
+    "Maroon",
+    "Purple",
+    "Golden Yellow",
+    "Petrol Blue",
+    "Olive Green",
+    "Mustard Yellow",
+    "Light Baby Pink",
+    "Lavender",
+    "Coral",
+    "Mint",
+    "Baby Blue",
+    "Off White"
+   ],
+   "defaultColour": "Black"
   },
   {
    "category": "apparel",
@@ -7606,7 +9379,29 @@
     "tee",
     "the-line"
    ],
-   "updatedAt": "2026-12-18T10:09:51Z"
+   "updatedAt": "2026-12-18T10:09:51Z",
+   "colours": [
+    "White",
+    "Black",
+    "Navy Blue",
+    "Grey Melange",
+    "Bottle Green",
+    "Royal Blue",
+    "Red",
+    "Maroon",
+    "Purple",
+    "Golden Yellow",
+    "Petrol Blue",
+    "Olive Green",
+    "Mustard Yellow",
+    "Light Baby Pink",
+    "Lavender",
+    "Coral",
+    "Mint",
+    "Baby Blue",
+    "Off White"
+   ],
+   "defaultColour": "Black"
   },
   {
    "category": "apparel",
@@ -7632,7 +9427,29 @@
     "tee",
     "the-line"
    ],
-   "updatedAt": "2026-12-18T10:09:51Z"
+   "updatedAt": "2026-12-18T10:09:51Z",
+   "colours": [
+    "White",
+    "Black",
+    "Navy Blue",
+    "Grey Melange",
+    "Bottle Green",
+    "Royal Blue",
+    "Red",
+    "Maroon",
+    "Purple",
+    "Golden Yellow",
+    "Petrol Blue",
+    "Olive Green",
+    "Mustard Yellow",
+    "Light Baby Pink",
+    "Lavender",
+    "Coral",
+    "Mint",
+    "Baby Blue",
+    "Off White"
+   ],
+   "defaultColour": "Black"
   },
   {
    "category": "apparel",
@@ -7658,7 +9475,29 @@
     "tee",
     "the-line"
    ],
-   "updatedAt": "2026-12-18T10:09:51Z"
+   "updatedAt": "2026-12-18T10:09:51Z",
+   "colours": [
+    "White",
+    "Black",
+    "Navy Blue",
+    "Grey Melange",
+    "Bottle Green",
+    "Royal Blue",
+    "Red",
+    "Maroon",
+    "Purple",
+    "Golden Yellow",
+    "Petrol Blue",
+    "Olive Green",
+    "Mustard Yellow",
+    "Light Baby Pink",
+    "Lavender",
+    "Coral",
+    "Mint",
+    "Baby Blue",
+    "Off White"
+   ],
+   "defaultColour": "Black"
   },
   {
    "category": "apparel",
@@ -7680,7 +9519,25 @@
     "moon",
     "the-line"
    ],
-   "updatedAt": "2026-12-18T10:09:51Z"
+   "updatedAt": "2026-12-18T10:09:51Z",
+   "colours": [
+    "White",
+    "Black",
+    "Navy Blue",
+    "Grey Melange",
+    "Bottle Green",
+    "Royal Blue",
+    "Red",
+    "Maroon",
+    "Olive Green",
+    "Mustard Yellow",
+    "Light Baby Pink",
+    "Lavender",
+    "Coral",
+    "Mint",
+    "Baby Blue"
+   ],
+   "defaultColour": "Black"
   },
   {
    "category": "apparel",
@@ -7703,7 +9560,25 @@
     "pet",
     "the-line"
    ],
-   "updatedAt": "2026-12-18T10:09:51Z"
+   "updatedAt": "2026-12-18T10:09:51Z",
+   "colours": [
+    "White",
+    "Black",
+    "Navy Blue",
+    "Grey Melange",
+    "Bottle Green",
+    "Royal Blue",
+    "Red",
+    "Maroon",
+    "Olive Green",
+    "Mustard Yellow",
+    "Light Baby Pink",
+    "Lavender",
+    "Coral",
+    "Mint",
+    "Baby Blue"
+   ],
+   "defaultColour": "Black"
   },
   {
    "category": "apparel",
@@ -7727,7 +9602,12 @@
     "season",
     "the-line"
    ],
-   "updatedAt": "2026-12-18T10:09:51Z"
+   "updatedAt": "2026-12-18T10:09:51Z",
+   "colours": [
+    "Black",
+    "Red"
+   ],
+   "defaultColour": "Black"
   },
   {
    "category": "apparel",
@@ -7749,7 +9629,25 @@
     "pump",
     "the-line"
    ],
-   "updatedAt": "2026-12-18T10:09:51Z"
+   "updatedAt": "2026-12-18T10:09:51Z",
+   "colours": [
+    "White",
+    "Black",
+    "Navy Blue",
+    "Grey Melange",
+    "Bottle Green",
+    "Royal Blue",
+    "Red",
+    "Maroon",
+    "Olive Green",
+    "Mustard Yellow",
+    "Light Baby Pink",
+    "Lavender",
+    "Coral",
+    "Mint",
+    "Baby Blue"
+   ],
+   "defaultColour": "Black"
   },
   {
    "category": "apparel",
@@ -7774,7 +9672,29 @@
     "tee",
     "the-line"
    ],
-   "updatedAt": "2026-12-18T10:09:51Z"
+   "updatedAt": "2026-12-18T10:09:51Z",
+   "colours": [
+    "White",
+    "Black",
+    "Navy Blue",
+    "Grey Melange",
+    "Bottle Green",
+    "Royal Blue",
+    "Red",
+    "Maroon",
+    "Purple",
+    "Golden Yellow",
+    "Petrol Blue",
+    "Olive Green",
+    "Mustard Yellow",
+    "Light Baby Pink",
+    "Lavender",
+    "Coral",
+    "Mint",
+    "Baby Blue",
+    "Off White"
+   ],
+   "defaultColour": "Black"
   },
   {
    "category": "apparel",
@@ -7797,7 +9717,12 @@
     "ship",
     "the-line"
    ],
-   "updatedAt": "2026-12-18T10:09:51Z"
+   "updatedAt": "2026-12-18T10:09:51Z",
+   "colours": [
+    "Black",
+    "Red"
+   ],
+   "defaultColour": "Black"
   },
   {
    "category": "apparel",
@@ -7822,7 +9747,29 @@
     "tee",
     "the-line"
    ],
-   "updatedAt": "2026-12-18T10:09:51Z"
+   "updatedAt": "2026-12-18T10:09:51Z",
+   "colours": [
+    "White",
+    "Black",
+    "Navy Blue",
+    "Grey Melange",
+    "Bottle Green",
+    "Royal Blue",
+    "Red",
+    "Maroon",
+    "Purple",
+    "Golden Yellow",
+    "Petrol Blue",
+    "Olive Green",
+    "Mustard Yellow",
+    "Light Baby Pink",
+    "Lavender",
+    "Coral",
+    "Mint",
+    "Baby Blue",
+    "Off White"
+   ],
+   "defaultColour": "Black"
   },
   {
    "category": "apparel",
@@ -7848,7 +9795,29 @@
     "the-line",
     "topper"
    ],
-   "updatedAt": "2026-12-18T10:09:51Z"
+   "updatedAt": "2026-12-18T10:09:51Z",
+   "colours": [
+    "White",
+    "Black",
+    "Navy Blue",
+    "Grey Melange",
+    "Bottle Green",
+    "Royal Blue",
+    "Red",
+    "Maroon",
+    "Purple",
+    "Golden Yellow",
+    "Petrol Blue",
+    "Olive Green",
+    "Mustard Yellow",
+    "Light Baby Pink",
+    "Lavender",
+    "Coral",
+    "Mint",
+    "Baby Blue",
+    "Off White"
+   ],
+   "defaultColour": "Black"
   },
   {
    "category": "apparel",
@@ -7873,7 +9842,25 @@
     "pride",
     "zelqio"
    ],
-   "updatedAt": "2026-12-18T10:09:51Z"
+   "updatedAt": "2026-12-18T10:09:51Z",
+   "colours": [
+    "White",
+    "Black",
+    "Navy Blue",
+    "Grey Melange",
+    "Bottle Green",
+    "Royal Blue",
+    "Red",
+    "Maroon",
+    "Olive Green",
+    "Mustard Yellow",
+    "Light Baby Pink",
+    "Lavender",
+    "Coral",
+    "Mint",
+    "Baby Blue"
+   ],
+   "defaultColour": "Black"
   },
   {
    "category": "accessories",
@@ -8129,7 +10116,22 @@
     "slow",
     "sweatshirt"
    ],
-   "updatedAt": "2026-12-24T03:48:03.564Z"
+   "updatedAt": "2026-12-24T03:48:03.564Z",
+   "colours": [
+    "White",
+    "Black",
+    "Navy Blue",
+    "Grey Melange",
+    "Maroon",
+    "Olive Green",
+    "Mustard Yellow",
+    "Light Baby Pink",
+    "Lavender",
+    "Coral",
+    "Mint",
+    "Baby Blue"
+   ],
+   "defaultColour": "Black"
   },
   {
    "category": "apparel",
@@ -8153,7 +10155,22 @@
     "retro-varsity-badge",
     "sweatshirt"
    ],
-   "updatedAt": "2026-12-24T03:48:06.080Z"
+   "updatedAt": "2026-12-24T03:48:06.080Z",
+   "colours": [
+    "White",
+    "Black",
+    "Navy Blue",
+    "Grey Melange",
+    "Maroon",
+    "Olive Green",
+    "Mustard Yellow",
+    "Light Baby Pink",
+    "Lavender",
+    "Coral",
+    "Mint",
+    "Baby Blue"
+   ],
+   "defaultColour": "Black"
   },
   {
    "category": "apparel",
@@ -8180,7 +10197,22 @@
     "y2k-chrome-varsity-print"
    ],
    "updatedAt": "2026-12-24T03:48:08.180Z",
-   "hidden": true
+   "hidden": true,
+   "colours": [
+    "White",
+    "Black",
+    "Navy Blue",
+    "Grey Melange",
+    "Maroon",
+    "Olive Green",
+    "Mustard Yellow",
+    "Light Baby Pink",
+    "Lavender",
+    "Coral",
+    "Mint",
+    "Baby Blue"
+   ],
+   "defaultColour": "Black"
   },
   {
    "category": "accessories",
@@ -8239,7 +10271,22 @@
     "warm-winter-favourite"
    ],
    "updatedAt": "2026-12-24T04:04:09.184Z",
-   "hidden": true
+   "hidden": true,
+   "colours": [
+    "White",
+    "Black",
+    "Navy Blue",
+    "Grey Melange",
+    "Maroon",
+    "Olive Green",
+    "Mustard Yellow",
+    "Light Baby Pink",
+    "Lavender",
+    "Coral",
+    "Mint",
+    "Baby Blue"
+   ],
+   "defaultColour": "Black"
   },
   {
    "category": "apparel",
@@ -8269,7 +10316,29 @@
     "typography",
     "zelqio"
    ],
-   "updatedAt": "2026-12-24T04:04:09.562Z"
+   "updatedAt": "2026-12-24T04:04:09.562Z",
+   "colours": [
+    "White",
+    "Black",
+    "Navy Blue",
+    "Grey Melange",
+    "Bottle Green",
+    "Royal Blue",
+    "Red",
+    "Maroon",
+    "Purple",
+    "Golden Yellow",
+    "Petrol Blue",
+    "Olive Green",
+    "Mustard Yellow",
+    "Light Baby Pink",
+    "Lavender",
+    "Coral",
+    "Mint",
+    "Baby Blue",
+    "Off White"
+   ],
+   "defaultColour": "White"
   },
   {
    "category": "apparel",
@@ -8297,7 +10366,22 @@
     "winter",
     "zelqio"
    ],
-   "updatedAt": "2026-12-24T04:04:09.978Z"
+   "updatedAt": "2026-12-24T04:04:09.978Z",
+   "colours": [
+    "White",
+    "Black",
+    "Navy Blue",
+    "Grey Melange",
+    "Maroon",
+    "Olive Green",
+    "Mustard Yellow",
+    "Light Baby Pink",
+    "Lavender",
+    "Coral",
+    "Mint",
+    "Baby Blue"
+   ],
+   "defaultColour": "Black"
   },
   {
    "category": "cushions",
@@ -8345,7 +10429,17 @@
     "zelqio",
     "zipper"
    ],
-   "updatedAt": "2026-12-24T04:03:38.007Z"
+   "updatedAt": "2026-12-24T04:03:38.007Z",
+   "colours": [
+    "White",
+    "Black",
+    "Navy Blue",
+    "Bottle Green",
+    "Red",
+    "Maroon",
+    "Khaki"
+   ],
+   "defaultColour": "White"
   }
  ]
 }
