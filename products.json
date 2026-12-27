@@ -188,7 +188,7 @@
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/bengali-bazaar-bag-typography-tote/benefits.jpg"
    ],
    "amazonUrl": "",
-   "description": "Every Bengali home has one: the trusty bag that goes to the bazaar every morning and comes back full of fish, greens and the latest news. Available in two bag colours: White and Black (artwork colours adjusted for each).",
+   "description": "Every Bengali home has one: the trusty bag that goes to the bazaar every morning and comes back full of fish, greens and the latest news. Available in two bag colours: White and Black.",
    "tags": [
     "bag",
     "bazaar",
@@ -207,7 +207,7 @@
       "White",
       "Black"
      ],
-     "default": "White"
+     "pic": "White"
     }
    ]
   },
@@ -406,7 +406,7 @@
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/could-have-been-an-email-office-humour-tote/size-guide.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/could-have-been-an-email-office-humour-tote/benefits.jpg"
    ],
-   "description": "Some meetings could simply have been an email - and this tote says it for you. Available in two bag colours: White and Black (artwork colours adjusted for each).",
+   "description": "Some meetings could simply have been an email - and this tote says it for you. Available in two bag colours: White and Black.",
    "tags": [
     "been",
     "could",
@@ -428,7 +428,7 @@
       "White",
       "Black"
      ],
-     "default": "White"
+     "pic": "White"
     }
    ]
   },
@@ -997,7 +997,7 @@
       "Mint",
       "Baby Blue"
      ],
-     "default": "Black"
+     "pic": "Black"
     },
     {
      "name": "Size",
@@ -1096,7 +1096,7 @@
       "Baby Blue",
       "Off White"
      ],
-     "default": "White"
+     "pic": "White"
     },
     {
      "name": "Size",
@@ -1147,9 +1147,10 @@
       "White",
       "Black"
      ],
-     "default": "White"
+     "pic": "White"
     }
-   ]
+   ],
+   "hidden": true
   },
   {
    "category": "wall-art",
@@ -1235,7 +1236,7 @@
       "Baby Blue",
       "Off White"
      ],
-     "default": "White"
+     "pic": "White"
     },
     {
      "name": "Size",
@@ -1288,7 +1289,7 @@
       "Navy Blue",
       "Off White"
      ],
-     "default": "White"
+     "pic": "White"
     },
     {
      "name": "Size",
@@ -1351,7 +1352,7 @@
       "Baby Blue",
       "Off White"
      ],
-     "default": "Black"
+     "pic": "Black"
     },
     {
      "name": "Size",
@@ -1406,7 +1407,7 @@
       "Mint",
       "Baby Blue"
      ],
-     "default": "White"
+     "pic": "White"
     },
     {
      "name": "Size",
@@ -1471,7 +1472,7 @@
       "Black",
       "Red"
      ],
-     "default": "Black"
+     "pic": "Black"
     }
    ]
   },
@@ -1537,7 +1538,7 @@
       "Mint",
       "Baby Blue"
      ],
-     "default": "Black"
+     "pic": "Black"
     },
     {
      "name": "Size",
@@ -1627,7 +1628,6 @@
    "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/midnight-jam-sweatshirt/zq-mock-3-styled.jpg",
    "images": [
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/midnight-jam-sweatshirt/zq-mock-2-flat-lay.jpg",
-    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/midnight-jam-sweatshirt/04-closeup-art.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/midnight-jam-sweatshirt/05-benefits.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/midnight-jam-sweatshirt/size-chart-uh26-v1.jpg"
    ],
@@ -1659,7 +1659,7 @@
       "Mint",
       "Baby Blue"
      ],
-     "default": "Black"
+     "pic": "Cream"
     },
     {
      "name": "Size",
@@ -1720,7 +1720,7 @@
       "Baby Blue",
       "Off White"
      ],
-     "default": "White"
+     "pic": "White"
     },
     {
      "name": "Size",
@@ -1808,7 +1808,7 @@
       "Baby Blue",
       "Off White"
      ],
-     "default": "Black"
+     "pic": "Black"
     },
     {
      "name": "Size",
@@ -1868,7 +1868,7 @@
       "Baby Blue",
       "Off White"
      ],
-     "default": "Black"
+     "pic": "Black"
     },
     {
      "name": "Size",
@@ -1998,7 +1998,7 @@
       "Baby Blue",
       "Off White"
      ],
-     "default": "Black"
+     "pic": "Black"
     },
     {
      "name": "Size",
@@ -2079,7 +2079,7 @@
       "Baby Blue",
       "Off White"
      ],
-     "default": "White"
+     "pic": "White"
     },
     {
      "name": "Size",
@@ -2155,7 +2155,7 @@
       "Mint",
       "Baby Blue"
      ],
-     "default": "Black"
+     "pic": "Black"
     },
     {
      "name": "Size",
@@ -2216,7 +2216,7 @@
       "Baby Blue",
       "Off White"
      ],
-     "default": "White"
+     "pic": "White"
     },
     {
      "name": "Size",
@@ -2267,7 +2267,7 @@
       "Maroon",
       "Khaki"
      ],
-     "default": "White"
+     "pic": "White"
     }
    ]
   },
@@ -2320,7 +2320,7 @@
       "Baby Blue",
       "Off White"
      ],
-     "default": "Black"
+     "pic": "Black"
     },
     {
      "name": "Size",
@@ -2457,7 +2457,7 @@
       "Mint",
       "Baby Blue"
      ],
-     "default": "Black"
+     "pic": "Black"
     },
     {
      "name": "Size",
@@ -2514,7 +2514,7 @@
       "Mint",
       "Baby Blue"
      ],
-     "default": "Black"
+     "pic": "Black"
     },
     {
      "name": "Size",
@@ -2713,7 +2713,7 @@
       "Baby Blue",
       "Off White"
      ],
-     "default": "White"
+     "pic": "White"
     },
     {
      "name": "Size",
@@ -2770,7 +2770,7 @@
       "Mint",
       "Baby Blue"
      ],
-     "default": "White"
+     "pic": "Black"
     },
     {
      "name": "Size",
@@ -2862,7 +2862,7 @@
       "Maroon",
       "Khaki"
      ],
-     "default": "White"
+     "pic": "White"
     }
    ]
   },
@@ -2907,7 +2907,7 @@
       "Mint",
       "Baby Blue"
      ],
-     "default": "White"
+     "pic": "Black"
     },
     {
      "name": "Size",
@@ -2951,7 +2951,7 @@
       "Black",
       "Red"
      ],
-     "default": "Black"
+     "pic": "Black"
     }
    ]
   },
@@ -3033,7 +3033,7 @@
       "Black",
       "Red"
      ],
-     "default": "Black"
+     "pic": "Black"
     }
    ]
   },
@@ -3078,7 +3078,7 @@
       "Mint",
       "Baby Blue"
      ],
-     "default": "White"
+     "pic": "Black"
     },
     {
      "name": "Size",
@@ -3253,7 +3253,7 @@
       "Maroon",
       "Khaki"
      ],
-     "default": "White"
+     "pic": "White"
     }
    ]
   },
@@ -3553,8 +3553,6 @@
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-bandhani-dot-cushion-covers-set-of-3-for-sofa-16-16-in/zq-cover1.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-bandhani-dot-cushion-covers-set-of-3-for-sofa-16-16-in/zq-cover2.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-bandhani-dot-cushion-covers-set-of-3-for-sofa-16-16-in/zq-cover3.jpg",
-    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-bandhani-dot-cushion-covers-set-of-3-for-sofa-16-16-in/03-closeup-pattern.jpg",
-    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-bandhani-dot-cushion-covers-set-of-3-for-sofa-16-16-in/05-size-guide.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-bandhani-dot-cushion-covers-set-of-3-for-sofa-16-16-in/06-benefits.jpg"
    ],
    "mrp": 1099,
@@ -3616,7 +3614,7 @@
       "Lavender",
       "Beige"
      ],
-     "default": "White"
+     "pic": "White"
     },
     {
      "name": "Size",
@@ -3641,7 +3639,6 @@
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-winter-star-cushion-covers-set-of-3-for-sofa-16-16-in/zq-cover2.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-winter-star-cushion-covers-set-of-3-for-sofa-16-16-in/zq-cover3.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-winter-star-cushion-covers-set-of-3-for-sofa-16-16-in/closeup-pattern.jpg",
-    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-winter-star-cushion-covers-set-of-3-for-sofa-16-16-in/size-guide.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-winter-star-cushion-covers-set-of-3-for-sofa-16-16-in/benefits.jpg"
    ],
    "mrp": 1089,
@@ -3709,7 +3706,7 @@
       "Baby Blue",
       "Off White"
      ],
-     "default": "White"
+     "pic": "White"
     },
     {
      "name": "Size",
@@ -3765,7 +3762,7 @@
       "Mint",
       "Baby Blue"
      ],
-     "default": "Black"
+     "pic": "Black"
     },
     {
      "name": "Size",
@@ -3941,7 +3938,7 @@
       "Mint",
       "Baby Blue"
      ],
-     "default": "Black"
+     "pic": "Black"
     },
     {
      "name": "Size",
@@ -4033,13 +4030,13 @@
       "Black",
       "Red"
      ],
-     "default": "Black"
+     "pic": "Black"
     }
    ]
   },
   {
    "category": "apparel",
-   "description": "Playful.",
+   "description": "A sweet watercolour puppy with a striped collar and tiny hearts, printed on a cosy sweatshirt – an original ZELQIO design for dog lovers.",
    "id": "woof-wednesday-sweatshirt",
    "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/woof-wednesday-sweatshirt/zq-mock-3-styled.jpg",
    "images": [
@@ -4077,7 +4074,7 @@
       "Mint",
       "Baby Blue"
      ],
-     "default": "Black"
+     "pic": "Black"
     },
     {
      "name": "Size",
@@ -4164,7 +4161,7 @@
       "Baby Blue",
       "Off White"
      ],
-     "default": "Black"
+     "pic": "Black"
     },
     {
      "name": "Size",
@@ -4260,7 +4257,7 @@
       "Black",
       "Red"
      ],
-     "default": "Black"
+     "pic": "Black"
     }
    ]
   },
@@ -4390,7 +4387,7 @@
       "Baby Blue",
       "Off White"
      ],
-     "default": "White"
+     "pic": "White"
     },
     {
      "name": "Size",
@@ -4488,7 +4485,7 @@
       "Baby Blue",
       "Off White"
      ],
-     "default": "White"
+     "pic": "White"
     },
     {
      "name": "Size",
@@ -4547,7 +4544,7 @@
       "Mint",
       "Baby Blue"
      ],
-     "default": "White"
+     "pic": "White"
     },
     {
      "name": "Size",
@@ -4623,7 +4620,7 @@
       "Black",
       "Red"
      ],
-     "default": "Black"
+     "pic": "Black"
     }
    ]
   },
@@ -4637,7 +4634,6 @@
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/alpana-cushion-covers-set-of-3-16-16-in/zq-cover2.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/alpana-cushion-covers-set-of-3-16-16-in/zq-cover3.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/alpana-cushion-covers-set-of-3-16-16-in/closeup-print.jpg",
-    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/alpana-cushion-covers-set-of-3-16-16-in/size-guide.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/alpana-cushion-covers-set-of-3-16-16-in/benefits.jpg"
    ],
    "mrp": 1089,
@@ -4846,7 +4842,7 @@
       "Maroon",
       "Khaki"
      ],
-     "default": "White"
+     "pic": "White"
     }
    ]
   },
@@ -5807,7 +5803,7 @@
       "Red",
       "Orchid Blue"
      ],
-     "default": "White"
+     "pic": "White"
     },
     {
      "name": "Size",
@@ -7325,7 +7321,7 @@
       "White",
       "Black"
      ],
-     "default": "White"
+     "pic": "White"
     },
     {
      "name": "Size",
@@ -7374,7 +7370,7 @@
       "White",
       "Black"
      ],
-     "default": "White"
+     "pic": "White"
     },
     {
      "name": "Size",
@@ -7429,7 +7425,7 @@
       "Maroon",
       "Olive Green"
      ],
-     "default": "Black"
+     "pic": "Black"
     },
     {
      "name": "Size",
@@ -7494,7 +7490,7 @@
       "Baby Blue",
       "Off White"
      ],
-     "default": "Black"
+     "pic": "Black"
     },
     {
      "name": "Size",
@@ -7561,7 +7557,7 @@
       "Baby Blue",
       "Off White"
      ],
-     "default": "Black"
+     "pic": "Black"
     },
     {
      "name": "Size",
@@ -7620,7 +7616,7 @@
       "Mint",
       "Baby Blue"
      ],
-     "default": "Black"
+     "pic": "Black"
     },
     {
      "name": "Size",
@@ -7689,7 +7685,7 @@
       "Baby Blue",
       "Off White"
      ],
-     "default": "Black"
+     "pic": "Black"
     },
     {
      "name": "Size",
@@ -7738,7 +7734,7 @@
       "Black",
       "Off White"
      ],
-     "default": "White"
+     "pic": "White"
     },
     {
      "name": "Size",
@@ -7810,7 +7806,7 @@
       "Baby Blue",
       "Off White"
      ],
-     "default": "White"
+     "pic": "Black"
     },
     {
      "name": "Size",
@@ -7870,7 +7866,7 @@
       "Mint",
       "Baby Blue"
      ],
-     "default": "Black"
+     "pic": "Black"
     },
     {
      "name": "Size",
@@ -7939,7 +7935,7 @@
       "Baby Blue",
       "Off White"
      ],
-     "default": "Black"
+     "pic": "Black"
     },
     {
      "name": "Size",
@@ -7997,7 +7993,7 @@
       "Mint",
       "Baby Blue"
      ],
-     "default": "Black"
+     "pic": "Black"
     },
     {
      "name": "Size",
@@ -8058,7 +8054,7 @@
       "Mint",
       "Baby Blue"
      ],
-     "default": "Black"
+     "pic": "Black"
     },
     {
      "name": "Size",
@@ -8154,7 +8150,7 @@
       "Black",
       "Off White"
      ],
-     "default": "White"
+     "pic": "Black"
     },
     {
      "name": "Size",
@@ -8225,7 +8221,7 @@
       "Baby Blue",
       "Off White"
      ],
-     "default": "Black"
+     "pic": "Black"
     },
     {
      "name": "Size",
@@ -8293,7 +8289,7 @@
       "Baby Blue",
       "Off White"
      ],
-     "default": "White"
+     "pic": "Black"
     },
     {
      "name": "Size",
@@ -8357,7 +8353,7 @@
       "Baby Blue",
       "Off White"
      ],
-     "default": "Black"
+     "pic": "Black"
     },
     {
      "name": "Size",
@@ -8422,7 +8418,7 @@
       "Baby Blue",
       "Off White"
      ],
-     "default": "Black"
+     "pic": "Black"
     },
     {
      "name": "Size",
@@ -8466,7 +8462,7 @@
       "Black",
       "Red"
      ],
-     "default": "Black"
+     "pic": "Black"
     }
    ]
   },
@@ -8511,7 +8507,7 @@
       "Mint",
       "Baby Blue"
      ],
-     "default": "Black"
+     "pic": "Black"
     },
     {
      "name": "Size",
@@ -8576,7 +8572,7 @@
       "Baby Blue",
       "Off White"
      ],
-     "default": "Black"
+     "pic": "Black"
     },
     {
      "name": "Size",
@@ -8641,7 +8637,7 @@
       "Baby Blue",
       "Off White"
      ],
-     "default": "Black"
+     "pic": "Black"
     },
     {
      "name": "Size",
@@ -8685,7 +8681,7 @@
       "Black",
       "Red"
      ],
-     "default": "Black"
+     "pic": "Black"
     }
    ]
   },
@@ -8730,7 +8726,7 @@
       "Mint",
       "Baby Blue"
      ],
-     "default": "Black"
+     "pic": "Black"
     },
     {
      "name": "Size",
@@ -8795,7 +8791,7 @@
       "Baby Blue",
       "Off White"
      ],
-     "default": "Black"
+     "pic": "Black"
     },
     {
      "name": "Size",
@@ -8859,7 +8855,7 @@
       "Baby Blue",
       "Off White"
      ],
-     "default": "Black"
+     "pic": "Black"
     },
     {
      "name": "Size",
@@ -8924,7 +8920,7 @@
       "Baby Blue",
       "Off White"
      ],
-     "default": "Black"
+     "pic": "Black"
     },
     {
      "name": "Size",
@@ -8980,7 +8976,7 @@
       "Mint",
       "Baby Blue"
      ],
-     "default": "Black"
+     "pic": "Black"
     },
     {
      "name": "Size",
@@ -9026,7 +9022,7 @@
       "Black",
       "Red"
      ],
-     "default": "Black"
+     "pic": "Black"
     }
    ]
   },
@@ -9072,7 +9068,7 @@
       "Mint",
       "Baby Blue"
      ],
-     "default": "Black"
+     "pic": "Black"
     },
     {
      "name": "Size",
@@ -9139,7 +9135,7 @@
       "Baby Blue",
       "Off White"
      ],
-     "default": "White"
+     "pic": "Black"
     },
     {
      "name": "Size",
@@ -9199,7 +9195,7 @@
       "Mint",
       "Baby Blue"
      ],
-     "default": "Black"
+     "pic": "Black"
     },
     {
      "name": "Size",
@@ -9265,7 +9261,7 @@
       "Baby Blue",
       "Off White"
      ],
-     "default": "Black"
+     "pic": "Black"
     },
     {
      "name": "Size",
@@ -9329,7 +9325,7 @@
       "Baby Blue",
       "Off White"
      ],
-     "default": "Black"
+     "pic": "Black"
     },
     {
      "name": "Size",
@@ -9385,7 +9381,7 @@
       "Mint",
       "Baby Blue"
      ],
-     "default": "Black"
+     "pic": "Black"
     },
     {
      "name": "Size",
@@ -9451,7 +9447,7 @@
       "Baby Blue",
       "Off White"
      ],
-     "default": "Black"
+     "pic": "Black"
     },
     {
      "name": "Size",
@@ -9473,7 +9469,6 @@
    "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-razai-mode-on-hindi-winter-sweatshirt/zq-mock-3-styled.jpg",
    "images": [
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-razai-mode-on-hindi-winter-sweatshirt/zq-mock-2-flat-lay.jpg",
-    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-razai-mode-on-hindi-winter-sweatshirt/04-print-closeup.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-razai-mode-on-hindi-winter-sweatshirt/size-chart-qikink-uh26.jpg"
    ],
    "mrp": 1169,
@@ -9508,7 +9503,7 @@
       "Mint",
       "Baby Blue"
      ],
-     "default": "Maroon"
+     "pic": "Black"
     },
     {
      "name": "Size",
@@ -9576,7 +9571,7 @@
       "Baby Blue",
       "Off White"
      ],
-     "default": "White"
+     "pic": "White"
     },
     {
      "name": "Size",
@@ -9622,7 +9617,7 @@
       "Black",
       "Red"
      ],
-     "default": "Black"
+     "pic": "Black"
     }
    ]
   },
@@ -9676,7 +9671,7 @@
       "Baby Blue",
       "Off White"
      ],
-     "default": "Black"
+     "pic": "Black"
     },
     {
      "name": "Size",
@@ -9739,7 +9734,7 @@
       "Baby Blue",
       "Off White"
      ],
-     "default": "Black"
+     "pic": "Black"
     },
     {
      "name": "Size",
@@ -9795,7 +9790,7 @@
       "Mint",
       "Baby Blue"
      ],
-     "default": "Black"
+     "pic": "Black"
     },
     {
      "name": "Size",
@@ -9840,7 +9835,7 @@
       "Black",
       "Red"
      ],
-     "default": "Black"
+     "pic": "Black"
     }
    ]
   },
@@ -9894,7 +9889,7 @@
       "Baby Blue",
       "Off White"
      ],
-     "default": "Black"
+     "pic": "Black"
     },
     {
      "name": "Size",
@@ -9958,7 +9953,7 @@
       "Baby Blue",
       "Off White"
      ],
-     "default": "Black"
+     "pic": "Black"
     },
     {
      "name": "Size",
@@ -10022,7 +10017,7 @@
       "Baby Blue",
       "Off White"
      ],
-     "default": "Black"
+     "pic": "Black"
     },
     {
      "name": "Size",
@@ -10084,7 +10079,7 @@
       "Baby Blue",
       "Off White"
      ],
-     "default": "Black"
+     "pic": "Black"
     },
     {
      "name": "Size",
@@ -10138,7 +10133,7 @@
       "Mint",
       "Baby Blue"
      ],
-     "default": "Black"
+     "pic": "Black"
     },
     {
      "name": "Size",
@@ -10203,7 +10198,7 @@
       "Baby Blue",
       "Off White"
      ],
-     "default": "Black"
+     "pic": "Black"
     },
     {
      "name": "Size",
@@ -10267,7 +10262,7 @@
       "Baby Blue",
       "Off White"
      ],
-     "default": "Black"
+     "pic": "Black"
     },
     {
      "name": "Size",
@@ -10330,7 +10325,7 @@
       "Baby Blue",
       "Off White"
      ],
-     "default": "Black"
+     "pic": "Black"
     },
     {
      "name": "Size",
@@ -10395,7 +10390,7 @@
       "Baby Blue",
       "Off White"
      ],
-     "default": "Black"
+     "pic": "Black"
     },
     {
      "name": "Size",
@@ -10459,7 +10454,7 @@
       "Baby Blue",
       "Off White"
      ],
-     "default": "Black"
+     "pic": "Black"
     },
     {
      "name": "Size",
@@ -10522,7 +10517,7 @@
       "Baby Blue",
       "Off White"
      ],
-     "default": "Black"
+     "pic": "Black"
     },
     {
      "name": "Size",
@@ -10567,7 +10562,7 @@
       "Black",
       "Red"
      ],
-     "default": "Black"
+     "pic": "Black"
     }
    ]
   },
@@ -10621,7 +10616,7 @@
       "Baby Blue",
       "Off White"
      ],
-     "default": "Black"
+     "pic": "Black"
     },
     {
      "name": "Size",
@@ -10674,7 +10669,7 @@
       "Mint",
       "Baby Blue"
      ],
-     "default": "Black"
+     "pic": "Black"
     },
     {
      "name": "Size",
@@ -10739,7 +10734,7 @@
       "Baby Blue",
       "Off White"
      ],
-     "default": "Black"
+     "pic": "Black"
     },
     {
      "name": "Size",
@@ -10803,7 +10798,7 @@
       "Baby Blue",
       "Off White"
      ],
-     "default": "Black"
+     "pic": "Black"
     },
     {
      "name": "Size",
@@ -10859,7 +10854,7 @@
       "Mint",
       "Baby Blue"
      ],
-     "default": "Black"
+     "pic": "Black"
     },
     {
      "name": "Size",
@@ -10917,7 +10912,7 @@
       "Mint",
       "Baby Blue"
      ],
-     "default": "Black"
+     "pic": "Black"
     },
     {
      "name": "Size",
@@ -10962,7 +10957,7 @@
       "Black",
       "Red"
      ],
-     "default": "Black"
+     "pic": "Black"
     }
    ]
   },
@@ -11015,7 +11010,7 @@
       "Baby Blue",
       "Off White"
      ],
-     "default": "Black"
+     "pic": "Black"
     },
     {
      "name": "Size",
@@ -11080,7 +11075,7 @@
       "Baby Blue",
       "Off White"
      ],
-     "default": "Black"
+     "pic": "Black"
     },
     {
      "name": "Size",
@@ -11144,7 +11139,7 @@
       "Baby Blue",
       "Off White"
      ],
-     "default": "Black"
+     "pic": "Black"
     },
     {
      "name": "Size",
@@ -11208,7 +11203,7 @@
       "Baby Blue",
       "Off White"
      ],
-     "default": "Black"
+     "pic": "Black"
     },
     {
      "name": "Size",
@@ -11264,7 +11259,7 @@
       "Mint",
       "Baby Blue"
      ],
-     "default": "Black"
+     "pic": "Black"
     },
     {
      "name": "Size",
@@ -11322,7 +11317,7 @@
       "Mint",
       "Baby Blue"
      ],
-     "default": "Black"
+     "pic": "Black"
     },
     {
      "name": "Size",
@@ -11368,7 +11363,7 @@
       "Black",
       "Red"
      ],
-     "default": "Black"
+     "pic": "Black"
     }
    ]
   },
@@ -11413,7 +11408,7 @@
       "Mint",
       "Baby Blue"
      ],
-     "default": "Black"
+     "pic": "Black"
     },
     {
      "name": "Size",
@@ -11477,7 +11472,7 @@
       "Baby Blue",
       "Off White"
      ],
-     "default": "Black"
+     "pic": "Black"
     },
     {
      "name": "Size",
@@ -11521,7 +11516,7 @@
       "Black",
       "Red"
      ],
-     "default": "Black"
+     "pic": "Black"
     }
    ]
   },
@@ -11573,7 +11568,7 @@
       "Baby Blue",
       "Off White"
      ],
-     "default": "Black"
+     "pic": "Black"
     },
     {
      "name": "Size",
@@ -11637,7 +11632,7 @@
       "Baby Blue",
       "Off White"
      ],
-     "default": "Black"
+     "pic": "Black"
     },
     {
      "name": "Size",
@@ -11696,7 +11691,7 @@
       "Mint",
       "Baby Blue"
      ],
-     "default": "Black"
+     "pic": "Black"
     },
     {
      "name": "Size",
@@ -11850,7 +11845,7 @@
   },
   {
    "category": "cushions",
-   "description": "Say it on your sofa -- the ZELQIO Street Dog Love cushion cover carries a bold 'ADOPT, DON'T SHOP' print in warm rust and ink, with a soft sage paw icon.",
+   "description": "Say it on your sofa – the ZELQIO Street Dog Love cushion cover carries a bold 'ADOPT, DON'T SHOP' print in warm rust and ink, with a soft sage paw icon.",
    "id": "street-dog-love-cushion",
    "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/street-dog-love-cushion/mock-2-flat-lay.jpg",
    "images": [
@@ -11993,7 +11988,7 @@
       "Mint",
       "Baby Blue"
      ],
-     "default": "Black"
+     "pic": "Cream"
     },
     {
      "name": "Size",
@@ -12049,7 +12044,7 @@
       "Mint",
       "Baby Blue"
      ],
-     "default": "Black"
+     "pic": "Cream"
     },
     {
      "name": "Size",
@@ -12108,7 +12103,7 @@
       "Mint",
       "Baby Blue"
      ],
-     "default": "Black"
+     "pic": "Black"
     },
     {
      "name": "Size",
@@ -12199,7 +12194,7 @@
       "Mint",
       "Baby Blue"
      ],
-     "default": "Black"
+     "pic": "Black"
     },
     {
      "name": "Size",
@@ -12268,7 +12263,7 @@
       "Baby Blue",
       "Off White"
      ],
-     "default": "White"
+     "pic": "White"
     },
     {
      "name": "Size",
@@ -12291,8 +12286,7 @@
    "images": [
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-think-3-moves-ahead-chess-winter-sweatshirt/zq-mock-2-flat-lay.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-think-3-moves-ahead-chess-winter-sweatshirt/04_closeup_print.jpg",
-    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-think-3-moves-ahead-chess-winter-sweatshirt/size-chart-uh26-v1.jpg",
-    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-think-3-moves-ahead-chess-winter-sweatshirt/07_benefits.jpg"
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-think-3-moves-ahead-chess-winter-sweatshirt/size-chart-uh26-v1.jpg"
    ],
    "mrp": 2099,
    "name": "ZELQIO \"Think 3 Moves Ahead\" Chess Winter Sweatshirt",
@@ -12327,7 +12321,7 @@
       "Mint",
       "Baby Blue"
      ],
-     "default": "Black"
+     "pic": "Black"
     },
     {
      "name": "Size",
@@ -12402,7 +12396,7 @@
       "Maroon",
       "Khaki"
      ],
-     "default": "White"
+     "pic": "White"
     }
    ]
   }
