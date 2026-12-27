@@ -1,6 +1,6 @@
 {
  "discountPercent": 15,
- "updated": "2026-12-24",
+ "updated": "2026-12-27",
  "products": [
   {
    "category": "planners",
@@ -493,7 +493,7 @@
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/times-tables-kids-sipper-bottle-750-ml/bottle-spec-v1.jpg"
    ],
    "amazonUrl": "",
-   "description": "Make times tables part of every day.",
+   "description": "Make times tables part of every day. Specifications: Colour: White. Size: 750 ml. Material: Aluminium (not insulated).",
    "tags": [
     "bottle",
     "drinkware",
@@ -971,8 +971,7 @@
    "images": [
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-paani-peete-raho-time-marker-steel-tumbler-with-straw-20-oz/00-in-use.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-paani-peete-raho-time-marker-steel-tumbler-with-straw-20-oz/03-closeup-print.jpg",
-    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-paani-peete-raho-time-marker-steel-tumbler-with-straw-20-oz/04-whats-on-it.jpg",
-    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-paani-peete-raho-time-marker-steel-tumbler-with-straw-20-oz/05-benefits.jpg"
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/zelqio-paani-peete-raho-time-marker-steel-tumbler-with-straw-20-oz/04-whats-on-it.jpg"
    ],
    "mrp": 1058,
    "name": "ZELQIO “Paani Peete Raho” Time-Marker Steel Tumbler with Straw (20 oz)",
@@ -1761,13 +1760,14 @@
   },
   {
    "category": "planners",
-   "description": "Moon cover.",
+   "description": "Moon cover. Specifications: Size: A5, 120 pages. Material: 300 GSM cover.",
    "id": "manifest-journal-notebook",
    "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/manifest-journal-notebook/00-in-use.jpg",
    "images": [
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/manifest-journal-notebook/00-in-use.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/manifest-journal-notebook/04-closeup-art.jpg",
-    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/manifest-journal-notebook/05-benefits.jpg"
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/manifest-journal-notebook/05-benefits.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/manifest-journal-notebook/notebook-a5-spec-v1.jpg"
    ],
    "mrp": 579,
    "name": "Manifest Journal Notebook",
@@ -2243,7 +2243,7 @@
   },
   {
    "category": "drinkware",
-   "description": "Hand-drawn daisies.",
+   "description": "Hand-drawn daisies. Specifications: Colour: White. Size: 750 ml. Material: Aluminium (not insulated).",
    "id": "daisy-bottle",
    "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/daisy-bottle/00-in-use.jpg",
    "images": [
@@ -2311,13 +2311,14 @@
   },
   {
    "category": "planners",
-   "description": "Cream cover with serif title.",
+   "description": "Cream cover with serif title. Specifications: Size: A5, 120 pages. Material: 300 GSM cover.",
    "id": "aesthetic-planner-notebook",
    "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/aesthetic-planner-notebook/00-in-use.jpg",
    "images": [
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/aesthetic-planner-notebook/00-in-use.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/aesthetic-planner-notebook/04-closeup-art.jpg",
-    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/aesthetic-planner-notebook/05-benefits.jpg"
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/aesthetic-planner-notebook/05-benefits.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/aesthetic-planner-notebook/notebook-a5-spec-v1.jpg"
    ],
    "mrp": 579,
    "name": "Aesthetic Planner Notebook",
@@ -2354,7 +2355,7 @@
   },
   {
    "category": "drinkware",
-   "description": "Leash and sun.",
+   "description": "Leash and sun. Specifications: Colour: White. Size: 750 ml. Material: Aluminium (not insulated).",
    "id": "walk-time-bottle",
    "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/walk-time-bottle/00-in-use.jpg",
    "images": [
@@ -2447,13 +2448,14 @@
   },
   {
    "category": "planners",
-   "description": "Gond folk art cover.",
+   "description": "Gond folk art cover. Specifications: Size: A5, 120 pages. Material: 300 GSM cover.",
    "id": "gond-art-notebook",
    "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/gond-art-notebook/00-in-use.jpg",
    "images": [
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/gond-art-notebook/00-in-use.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/gond-art-notebook/04-closeup-art.jpg",
-    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/gond-art-notebook/05-benefits.jpg"
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/gond-art-notebook/05-benefits.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/gond-art-notebook/notebook-a5-spec-v1.jpg"
    ],
    "mrp": 579,
    "name": "Gond Art Notebook",
@@ -2522,13 +2524,14 @@
   },
   {
    "category": "planners",
-   "description": "Kanban cover.",
+   "description": "Kanban cover. Specifications: Size: A5, 120 pages. Material: 300 GSM cover.",
    "id": "sprint-notebook",
    "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/sprint-notebook/00-in-use.jpg",
    "images": [
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/sprint-notebook/00-in-use.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/sprint-notebook/04-closeup-art.jpg",
-    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/sprint-notebook/05-benefits.jpg"
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/sprint-notebook/05-benefits.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/sprint-notebook/notebook-a5-spec-v1.jpg"
    ],
    "mrp": 579,
    "name": "Sprint Notebook",
@@ -5084,7 +5087,7 @@
   },
   {
    "category": "drinkware",
-   "description": "A printed design that says “Just one more match”, made for the gaming & esports crowd.",
+   "description": "A printed design that says “Just one more match”, made for the gaming & esports crowd. Specifications: Colour: White. Size: 11 oz (325 ml). Material: Ceramic.",
    "id": "one-more-match-mug",
    "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/one-more-match-mug/mock-1-in-hand.jpg",
    "images": [
@@ -5092,7 +5095,8 @@
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/one-more-match-mug/mock-3-styled.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/one-more-match-mug/mock-4-cafe.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/one-more-match-mug/mock-5-angled.jpg",
-    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/one-more-match-mug/gz02-04-3-closeup.jpg"
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/one-more-match-mug/gz02-04-3-closeup.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/one-more-match-mug/white-mug-spec-v1.jpg"
    ],
    "mrp": 699,
    "name": "One More Match Mug",
@@ -5134,7 +5138,7 @@
   },
   {
    "category": "drinkware",
-   "description": "A printed design that says “Chai + cricket = therapy”, made for the cricket & match day crowd.",
+   "description": "A printed design that says “Chai + cricket = therapy”, made for the cricket & match day crowd. Specifications: Colour: White. Size: 11 oz (325 ml). Material: Ceramic.",
    "id": "chai-aur-cricket-mug",
    "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/chai-aur-cricket-mug/mock-1-in-hand.jpg",
    "images": [
@@ -5142,7 +5146,8 @@
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/chai-aur-cricket-mug/mock-3-styled.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/chai-aur-cricket-mug/mock-4-cafe.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/chai-aur-cricket-mug/mock-5-angled.jpg",
-    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/chai-aur-cricket-mug/gz03-02-3-closeup.jpg"
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/chai-aur-cricket-mug/gz03-02-3-closeup.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/chai-aur-cricket-mug/white-mug-spec-v1.jpg"
    ],
    "mrp": 699,
    "name": "Chai Aur Cricket Mug",
@@ -5184,7 +5189,7 @@
   },
   {
    "category": "drinkware",
-   "description": "A printed design that says “Chai pe charcha”, made for the desi memes & hinglish humour crowd.",
+   "description": "A printed design that says “Chai pe charcha”, made for the desi memes & hinglish humour crowd. Specifications: Colour: White. Size: 11 oz (325 ml). Material: Ceramic.",
    "id": "chai-sutta-mug",
    "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/chai-sutta-mug/mock-1-in-hand.jpg",
    "images": [
@@ -5192,7 +5197,8 @@
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/chai-sutta-mug/mock-3-styled.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/chai-sutta-mug/mock-4-cafe.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/chai-sutta-mug/mock-5-angled.jpg",
-    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/chai-sutta-mug/gz04-02-3-closeup.jpg"
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/chai-sutta-mug/gz04-02-3-closeup.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/chai-sutta-mug/white-mug-spec-v1.jpg"
    ],
    "mrp": 699,
    "name": "Chai Sutta Mug",
@@ -5233,7 +5239,7 @@
   },
   {
    "category": "drinkware",
-   "description": "A printed design that says “Wifi password: ask bhaiya”, made for the desi memes & hinglish humour crowd.",
+   "description": "A printed design that says “Wifi password: ask bhaiya”, made for the desi memes & hinglish humour crowd. Specifications: Colour: White. Size: 11 oz (325 ml). Material: Ceramic.",
    "id": "wifi-password-mug",
    "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/wifi-password-mug/mock-1-in-hand.jpg",
    "images": [
@@ -5241,7 +5247,8 @@
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/wifi-password-mug/mock-3-styled.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/wifi-password-mug/mock-4-cafe.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/wifi-password-mug/mock-5-angled.jpg",
-    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/wifi-password-mug/gz04-15-3-closeup.jpg"
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/wifi-password-mug/gz04-15-3-closeup.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/wifi-password-mug/white-mug-spec-v1.jpg"
    ],
    "mrp": 699,
    "name": "Wifi Password Mug",
@@ -5258,7 +5265,7 @@
   },
   {
    "category": "drinkware",
-   "description": "A printed design that says “Be kind to your mind”, made for the mental health & self-care crowd.",
+   "description": "A printed design that says “Be kind to your mind”, made for the mental health & self-care crowd. Specifications: Colour: White. Size: 11 oz (325 ml). Material: Ceramic.",
    "id": "be-kind-to-your-mind-mug",
    "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/be-kind-to-your-mind-mug/mock-1-in-hand.jpg",
    "images": [
@@ -5266,7 +5273,8 @@
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/be-kind-to-your-mind-mug/mock-3-styled.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/be-kind-to-your-mind-mug/mock-4-cafe.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/be-kind-to-your-mind-mug/mock-5-angled.jpg",
-    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/be-kind-to-your-mind-mug/gz05-03-3-closeup.jpg"
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/be-kind-to-your-mind-mug/gz05-03-3-closeup.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/be-kind-to-your-mind-mug/white-mug-spec-v1.jpg"
    ],
    "mrp": 699,
    "name": "Be Kind To Your Mind Mug",
@@ -5309,7 +5317,7 @@
   },
   {
    "category": "drinkware",
-   "description": "A printed design that says “Exam fuel”, made for the college & exam life crowd.",
+   "description": "A printed design that says “Exam fuel”, made for the college & exam life crowd. Specifications: Colour: White. Size: 11 oz (325 ml). Material: Ceramic.",
    "id": "exam-fuel-mug",
    "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/exam-fuel-mug/mock-1-in-hand.jpg",
    "images": [
@@ -5317,7 +5325,8 @@
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/exam-fuel-mug/mock-3-styled.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/exam-fuel-mug/mock-4-cafe.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/exam-fuel-mug/mock-5-angled.jpg",
-    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/exam-fuel-mug/gz06-03-3-closeup.jpg"
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/exam-fuel-mug/gz06-03-3-closeup.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/exam-fuel-mug/white-mug-spec-v1.jpg"
    ],
    "mrp": 699,
    "name": "Exam Fuel Mug",
@@ -5383,7 +5392,7 @@
   },
   {
    "category": "drinkware",
-   "description": "A printed design that says “Protein first”, made for the gym & fitness crowd.",
+   "description": "A printed design that says “Protein first”, made for the gym & fitness crowd. Specifications: Colour: White. Size: 11 oz (325 ml). Material: Ceramic.",
    "id": "protein-mug",
    "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/protein-mug/mock-1-in-hand.jpg",
    "images": [
@@ -5391,7 +5400,8 @@
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/protein-mug/mock-3-styled.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/protein-mug/mock-4-cafe.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/protein-mug/mock-5-angled.jpg",
-    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/protein-mug/gz07-06-3-closeup.jpg"
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/protein-mug/gz07-06-3-closeup.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/protein-mug/white-mug-spec-v1.jpg"
    ],
    "mrp": 699,
    "name": "Protein Mug",
@@ -5454,7 +5464,7 @@
   },
   {
    "category": "drinkware",
-   "description": "A printed design that says “Dog mom”, made for the pets & animal lovers crowd.",
+   "description": "A printed design that says “Dog mom”, made for the pets & animal lovers crowd. Specifications: Colour: White. Size: 11 oz (325 ml). Material: Ceramic.",
    "id": "dog-mom-mug",
    "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/dog-mom-mug/mock-1-in-hand.jpg",
    "images": [
@@ -5462,7 +5472,8 @@
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/dog-mom-mug/mock-3-styled.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/dog-mom-mug/mock-4-cafe.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/dog-mom-mug/mock-5-angled.jpg",
-    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/dog-mom-mug/gz11-01-3-closeup.jpg"
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/dog-mom-mug/gz11-01-3-closeup.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/dog-mom-mug/white-mug-spec-v1.jpg"
    ],
    "mrp": 699,
    "name": "Dog Mom Mug",
@@ -5479,7 +5490,7 @@
   },
   {
    "category": "drinkware",
-   "description": "A printed design that says “Boss is watching”, made for the pets & animal lovers crowd.",
+   "description": "A printed design that says “Boss is watching”, made for the pets & animal lovers crowd. Specifications: Colour: White. Size: 11 oz (325 ml). Material: Ceramic.",
    "id": "cat-boss-mug",
    "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/cat-boss-mug/mock-1-in-hand.jpg",
    "images": [
@@ -5487,7 +5498,8 @@
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/cat-boss-mug/mock-3-styled.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/cat-boss-mug/mock-4-cafe.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/cat-boss-mug/mock-5-angled.jpg",
-    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/cat-boss-mug/gz11-15-3-closeup.jpg"
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/cat-boss-mug/gz11-15-3-closeup.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/cat-boss-mug/white-mug-spec-v1.jpg"
    ],
    "mrp": 699,
    "name": "Cat Boss Mug",
@@ -5504,7 +5516,7 @@
   },
   {
    "category": "drinkware",
-   "description": "A printed design that says “Chaya”, made for the regional pride & languages crowd.",
+   "description": "A printed design that says “Chaya”, made for the regional pride & languages crowd. Specifications: Colour: White. Size: 11 oz (325 ml). Material: Ceramic.",
    "id": "malayalam-chaya-mug",
    "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/malayalam-chaya-mug/mock-1-in-hand.jpg",
    "images": [
@@ -5512,7 +5524,8 @@
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/malayalam-chaya-mug/mock-3-styled.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/malayalam-chaya-mug/mock-4-cafe.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/malayalam-chaya-mug/mock-5-angled.jpg",
-    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/malayalam-chaya-mug/gz12-05-3-closeup.jpg"
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/malayalam-chaya-mug/gz12-05-3-closeup.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/malayalam-chaya-mug/white-mug-spec-v1.jpg"
    ],
    "mrp": 699,
    "name": "Malayalam Chaya Mug",
@@ -5553,7 +5566,7 @@
   },
   {
    "category": "drinkware",
-   "description": "A printed design that says “Coffee.compile()”, made for the coding, tech & startup crowd.",
+   "description": "A printed design that says “Coffee.compile()”, made for the coding, tech & startup crowd. Specifications: Colour: White. Size: 11 oz (325 ml). Material: Ceramic.",
    "id": "coffee-compiler-mug",
    "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/coffee-compiler-mug/mock-1-in-hand.jpg",
    "images": [
@@ -5561,7 +5574,8 @@
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/coffee-compiler-mug/mock-3-styled.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/coffee-compiler-mug/mock-4-cafe.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/coffee-compiler-mug/mock-5-angled.jpg",
-    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/coffee-compiler-mug/gz13-03-3-closeup.jpg"
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/coffee-compiler-mug/gz13-03-3-closeup.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/coffee-compiler-mug/white-mug-spec-v1.jpg"
    ],
    "mrp": 699,
    "name": "Coffee Compiler Mug",
@@ -5626,7 +5640,7 @@
   },
   {
    "category": "drinkware",
-   "description": "A printed design that says “You”, made for the festive, friends & gifting crowd.",
+   "description": "A printed design that says “You’re my person”, made for the festive, friends & gifting crowd. Specifications: Colour: White. Size: 11 oz (325 ml). Material: Ceramic.",
    "id": "best-friend-mug",
    "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/best-friend-mug/mock-1-in-hand.jpg",
    "images": [
@@ -5634,7 +5648,8 @@
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/best-friend-mug/mock-3-styled.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/best-friend-mug/mock-4-cafe.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/best-friend-mug/mock-5-angled.jpg",
-    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/best-friend-mug/gz15-03-3-closeup.jpg"
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/best-friend-mug/gz15-03-3-closeup.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/best-friend-mug/white-mug-spec-v1.jpg"
    ],
    "mrp": 699,
    "name": "Best Friend Mug",
@@ -5675,13 +5690,14 @@
   },
   {
    "category": "drinkware",
-   "description": "A printed design that says “You”, made for the festive, friends & gifting crowd.",
+   "description": "A printed design that says “You’re my chai”, made for the festive, friends & gifting crowd. Specifications: Colour: White. Size: 11 oz (325 ml). Material: Ceramic.",
    "id": "valentine-chai-mug",
    "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/valentine-chai-mug/gz15-15-1-main.jpg",
    "images": [
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/valentine-chai-mug/gz15-15-2-lifestyle.jpg",
     "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/valentine-chai-mug/gz15-15-3-closeup.jpg",
-    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/valentine-chai-mug/gz15-15-7-artwork.jpg"
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/valentine-chai-mug/gz15-15-7-artwork.jpg",
+    "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/valentine-chai-mug/white-mug-spec-v1.jpg"
    ],
    "mrp": 699,
    "name": "Valentine Chai Mug",
