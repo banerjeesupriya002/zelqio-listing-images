@@ -86,8 +86,7 @@
    ],
    "updated": "2026-11-27",
    "mrp": 989,
-   "offerPrice": 841,
-   "hidden": true
+   "offerPrice": 841
   },
   {
    "id": "alpana-festive-dining-set-table-runner-4-placemats",
@@ -114,8 +113,7 @@
     "runner",
     "table"
    ],
-   "updated": "2026-11-16",
-   "hidden": true
+   "updated": "2026-11-16"
   },
   {
    "id": "bengali-mishti-jigsaw-puzzle-120-pcs",
@@ -241,8 +239,7 @@
     "kolam",
     "pattern"
    ],
-   "updated": "2026-11-16",
-   "hidden": true
+   "updated": "2026-11-16"
   },
   {
    "id": "warli-village-cushion-covers-set-of-2-16-16-in",
@@ -269,8 +266,7 @@
     "village",
     "warli"
    ],
-   "updated": "2026-11-16",
-   "hidden": true
+   "updated": "2026-11-16"
   },
   {
    "category": "desk-mats",
@@ -592,8 +588,7 @@
    ],
    "updated": "2026-11-27",
    "mrp": 499,
-   "offerPrice": 424,
-   "hidden": true
+   "offerPrice": 424
   },
   {
    "id": "solar-system-study-desk-mat-for-kids-80-33-cm",
@@ -1027,8 +1022,7 @@
       "3XL"
      ]
     }
-   ],
-   "hidden": true
+   ]
   },
   {
    "category": "drinkware",
@@ -1127,8 +1121,7 @@
       "XXL"
      ]
     }
-   ],
-   "hidden": true
+   ]
   },
   {
    "category": "apparel",
@@ -1269,8 +1262,7 @@
       "XXL"
      ]
     }
-   ],
-   "hidden": true
+   ]
   },
   {
    "category": "apparel",
@@ -1324,8 +1316,7 @@
       "3XL"
      ]
     }
-   ],
-   "hidden": true
+   ]
   },
   {
    "category": "apparel",
@@ -1467,12 +1458,11 @@
     "mug",
     "view"
    ],
-   "updatedAt": "2026-12-04T07:17:30.070Z",
-   "hidden": true
+   "updatedAt": "2026-12-04T07:17:30.070Z"
   },
   {
    "category": "apparel",
-   "description": "Embroidery-style compass.",
+   "description": "Compass badge print.",
    "id": "explorer-cap",
    "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/explorer-cap/00-in-use.jpg",
    "images": [
@@ -1499,8 +1489,7 @@
      ],
      "pic": "Black"
     }
-   ],
-   "hidden": true
+   ]
   },
   {
    "category": "wall-art",
@@ -1522,8 +1511,7 @@
     "roads",
     "wall-art"
    ],
-   "updatedAt": "2026-12-04T07:18:27.062Z",
-   "hidden": true
+   "updatedAt": "2026-12-04T07:18:27.062Z"
   },
   {
    "category": "apparel",
@@ -1602,8 +1590,7 @@
     "notes",
     "stickers"
    ],
-   "updatedAt": "2026-12-04T07:18:55.345Z",
-   "hidden": true
+   "updatedAt": "2026-12-04T07:18:55.345Z"
   },
   {
    "category": "drinkware",
@@ -1626,8 +1613,7 @@
     "off",
     "world"
    ],
-   "updatedAt": "2026-12-04T07:18:40.387Z",
-   "hidden": true
+   "updatedAt": "2026-12-04T07:18:40.387Z"
   },
   {
    "category": "wall-art",
@@ -1649,8 +1635,7 @@
     "poster",
     "wall-art"
    ],
-   "updatedAt": "2026-12-04T07:18:44.128Z",
-   "hidden": true
+   "updatedAt": "2026-12-04T07:18:44.128Z"
   },
   {
    "category": "apparel",
@@ -1718,12 +1703,11 @@
     "Coral": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/midnight-jam-sweatshirt/zq-col-coral.jpg",
     "Mint": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/midnight-jam-sweatshirt/zq-col-mint.jpg",
     "Baby Blue": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/midnight-jam-sweatshirt/zq-col-baby-blue.jpg"
-   },
-   "hidden": true
+   }
   },
   {
    "category": "apparel",
-   "description": "Shuffle icon.",
+   "description": "Retro cassette on a vinyl record.",
    "id": "playlist-is-my-personality-tee",
    "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/playlist-is-my-personality-tee/00-in-use.jpg",
    "images": [
@@ -1779,8 +1763,7 @@
       "XXL"
      ]
     }
-   ],
-   "hidden": true
+   ]
   },
   {
    "category": "accessories",
@@ -1813,7 +1796,7 @@
   },
   {
    "category": "apparel",
-   "description": "Modern sitar line art, Indian classical meets street.",
+   "description": "Line art of a musician playing a long-necked string instrument, Indian classical meets street.",
    "id": "raag-reimagined-tee",
    "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/raag-reimagined-tee/00-in-use.jpg",
    "images": [
@@ -1869,12 +1852,11 @@
       "XXL"
      ]
     }
-   ],
-   "hidden": true
+   ]
   },
   {
    "category": "apparel",
-   "description": "Metallic butterfly, back print.",
+   "description": "Metallic butterfly, front print.",
    "id": "chrome-butterfly-tee",
    "image": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/chrome-butterfly-tee/00-in-use.jpg",
    "images": [
@@ -1930,8 +1912,7 @@
       "XXL"
      ]
     }
-   ],
-   "hidden": true
+   ]
   },
   {
    "category": "wall-art",
@@ -1953,8 +1934,7 @@
     "shapes",
     "wall-art"
    ],
-   "updatedAt": "2026-12-04T07:25:35.729Z",
-   "hidden": true
+   "updatedAt": "2026-12-04T07:25:35.729Z"
   },
   {
    "category": "desk-mats",
@@ -2002,8 +1982,7 @@
     "poster",
     "wall-art"
    ],
-   "updatedAt": "2026-12-04T07:26:09.764Z",
-   "hidden": true
+   "updatedAt": "2026-12-04T07:26:09.764Z"
   },
   {
    "category": "apparel",
@@ -2085,8 +2064,7 @@
     "stickers",
     "zodiac"
    ],
-   "updatedAt": "2026-12-04T07:26:31.317Z",
-   "hidden": true
+   "updatedAt": "2026-12-04T07:26:31.317Z"
   },
   {
    "category": "apparel",
@@ -2169,8 +2147,7 @@
     "pet",
     "stickers"
    ],
-   "updatedAt": "2026-12-04T07:26:00.819Z",
-   "hidden": true
+   "updatedAt": "2026-12-04T07:26:00.819Z"
   },
   {
    "category": "apparel",
@@ -2415,8 +2392,7 @@
     "night",
     "starry"
    ],
-   "updatedAt": "2026-12-04T07:26:46.851Z",
-   "hidden": true
+   "updatedAt": "2026-12-04T07:26:46.851Z"
   },
   {
    "category": "wall-art",
@@ -2438,8 +2414,7 @@
     "wheel",
     "zodiac"
    ],
-   "updatedAt": "2026-12-04T07:26:27.987Z",
-   "hidden": true
+   "updatedAt": "2026-12-04T07:26:27.987Z"
   },
   {
    "category": "planners",
@@ -2472,8 +2447,7 @@
       "Unruled"
      ]
     }
-   ],
-   "hidden": true
+   ]
   },
   {
    "category": "apparel",
