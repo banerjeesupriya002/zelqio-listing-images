@@ -58,7 +58,8 @@
    ],
    "updated": "2026-11-27",
    "mrp": 379,
-   "offerPrice": 322
+   "offerPrice": 322,
+   "hidden": true
   },
   {
    "id": "alpana-cushion-covers-set-of-2-16-16-in",
@@ -142,7 +143,8 @@
    ],
    "updated": "2026-11-27",
    "mrp": 449,
-   "offerPrice": 382
+   "offerPrice": 382,
+   "hidden": true
   },
   {
    "category": "desk-mats",
@@ -560,7 +562,8 @@
    ],
    "updated": "2026-11-27",
    "mrp": 829,
-   "offerPrice": 705
+   "offerPrice": 705,
+   "hidden": true
   },
   {
    "id": "sankranti-pongal-kolam-greeting-cards-pack-of-10",
@@ -589,7 +592,8 @@
    ],
    "updated": "2026-11-27",
    "mrp": 499,
-   "offerPrice": 424
+   "offerPrice": 424,
+   "hidden": true
   },
   {
    "id": "solar-system-study-desk-mat-for-kids-80-33-cm",
@@ -730,7 +734,8 @@
     "kolam",
     "pattern"
    ],
-   "updated": "2026-11-27"
+   "updated": "2026-11-27",
+   "hidden": true
   },
   {
    "id": "festivals-of-india-jigsaw-puzzle-120-pcs",
@@ -757,7 +762,8 @@
     "puzzle",
     "puzzles"
    ],
-   "updated": "2026-11-27"
+   "updated": "2026-11-27",
+   "hidden": true
   },
   {
    "id": "warli-village-cushion-covers-set-of-3-16-16-in",
@@ -786,7 +792,8 @@
     "village",
     "warli"
    ],
-   "updated": "2026-11-27"
+   "updated": "2026-11-27",
+   "hidden": true
   },
   {
    "id": "tamil-uyir-ezhuthu-picture-jigsaw-puzzle-120-pcs",
@@ -812,7 +819,8 @@
     "tamil",
     "uyir"
    ],
-   "updated": "2026-11-27"
+   "updated": "2026-11-27",
+   "hidden": true
   },
   {
    "id": "hindi-varnamala-picture-jigsaw-puzzle-120-pcs",
@@ -841,7 +849,8 @@
     "puzzles",
     "varnamala"
    ],
-   "updated": "2026-11-27"
+   "updated": "2026-11-27",
+   "hidden": true
   },
   {
    "id": "marathi-mulakshare-picture-jigsaw-puzzle-120-pcs",
@@ -869,7 +878,8 @@
     "puzzle",
     "puzzles"
    ],
-   "updated": "2026-11-27"
+   "updated": "2026-11-27",
+   "hidden": true
   },
   {
    "id": "indian-folk-style-christmas-new-year-cards-pack-of-10",
@@ -898,7 +908,8 @@
    ],
    "offerPrice": 535,
    "mrp": 629,
-   "updatedAt": "2026-11-27T18:15:23.645Z"
+   "updatedAt": "2026-11-27T18:15:23.645Z",
+   "hidden": true
   },
   {
    "id": "zelqio-saraswati-puja-bangla-barnamala-study-desk-mat-for-kids-80-33-cm",
@@ -961,7 +972,8 @@
     "iphone 17",
     "phone case"
    ],
-   "updated": "2026-11-27"
+   "updated": "2026-11-27",
+   "hidden": true
   },
   {
    "id": "zelqio-bengali-winter-sweatshirt",
@@ -1015,7 +1027,8 @@
       "3XL"
      ]
     }
-   ]
+   ],
+   "hidden": true
   },
   {
    "category": "drinkware",
@@ -1043,7 +1056,8 @@
     "time",
     "tumbler"
    ],
-   "updatedAt": "2026-11-28T07:15:17.568Z"
+   "updatedAt": "2026-11-28T07:15:17.568Z",
+   "hidden": true
   },
   {
    "category": "apparel",
@@ -1113,7 +1127,8 @@
       "XXL"
      ]
     }
-   ]
+   ],
+   "hidden": true
   },
   {
    "category": "apparel",
@@ -1184,7 +1199,8 @@
     "you",
     "zelqio"
    ],
-   "updatedAt": "2026-11-29T07:12:18.353Z"
+   "updatedAt": "2026-11-29T07:12:18.353Z",
+   "hidden": true
   },
   {
    "category": "apparel",
@@ -1253,7 +1269,8 @@
       "XXL"
      ]
     }
-   ]
+   ],
+   "hidden": true
   },
   {
    "category": "apparel",
@@ -1307,7 +1324,8 @@
       "3XL"
      ]
     }
-   ]
+   ],
+   "hidden": true
   },
   {
    "category": "apparel",
@@ -1369,7 +1387,8 @@
       "XXL"
      ]
     }
-   ]
+   ],
+   "hidden": true
   },
   {
    "category": "apparel",
@@ -1425,7 +1444,8 @@
       "3XL"
      ]
     }
-   ]
+   ],
+   "hidden": true
   },
   {
    "category": "drinkware",
@@ -1447,7 +1467,8 @@
     "mug",
     "view"
    ],
-   "updatedAt": "2026-12-04T07:17:30.070Z"
+   "updatedAt": "2026-12-04T07:17:30.070Z",
+   "hidden": true
   },
   {
    "category": "apparel",
@@ -1478,7 +1499,8 @@
      ],
      "pic": "Black"
     }
-   ]
+   ],
+   "hidden": true
   },
   {
    "category": "wall-art",
@@ -1500,7 +1522,8 @@
     "roads",
     "wall-art"
    ],
-   "updatedAt": "2026-12-04T07:18:27.062Z"
+   "updatedAt": "2026-12-04T07:18:27.062Z",
+   "hidden": true
   },
   {
    "category": "apparel",
@@ -1556,7 +1579,8 @@
       "3XL"
      ]
     }
-   ]
+   ],
+   "hidden": true
   },
   {
    "category": "accessories",
@@ -1578,7 +1602,8 @@
     "notes",
     "stickers"
    ],
-   "updatedAt": "2026-12-04T07:18:55.345Z"
+   "updatedAt": "2026-12-04T07:18:55.345Z",
+   "hidden": true
   },
   {
    "category": "drinkware",
@@ -1601,7 +1626,8 @@
     "off",
     "world"
    ],
-   "updatedAt": "2026-12-04T07:18:40.387Z"
+   "updatedAt": "2026-12-04T07:18:40.387Z",
+   "hidden": true
   },
   {
    "category": "wall-art",
@@ -1623,7 +1649,8 @@
     "poster",
     "wall-art"
    ],
-   "updatedAt": "2026-12-04T07:18:44.128Z"
+   "updatedAt": "2026-12-04T07:18:44.128Z",
+   "hidden": true
   },
   {
    "category": "apparel",
@@ -1691,7 +1718,8 @@
     "Coral": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/midnight-jam-sweatshirt/zq-col-coral.jpg",
     "Mint": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/midnight-jam-sweatshirt/zq-col-mint.jpg",
     "Baby Blue": "https://raw.githubusercontent.com/banerjeesupriya002/zelqio-listing-images/main/midnight-jam-sweatshirt/zq-col-baby-blue.jpg"
-   }
+   },
+   "hidden": true
   },
   {
    "category": "apparel",
@@ -1751,7 +1779,8 @@
       "XXL"
      ]
     }
-   ]
+   ],
+   "hidden": true
   },
   {
    "category": "accessories",
@@ -1779,7 +1808,8 @@
     "iphone 17 case",
     "phone case"
    ],
-   "updatedAt": "2026-12-04T07:18:32.708Z"
+   "updatedAt": "2026-12-04T07:18:32.708Z",
+   "hidden": true
   },
   {
    "category": "apparel",
@@ -1839,7 +1869,8 @@
       "XXL"
      ]
     }
-   ]
+   ],
+   "hidden": true
   },
   {
    "category": "apparel",
@@ -1899,7 +1930,8 @@
       "XXL"
      ]
     }
-   ]
+   ],
+   "hidden": true
   },
   {
    "category": "wall-art",
@@ -1921,7 +1953,8 @@
     "shapes",
     "wall-art"
    ],
-   "updatedAt": "2026-12-04T07:25:35.729Z"
+   "updatedAt": "2026-12-04T07:25:35.729Z",
+   "hidden": true
   },
   {
    "category": "desk-mats",
@@ -1969,7 +2002,8 @@
     "poster",
     "wall-art"
    ],
-   "updatedAt": "2026-12-04T07:26:09.764Z"
+   "updatedAt": "2026-12-04T07:26:09.764Z",
+   "hidden": true
   },
   {
    "category": "apparel",
@@ -2029,7 +2063,8 @@
       "XXL"
      ]
     }
-   ]
+   ],
+   "hidden": true
   },
   {
    "category": "accessories",
@@ -2050,7 +2085,8 @@
     "stickers",
     "zodiac"
    ],
-   "updatedAt": "2026-12-04T07:26:31.317Z"
+   "updatedAt": "2026-12-04T07:26:31.317Z",
+   "hidden": true
   },
   {
    "category": "apparel",
@@ -2110,7 +2146,8 @@
       "XXL"
      ]
     }
-   ]
+   ],
+   "hidden": true
   },
   {
    "category": "accessories",
@@ -2132,7 +2169,8 @@
     "pet",
     "stickers"
    ],
-   "updatedAt": "2026-12-04T07:26:00.819Z"
+   "updatedAt": "2026-12-04T07:26:00.819Z",
+   "hidden": true
   },
   {
    "category": "apparel",
@@ -2187,7 +2225,8 @@
       "3XL"
      ]
     }
-   ]
+   ],
+   "hidden": true
   },
   {
    "category": "apparel",
@@ -2247,7 +2286,8 @@
       "XXL"
      ]
     }
-   ]
+   ],
+   "hidden": true
   },
   {
    "category": "totes",
@@ -2287,7 +2327,8 @@
      ],
      "pic": "White"
     }
-   ]
+   ],
+   "hidden": true
   },
   {
    "category": "apparel",
@@ -2351,7 +2392,8 @@
       "XXL"
      ]
     }
-   ]
+   ],
+   "hidden": true
   },
   {
    "category": "cushions",
@@ -2373,7 +2415,8 @@
     "night",
     "starry"
    ],
-   "updatedAt": "2026-12-04T07:26:46.851Z"
+   "updatedAt": "2026-12-04T07:26:46.851Z",
+   "hidden": true
   },
   {
    "category": "wall-art",
@@ -2395,7 +2438,8 @@
     "wheel",
     "zodiac"
    ],
-   "updatedAt": "2026-12-04T07:26:27.987Z"
+   "updatedAt": "2026-12-04T07:26:27.987Z",
+   "hidden": true
   },
   {
    "category": "planners",
@@ -2428,7 +2472,8 @@
       "Unruled"
      ]
     }
-   ]
+   ],
+   "hidden": true
   },
   {
    "category": "apparel",
@@ -2489,7 +2534,8 @@
       "3XL"
      ]
     }
-   ]
+   ],
+   "hidden": true
   },
   {
    "category": "apparel",
@@ -2546,7 +2592,8 @@
       "3XL"
      ]
     }
-   ]
+   ],
+   "hidden": true
   },
   {
    "category": "wall-art",
@@ -2571,7 +2618,8 @@
     "wall-art",
     "zelqio"
    ],
-   "updatedAt": "2026-12-04T07:54:21.011Z"
+   "updatedAt": "2026-12-04T07:54:21.011Z",
+   "hidden": true
   },
   {
    "category": "accessories",
@@ -2598,7 +2646,8 @@
     "pastel",
     "zelqio"
    ],
-   "updatedAt": "2026-12-04T07:54:22.162Z"
+   "updatedAt": "2026-12-04T07:54:22.162Z",
+   "hidden": true
   },
   {
    "category": "drinkware",
@@ -2624,7 +2673,8 @@
     "secret",
     "zelqio"
    ],
-   "updatedAt": "2026-12-04T07:54:23.346Z"
+   "updatedAt": "2026-12-04T07:54:23.346Z",
+   "hidden": true
   },
   {
    "category": "accessories",
@@ -2656,7 +2706,8 @@
     "iphone 17",
     "phone case"
    ],
-   "updatedAt": "2026-12-04T12:25:28.576Z"
+   "updatedAt": "2026-12-04T12:25:28.576Z",
+   "hidden": true
   },
   {
    "category": "accessories",
@@ -2683,7 +2734,8 @@
     "style",
     "zelqio"
    ],
-   "updatedAt": "2026-12-04T12:25:42.567Z"
+   "updatedAt": "2026-12-04T12:25:42.567Z",
+   "hidden": true
   },
   {
    "id": "neon-ronin-samurai-tee",
@@ -3064,7 +3116,8 @@
     "iphone 17 case",
     "phone case"
    ],
-   "updatedAt": "2026-12-04T12:27:39.318Z"
+   "updatedAt": "2026-12-04T12:27:39.318Z",
+   "hidden": true
   },
   {
    "category": "apparel",
@@ -3197,7 +3250,8 @@
     "iphone 17 case",
     "phone case"
    ],
-   "updatedAt": "2026-12-04T12:27:02.632Z"
+   "updatedAt": "2026-12-04T12:27:02.632Z",
+   "hidden": true
   },
   {
    "category": "drinkware",
@@ -3391,7 +3445,8 @@
     "iphone 17 case",
     "phone case"
    ],
-   "updatedAt": "2026-12-04T12:29:05.831Z"
+   "updatedAt": "2026-12-04T12:29:05.831Z",
+   "hidden": true
   },
   {
    "category": "accessories",
@@ -3578,7 +3633,8 @@
     "iphone 17 case",
     "phone case"
    ],
-   "updatedAt": "2026-12-04T12:29:22.158Z"
+   "updatedAt": "2026-12-04T12:29:22.158Z",
+   "hidden": true
   },
   {
    "category": "accessories",
@@ -3908,7 +3964,8 @@
     "iphone 17 pro max",
     "phone case"
    ],
-   "updatedAt": "2026-12-04T13:13:18.337Z"
+   "updatedAt": "2026-12-04T13:13:18.337Z",
+   "hidden": true
   },
   {
    "category": "planners",
@@ -3941,7 +3998,8 @@
       "Unruled"
      ]
     }
-   ]
+   ],
+   "hidden": true
   },
   {
    "category": "drinkware",
@@ -3963,7 +4021,8 @@
     "mug",
     "zelqio"
    ],
-   "updatedAt": "2026-12-04T13:13:19.278Z"
+   "updatedAt": "2026-12-04T13:13:19.278Z",
+   "hidden": true
   },
   {
    "category": "accessories",
@@ -3991,7 +4050,8 @@
     "warli",
     "zelqio"
    ],
-   "updatedAt": "2026-12-04T13:13:19.729Z"
+   "updatedAt": "2026-12-04T13:13:19.729Z",
+   "hidden": true
   },
   {
    "category": "apparel",
@@ -4079,7 +4139,8 @@
     "zelqio",
     "zodiac"
    ],
-   "updatedAt": "2026-12-04T13:13:20.768Z"
+   "updatedAt": "2026-12-04T13:13:20.768Z",
+   "hidden": true
   },
   {
    "category": "accessories",
@@ -4342,7 +4403,8 @@
     "iphone 17 case",
     "phone case"
    ],
-   "updatedAt": "2026-12-04T13:13:25.266Z"
+   "updatedAt": "2026-12-04T13:13:25.266Z",
+   "hidden": true
   },
   {
    "category": "apparel",
@@ -4426,7 +4488,8 @@
     "iphone 17 case",
     "phone case"
    ],
-   "updatedAt": "2026-12-04T13:13:26.808Z"
+   "updatedAt": "2026-12-04T13:13:26.808Z",
+   "hidden": true
   },
   {
    "category": "accessories",
@@ -4546,7 +4609,8 @@
     "iphone 17 pro",
     "phone case"
    ],
-   "updatedAt": "2026-12-08T15:27:41.811Z"
+   "updatedAt": "2026-12-08T15:27:41.811Z",
+   "hidden": true
   },
   {
    "category": "apparel",
@@ -5015,7 +5079,8 @@
    ],
    "mrp": 779,
    "offerPrice": 662,
-   "updatedAt": "2026-12-12T13:29:19.000Z"
+   "updatedAt": "2026-12-12T13:29:19.000Z",
+   "hidden": true
   },
   {
    "id": "zelqio-pastel-aura-gradient-iphone-17-pro-clear-case",
@@ -5048,7 +5113,8 @@
    ],
    "mrp": 809,
    "offerPrice": 688,
-   "updatedAt": "2026-12-12T13:29:19.000Z"
+   "updatedAt": "2026-12-12T13:29:19.000Z",
+   "hidden": true
   },
   {
    "id": "zelqio-ajrakh-block-print-iphone-17-pro-max-clear-case",
@@ -5082,7 +5148,8 @@
    ],
    "mrp": 839,
    "offerPrice": 713,
-   "updatedAt": "2026-12-12T13:29:19.000Z"
+   "updatedAt": "2026-12-12T13:29:19.000Z",
+   "hidden": true
   },
   {
    "id": "zelqio-pichwai-lotus-line-art-iphone-17-clear-case",
@@ -5115,7 +5182,8 @@
    ],
    "mrp": 839,
    "offerPrice": 713,
-   "updatedAt": "2026-12-12T13:29:19.000Z"
+   "updatedAt": "2026-12-12T13:29:19.000Z",
+   "hidden": true
   },
   {
    "id": "rage-quit-club-desk-mat",
@@ -5659,7 +5727,8 @@
    ],
    "mrp": 699,
    "offerPrice": 594,
-   "updatedAt": "2026-12-13T02:53:40.000Z"
+   "updatedAt": "2026-12-13T02:53:40.000Z",
+   "hidden": true
   },
   {
    "id": "scorecard-case",
@@ -5689,7 +5758,8 @@
    ],
    "mrp": 699,
    "offerPrice": 594,
-   "updatedAt": "2026-12-13T02:53:40.000Z"
+   "updatedAt": "2026-12-13T02:53:40.000Z",
+   "hidden": true
   },
   {
    "id": "seen-zone-case",
@@ -5721,7 +5791,8 @@
    ],
    "mrp": 699,
    "offerPrice": 594,
-   "updatedAt": "2026-12-13T02:53:40.000Z"
+   "updatedAt": "2026-12-13T02:53:40.000Z",
+   "hidden": true
   },
   {
    "id": "breathe-case",
@@ -5753,7 +5824,8 @@
    ],
    "mrp": 699,
    "offerPrice": 594,
-   "updatedAt": "2026-12-13T02:53:40.000Z"
+   "updatedAt": "2026-12-13T02:53:40.000Z",
+   "hidden": true
   },
   {
    "id": "assignment-due-case",
@@ -5785,7 +5857,8 @@
    ],
    "mrp": 699,
    "offerPrice": 594,
-   "updatedAt": "2026-12-13T02:53:40.000Z"
+   "updatedAt": "2026-12-13T02:53:40.000Z",
+   "hidden": true
   },
   {
    "id": "rep-counter-case",
@@ -5817,7 +5890,8 @@
    ],
    "mrp": 699,
    "offerPrice": 594,
-   "updatedAt": "2026-12-13T02:53:40.000Z"
+   "updatedAt": "2026-12-13T02:53:40.000Z",
+   "hidden": true
   },
   {
    "id": "couch-selector-cushion",
@@ -5842,7 +5916,8 @@
    ],
    "mrp": 499,
    "offerPrice": 424,
-   "updatedAt": "2026-12-17T15:30:06.000Z"
+   "updatedAt": "2026-12-17T15:30:06.000Z",
+   "hidden": true
   },
   {
    "id": "new-year-goals-desk-mat",
@@ -6086,7 +6161,8 @@
       "Unruled"
      ]
     }
-   ]
+   ],
+   "hidden": true
   },
   {
    "category": "planners",
@@ -6119,7 +6195,8 @@
       "Unruled"
      ]
     }
-   ]
+   ],
+   "hidden": true
   },
   {
    "category": "planners",
@@ -6152,7 +6229,8 @@
       "Unruled"
      ]
     }
-   ]
+   ],
+   "hidden": true
   },
   {
    "category": "planners",
@@ -6186,7 +6264,8 @@
       "Unruled"
      ]
     }
-   ]
+   ],
+   "hidden": true
   },
   {
    "category": "planners",
@@ -6219,7 +6298,8 @@
       "Unruled"
      ]
     }
-   ]
+   ],
+   "hidden": true
   },
   {
    "category": "planners",
@@ -6252,7 +6332,8 @@
       "Unruled"
      ]
     }
-   ]
+   ],
+   "hidden": true
   },
   {
    "category": "planners",
@@ -6284,7 +6365,8 @@
       "Unruled"
      ]
     }
-   ]
+   ],
+   "hidden": true
   },
   {
    "category": "planners",
@@ -6317,7 +6399,8 @@
       "Unruled"
      ]
     }
-   ]
+   ],
+   "hidden": true
   },
   {
    "category": "planners",
@@ -6350,7 +6433,8 @@
       "Unruled"
      ]
     }
-   ]
+   ],
+   "hidden": true
   },
   {
    "category": "wall-art",
@@ -6510,7 +6594,8 @@
     "poster",
     "wall-art"
    ],
-   "updatedAt": "2026-12-17T17:30:38.530Z"
+   "updatedAt": "2026-12-17T17:30:38.530Z",
+   "hidden": true
   },
   {
    "category": "wall-art",
@@ -6636,7 +6721,8 @@
     "potion",
     "the-line"
    ],
-   "updatedAt": "2026-12-17T17:41:46.895Z"
+   "updatedAt": "2026-12-17T17:41:46.895Z",
+   "hidden": true
   },
   {
    "category": "drinkware",
@@ -6687,7 +6773,8 @@
     "drinkware",
     "the-line"
    ],
-   "updatedAt": "2026-12-17T17:41:48.034Z"
+   "updatedAt": "2026-12-17T17:41:48.034Z",
+   "hidden": true
   },
   {
    "category": "drinkware",
@@ -6737,7 +6824,8 @@
     "maro",
     "the-line"
    ],
-   "updatedAt": "2026-12-17T17:41:49.248Z"
+   "updatedAt": "2026-12-17T17:41:49.248Z",
+   "hidden": true
   },
   {
    "category": "drinkware",
@@ -6815,7 +6903,8 @@
     "the-line",
     "water"
    ],
-   "updatedAt": "2026-12-17T17:41:50.822Z"
+   "updatedAt": "2026-12-17T17:41:50.822Z",
+   "hidden": true
   },
   {
    "category": "drinkware",
@@ -6866,7 +6955,8 @@
     "the-line",
     "tracker"
    ],
-   "updatedAt": "2026-12-17T17:41:51.959Z"
+   "updatedAt": "2026-12-17T17:41:51.959Z",
+   "hidden": true
   },
   {
    "category": "drinkware",
@@ -6890,7 +6980,8 @@
     "goals",
     "the-line"
    ],
-   "updatedAt": "2026-12-17T17:41:52.482Z"
+   "updatedAt": "2026-12-17T17:41:52.482Z",
+   "hidden": true
   },
   {
    "category": "drinkware",
@@ -6938,7 +7029,8 @@
     "the-line",
     "trek"
    ],
-   "updatedAt": "2026-12-17T17:41:53.554Z"
+   "updatedAt": "2026-12-17T17:41:53.554Z",
+   "hidden": true
   },
   {
    "category": "drinkware",
@@ -6962,7 +7054,8 @@
     "season",
     "the-line"
    ],
-   "updatedAt": "2026-12-17T17:41:54.063Z"
+   "updatedAt": "2026-12-17T17:41:54.063Z",
+   "hidden": true
   },
   {
    "category": "drinkware",
@@ -7064,7 +7157,8 @@
     "gujarati",
     "the-line"
    ],
-   "updatedAt": "2026-12-17T17:41:56.134Z"
+   "updatedAt": "2026-12-17T17:41:56.134Z",
+   "hidden": true
   },
   {
    "category": "drinkware",
@@ -7114,7 +7208,8 @@
     "hydration",
     "the-line"
    ],
-   "updatedAt": "2026-12-17T17:41:57.200Z"
+   "updatedAt": "2026-12-17T17:41:57.200Z",
+   "hidden": true
   },
   {
    "category": "drinkware",
@@ -7138,7 +7233,8 @@
     "hydration",
     "the-line"
    ],
-   "updatedAt": "2026-12-17T17:41:57.761Z"
+   "updatedAt": "2026-12-17T17:41:57.761Z",
+   "hidden": true
   },
   {
    "category": "drinkware",
@@ -7188,7 +7284,8 @@
     "rakhi",
     "the-line"
    ],
-   "updatedAt": "2026-12-17T17:41:58.853Z"
+   "updatedAt": "2026-12-17T17:41:58.853Z",
+   "hidden": true
   },
   {
    "category": "drinkware",
@@ -11591,7 +11688,8 @@
     "iphone 17",
     "phone case"
    ],
-   "updatedAt": "2026-12-18T12:20:15.282Z"
+   "updatedAt": "2026-12-18T12:20:15.282Z",
+   "hidden": true
   },
   {
    "category": "cushions",
@@ -11648,7 +11746,8 @@
       "Unruled"
      ]
     }
-   ]
+   ],
+   "hidden": true
   },
   {
    "category": "cushions",
@@ -12032,7 +12131,8 @@
     "iphone 17 pro max",
     "phone case"
    ],
-   "updatedAt": "2026-12-24T04:03:44.890Z"
+   "updatedAt": "2026-12-24T04:03:44.890Z",
+   "hidden": true
   },
   {
    "category": "apparel",
