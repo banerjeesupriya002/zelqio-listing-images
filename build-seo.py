@@ -94,8 +94,22 @@ for k, lst in cats.items():
     desc = f"Shop {cl.lower()} by ZELQIO: bold, India-inspired designs, printed on demand and shipped across India. {len(lst)} designs."
     ld = {"@context": "https://schema.org", "@type": "CollectionPage", "name": f"{cl} | ZELQIO", "url": canon,
           "mainEntity": {"@type": "ItemList", "itemListElement": [{"@type": "ListItem", "position": i + 1, "url": f'{U}p/{q["id"]}.html'} for i, q in enumerate(lst[:50])]}}
+    grid = f'<div class="g">{"".join(card(q) for q in lst)}</div>'
+    if k == "apparel":
+        # group the long apparel list so ad and search visitors find tees / sweatshirts / hoodies fast
+        def grp(n):
+            n = n.lower()
+            if re.search(r"kids|baby|romper", n): return "kids"
+            if "sweatshirt" in n: return "sweatshirts"
+            if "hoodie" in n: return "hoodies"
+            if re.search(r"\bcap\b", n): return "caps"
+            return "tees"
+        SEC = [("tees", "T-shirts"), ("sweatshirts", "Sweatshirts"), ("hoodies", "Hoodies"), ("caps", "Caps"), ("kids", "Kids &amp; baby")]
+        gl = {a: [q for q in lst if grp(q["name"]) == a] for a, _ in SEC}
+        jump = '<p style="display:flex;flex-wrap:wrap;gap:8px 16px;font-weight:700">' + "".join(f'<a href="#{a}">{t} ({len(gl[a])})</a>' for a, t in SEC if gl[a]) + '</p>'
+        grid = jump + "".join(f'<h2 id="{a}" style="scroll-margin-top:70px">{t}</h2><div class="g">{"".join(card(q) for q in gl[a])}</div>' for a, t in SEC if gl[a])
     body = (head(f"{CTITLE.get(k, cl)} | ZELQIO", desc, canon, lst[0]["_imgs"][0], f'<script type="application/ld+json">{json.dumps(ld)}</script>') +
-      f'<div class="w"><h1>{E(cl)}</h1><p>{E(desc)}</p>{TRUST}<div class="g">{"".join(card(q) for q in lst)}</div></div>' + FOOT + '</body></html>')
+      f'<div class="w"><h1>{E(cl)}</h1><p>{E(desc)}</p>{TRUST}{grid}</div>' + FOOT + '</body></html>')
     open(os.path.join(R, "c", k + ".html"), "w", encoding="utf-8").write(body)
 # sitemap
 urls = [(U, today, None), (U + "trending.html", today, None), (U + "shop.html", today, None)] + [(U + f, "2026-11-17", None) for f in ("contact.html", "terms.html", "privacy.html", "refund.html", "shipping.html")]
